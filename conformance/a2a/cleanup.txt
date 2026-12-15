@@ -1,0 +1,3 @@
+New matching headless or test-profile Chrome processes = 0
+Loopback listeners on 8080 or 8081 = 0
+Existing interactive browser sessions were left alone.

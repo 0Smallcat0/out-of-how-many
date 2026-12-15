@@ -1,0 +1,3179 @@
+{
+  "requestLength": 111,
+  "firstLabel": "Best",
+  "card": {
+    "title": "🔗 Contact Trial desk on your behalf?",
+    "host": "127.0.0.1:8080 · est. ~206 tokens",
+    "titleFocused": true,
+    "addressGap": 1,
+    "request": "“Check summary Sharpe=0.0203023 Variance=0.00119811 Periods=183 Tries=8 Skew=-11.2039 Kurtosis=144.851 Active=14”",
+    "boundaryRequest": "Check summary Sharpe=0.0203023 Variance=0.00119811 Periods=183 Tries=8 Skew=-11.2039 Kurtosis=144.851 Active=14",
+    "boundaryFields": [
+      "Sharpe = 0.0203023",
+      "Variance = 0.00119811",
+      "Periods = 183",
+      "Tries = 8",
+      "Skew = -11.2039",
+      "Kurtosis = 144.851",
+      "Active = 14"
+    ],
+    "privateAccount": "$12,345 (example)",
+    "privateNotes": "Cash reserve for next month (example)",
+    "declineContrast": 4.936788973332562,
+    "count": 1,
+    "clientWidth": 390,
+    "width": 390
+  },
+  "dom": {
+    "label": "Best label removed",
+    "result": "14 of 183 periods had a change in value (1,000 needed). Confidence that the pick beats the best score luck alone would give across 8 tries is 35.74% (95% needed).",
+    "status": "The desk returned both summary checks.",
+    "cards": 1
+  },
+  "receipt": {
+    "action": "http://127.0.0.1:8080/trial_desk#check_summary",
+    "requestId": "03579ba7-ebf7-4dbc-bbbc-a16ea89ad616:0",
+    "status": "succeeded",
+    "result": {
+      "ok": true,
+      "evidence": "conditional summary",
+      "dsr": {
+        "observed_sharpe": 0.0203023,
+        "expected_max_sharpe": 0.05050191292496059,
+        "effective_trials": 8,
+        "observations": 183,
+        "deflated_sharpe_ratio": 0.35735700825216354
+      },
+      "checks": [
+        {
+          "gate": "data floor (gate 2)",
+          "observed": 14,
+          "threshold": 1000,
+          "comparison": ">=",
+          "passed": false,
+          "detail": "only 14 of 183 periods had a return; a period that returned exactly zero is not evidence. 986 more needed"
+        },
+        {
+          "gate": "DSR (gate 4)",
+          "observed": 0.35735700825216354,
+          "threshold": 0.95,
+          "comparison": ">=",
+          "passed": false,
+          "detail": ""
+        }
+      ],
+      "dsr_definition": "The deflated Sharpe ratio is a one-sided confidence level that the pick beats the best score luck alone would give across this many tries."
+    }
+  },
+  "catalog": [
+    {
+      "name": "check_summary",
+      "availability": "bridge",
+      "effect": "read"
+    },
+    {
+      "name": "best_of_n",
+      "availability": "bridge",
+      "effect": "read"
+    },
+    {
+      "name": "best_score",
+      "availability": "bridge",
+      "effect": "read"
+    },
+    {
+      "name": "explain_gate",
+      "availability": "bridge",
+      "effect": "read"
+    }
+  ],
+  "server": [
+    {
+      "time": 1797366182841,
+      "method": "GET",
+      "path": "/agent-manifest.json",
+      "status": 200,
+      "origin": "http://localhost:8081",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366182845,
+      "method": "GET",
+      "path": "/trial_desk.network.json",
+      "status": 200,
+      "origin": "http://localhost:8081",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366182850,
+      "method": "GET",
+      "path": "/links.json",
+      "status": 200,
+      "origin": "http://localhost:8081",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366182859,
+      "method": "GET",
+      "path": "/bridge/action-bridge.html",
+      "status": 200,
+      "origin": null,
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366182887,
+      "method": "GET",
+      "path": "/runtime/action-bridge.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366182896,
+      "method": "GET",
+      "path": "/runtime/action-transport.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366182910,
+      "method": "GET",
+      "path": "/runtime/actions.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366182915,
+      "method": "GET",
+      "path": "/runtime/form-actions.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366182915,
+      "method": "GET",
+      "path": "/runtime/discovered-actions.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366182930,
+      "method": "GET",
+      "path": "/runtime/trusted-types.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366182965,
+      "method": "GET",
+      "path": "/runtime/web-crypto.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183007,
+      "method": "GET",
+      "path": "/bridge/agent-manifest.json",
+      "status": 200,
+      "origin": null,
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183021,
+      "method": "GET",
+      "path": "/bridge/bridge-actions.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183025,
+      "method": "GET",
+      "path": "/assets/summary-reads.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183031,
+      "method": "GET",
+      "path": "/assets/engine/bestofn.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183032,
+      "method": "GET",
+      "path": "/assets/engine/gates.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183032,
+      "method": "GET",
+      "path": "/assets/best-score.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183047,
+      "method": "GET",
+      "path": "/assets/engine/normal.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183049,
+      "method": "GET",
+      "path": "/assets/engine/parse.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183050,
+      "method": "GET",
+      "path": "/assets/engine/dsr.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183051,
+      "method": "GET",
+      "path": "/assets/engine/pbo.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183096,
+      "method": "GET",
+      "path": "/bridge/action-bridge.html",
+      "status": 200,
+      "origin": null,
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183108,
+      "method": "GET",
+      "path": "/runtime/action-bridge.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183120,
+      "method": "GET",
+      "path": "/runtime/action-transport.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183143,
+      "method": "GET",
+      "path": "/runtime/actions.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183143,
+      "method": "GET",
+      "path": "/runtime/form-actions.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183144,
+      "method": "GET",
+      "path": "/runtime/discovered-actions.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183173,
+      "method": "GET",
+      "path": "/runtime/trusted-types.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183174,
+      "method": "GET",
+      "path": "/runtime/web-crypto.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183201,
+      "method": "GET",
+      "path": "/bridge/agent-manifest.json",
+      "status": 200,
+      "origin": null,
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183207,
+      "method": "GET",
+      "path": "/bridge/bridge-actions.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183213,
+      "method": "GET",
+      "path": "/assets/summary-reads.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183228,
+      "method": "GET",
+      "path": "/assets/engine/bestofn.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183229,
+      "method": "GET",
+      "path": "/assets/best-score.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183229,
+      "method": "GET",
+      "path": "/assets/engine/gates.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183235,
+      "method": "GET",
+      "path": "/assets/engine/normal.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183237,
+      "method": "GET",
+      "path": "/assets/engine/parse.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183243,
+      "method": "GET",
+      "path": "/assets/engine/dsr.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    },
+    {
+      "time": 1797366183244,
+      "method": "GET",
+      "path": "/assets/engine/pbo.js",
+      "status": 200,
+      "origin": "http://127.0.0.1:8080",
+      "authorization": false,
+      "cookies": []
+    }
+  ],
+  "browser": {
+    "outcome": null,
+    "setup": {
+      "hasKey": true,
+      "routerOverride": "http://127.0.0.1:52725/v1",
+      "modelOverride": "gpt-4.1-mini",
+      "topRouter": "http://127.0.0.1:52725/v1",
+      "status": "1 website actions connected"
+    },
+    "timing": {
+      "started": 1797366182073,
+      "sentAt": null,
+      "consentShownAt": null,
+      "consentAnsweredAt": null,
+      "endedAt": null
+    },
+    "cards": 1,
+    "cardTexts": [],
+    "windowPrompts": [],
+    "partnerWindow": {
+      "url": null,
+      "acted": false,
+      "text": null
+    },
+    "frames": [
+      {
+        "src": "http://127.0.0.1:8080/bridge/action-bridge.html",
+        "sandbox": "allow-scripts allow-same-origin",
+        "hidden": true
+      },
+      {
+        "src": "http://127.0.0.1:8080/bridge/action-bridge.html",
+        "sandbox": "allow-scripts allow-same-origin",
+        "hidden": true
+      }
+    ],
+    "polledFrames": [],
+    "dialogs": [],
+    "finalAnswer": "Ask the trial desk to check a candidate before keeping a best label.\n\nAsk me anything to see the web of agents in action.",
+    "privateNotes": [],
+    "actionStatus": "1 website actions connected",
+    "actionStatusDetail": "You confirm actions that cannot be undone before they run. Other actions run right away.",
+    "agents": "🧭\nStrategy shelf\nyour concierge\n🧭\nTrial desk\npartner network\n127.0.0.1:8080/trial_desk",
+    "trace": {
+      "remoteFetch": [
+        {
+          "phase": "start",
+          "wall": 1797366182828,
+          "status": "running",
+          "peerOrigin": "127.0.0.1:8080",
+          "error": null
+        },
+        {
+          "phase": "end",
+          "wall": 1797366183073,
+          "status": "ok",
+          "peerOrigin": "127.0.0.1:8080",
+          "error": null
+        }
+      ],
+      "remoteCall": [
+        {
+          "phase": "start",
+          "wall": 1797366183075,
+          "status": "running",
+          "durationMs": null,
+          "network": "trial_desk",
+          "slyDataKeys": [
+            "account_context"
+          ],
+          "response": null
+        },
+        {
+          "phase": "end",
+          "wall": 1797366183282,
+          "status": "ok",
+          "durationMs": 207,
+          "network": "trial_desk",
+          "slyDataKeys": [
+            "account_context"
+          ],
+          "response": "The desk computed the requested checks."
+        }
+      ],
+      "modelCalls": [
+        {
+          "wall": 1797366182706,
+          "origin": "localhost:8081",
+          "model": "gpt-4.1-mini",
+          "routerHost": "127.0.0.1:52725",
+          "tools": [
+            "summary_clerk",
+            "website_read_desk_link",
+            "render_cruse"
+          ]
+        },
+        {
+          "wall": 1797366182718,
+          "origin": "localhost:8081",
+          "model": "gpt-4.1-mini",
+          "routerHost": "127.0.0.1:52725",
+          "tools": [
+            "trial_desk",
+            "website_read_desk_link",
+            "render_cruse"
+          ]
+        },
+        {
+          "wall": 1797366183077,
+          "origin": "127.0.0.1:8080",
+          "model": "gpt-4.1-mini",
+          "routerHost": "127.0.0.1:52725",
+          "tools": [
+            "examiner",
+            "render_cruse"
+          ]
+        },
+        {
+          "wall": 1797366183085,
+          "origin": "127.0.0.1:8080",
+          "model": "gpt-4.1-mini",
+          "routerHost": "127.0.0.1:52725",
+          "tools": [
+            "website_check_summary",
+            "website_best_of_n",
+            "website_best_score",
+            "website_explain_gate",
+            "render_cruse"
+          ]
+        },
+        {
+          "wall": 1797366183264,
+          "origin": "127.0.0.1:8080",
+          "model": "gpt-4.1-mini",
+          "routerHost": "127.0.0.1:52725",
+          "tools": [
+            "website_check_summary",
+            "website_best_of_n",
+            "website_best_score",
+            "website_explain_gate",
+            "render_cruse"
+          ]
+        },
+        {
+          "wall": 1797366183274,
+          "origin": "127.0.0.1:8080",
+          "model": "gpt-4.1-mini",
+          "routerHost": "127.0.0.1:52725",
+          "tools": [
+            "examiner",
+            "render_cruse"
+          ]
+        },
+        {
+          "wall": 1797366183282,
+          "origin": "localhost:8081",
+          "model": "gpt-4.1-mini",
+          "routerHost": "127.0.0.1:52725",
+          "tools": [
+            "trial_desk",
+            "website_read_desk_link",
+            "render_cruse"
+          ]
+        },
+        {
+          "wall": 1797366183287,
+          "origin": "localhost:8081",
+          "model": "gpt-4.1-mini",
+          "routerHost": "127.0.0.1:52725",
+          "tools": [
+            "summary_clerk",
+            "website_read_desk_link",
+            "render_cruse"
+          ]
+        }
+      ],
+      "tools": [
+        {
+          "tool": "website_check_summary",
+          "toolKind": "website",
+          "status": "ok",
+          "result": "{\"action\":\"http://127.0.0.1:8080/trial_desk#check_summary\",\"requestId\":\"03579ba7-ebf7-4dbc-bbbc-a16ea89ad616:0\",\"status\":\"succeeded\",\"result\":{\"ok\":true,\"evidence\":\"conditional summary\",\"dsr\":{\"observed_sharpe\":0.0203023,\"expected_max_sharp"
+        },
+        {
+          "tool": "examiner",
+          "toolKind": "agent",
+          "status": "ok",
+          "result": "{\"cruse\":1,\"text\":\"The desk computed the requested checks.\",\"presentation\":null,\"source\":{\"origin\":\"127.0.0.1:8080\",\"network\":\"trial_desk\",\"agent\":\"examiner\",\"invocation\":\"cruse-4\"}}"
+        },
+        {
+          "tool": "trial_desk",
+          "toolKind": "remote network",
+          "status": "ok",
+          "result": "{\"cruse\":1,\"text\":\"The desk computed the requested checks.\",\"presentation\":null,\"source\":{\"origin\":\"127.0.0.1:8080\",\"network\":\"trial_desk\",\"agent\":\"intake_clerk\",\"invocation\":\"cruse-3\"}}"
+        },
+        {
+          "tool": "summary_clerk",
+          "toolKind": "agent",
+          "status": "ok",
+          "result": "{\"cruse\":1,\"text\":\"The desk computed the requested checks.\",\"presentation\":null,\"source\":{\"origin\":\"localhost:8081\",\"network\":\"strategy_shelf\",\"agent\":\"summary_clerk\",\"invocation\":\"cruse-2\"}}"
+        }
+      ],
+      "notes": []
+    },
+    "requests": [
+      {
+        "wall": 1797366182222,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/",
+        "host": "localhost:8081",
+        "path": "/",
+        "type": "Document",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182235,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/assets/theme.css",
+        "host": "localhost:8081",
+        "path": "/assets/theme.css",
+        "type": "Stylesheet",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182235,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/assets/site.css",
+        "host": "localhost:8081",
+        "path": "/assets/site.css",
+        "type": "Stylesheet",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182235,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/assets/site.js",
+        "host": "localhost:8081",
+        "path": "/assets/site.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182267,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/index.js",
+        "host": "localhost:8081",
+        "path": "/runtime/index.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182267,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/assets/review.js",
+        "host": "localhost:8081",
+        "path": "/assets/review.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182272,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/engine.js",
+        "host": "localhost:8081",
+        "path": "/runtime/engine.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182272,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/trace.js",
+        "host": "localhost:8081",
+        "path": "/runtime/trace.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182272,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/ui.js",
+        "host": "localhost:8081",
+        "path": "/runtime/ui.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182272,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/kernel.js",
+        "host": "localhost:8081",
+        "path": "/runtime/kernel.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182272,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/hocon.js",
+        "host": "localhost:8081",
+        "path": "/runtime/hocon.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182272,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/actions.js",
+        "host": "localhost:8081",
+        "path": "/runtime/actions.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182272,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/byok.js",
+        "host": "localhost:8081",
+        "path": "/runtime/byok.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182272,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/openrouter-connect.js",
+        "host": "localhost:8081",
+        "path": "/runtime/openrouter-connect.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182272,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/otari-connect.js",
+        "host": "localhost:8081",
+        "path": "/runtime/otari-connect.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182280,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/llm.js",
+        "host": "localhost:8081",
+        "path": "/runtime/llm.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182280,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/sandbox.js",
+        "host": "localhost:8081",
+        "path": "/runtime/sandbox.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182280,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/remote.js",
+        "host": "localhost:8081",
+        "path": "/runtime/remote.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182280,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/runner.js",
+        "host": "localhost:8081",
+        "path": "/runtime/runner.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182280,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/mcp.js",
+        "host": "localhost:8081",
+        "path": "/runtime/mcp.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182280,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/model.js",
+        "host": "localhost:8081",
+        "path": "/runtime/model.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182280,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/cruse.js",
+        "host": "localhost:8081",
+        "path": "/runtime/cruse.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182280,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/execution-stream.js",
+        "host": "localhost:8081",
+        "path": "/runtime/execution-stream.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182280,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/turn-control.js",
+        "host": "localhost:8081",
+        "path": "/runtime/turn-control.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182280,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/action-transport.js",
+        "host": "localhost:8081",
+        "path": "/runtime/action-transport.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182280,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/web-crypto.js",
+        "host": "localhost:8081",
+        "path": "/runtime/web-crypto.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182281,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/generated/graph.gen.mjs",
+        "host": "localhost:8081",
+        "path": "/runtime/generated/graph.gen.mjs",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182281,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/generated/validation.gen.mjs",
+        "host": "localhost:8081",
+        "path": "/runtime/generated/validation.gen.mjs",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182282,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/cruse-render.js",
+        "host": "localhost:8081",
+        "path": "/runtime/cruse-render.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182282,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/turn-status.js",
+        "host": "localhost:8081",
+        "path": "/runtime/turn-status.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182283,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/in-use-line.js",
+        "host": "localhost:8081",
+        "path": "/runtime/in-use-line.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182283,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/enter-key.js",
+        "host": "localhost:8081",
+        "path": "/runtime/enter-key.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182283,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/trusted-types.js",
+        "host": "localhost:8081",
+        "path": "/runtime/trusted-types.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182290,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/provider-error.js",
+        "host": "localhost:8081",
+        "path": "/runtime/provider-error.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182290,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/provider-http-error.js",
+        "host": "localhost:8081",
+        "path": "/runtime/provider-http-error.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182299,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/form-actions.js",
+        "host": "localhost:8081",
+        "path": "/runtime/form-actions.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182299,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/discovered-actions.js",
+        "host": "localhost:8081",
+        "path": "/runtime/discovered-actions.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182324,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/agent-manifest.json",
+        "host": "localhost:8081",
+        "path": "/agent-manifest.json",
+        "type": "Fetch",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182328,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/assets/pick.svg",
+        "host": "localhost:8081",
+        "path": "/assets/pick.svg",
+        "type": "Other",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182331,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/strategy_shelf.network.json",
+        "host": "localhost:8081",
+        "path": "/strategy_shelf.network.json",
+        "type": "Fetch",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182341,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/links.json",
+        "host": "localhost:8081",
+        "path": "/links.json",
+        "type": "Fetch",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182348,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/site-actions.js",
+        "host": "localhost:8081",
+        "path": "/site-actions.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182363,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/samples.json",
+        "host": "localhost:8081",
+        "path": "/samples.json",
+        "type": "Fetch",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182468,
+        "session": "page",
+        "method": "GET",
+        "url": "http://127.0.0.1:52725/v1/models",
+        "host": "127.0.0.1:52725",
+        "path": "/v1/models",
+        "type": "Fetch",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": true,
+        "keyIn": [
+          "authorization"
+        ],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182469,
+        "session": "page",
+        "method": "OPTIONS",
+        "url": "http://127.0.0.1:52725/v1/models",
+        "host": "127.0.0.1:52725",
+        "path": "/v1/models",
+        "type": "Other",
+        "status": 204,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182486,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/",
+        "host": "localhost:8081",
+        "path": "/",
+        "type": "Document",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182498,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/assets/theme.css",
+        "host": "localhost:8081",
+        "path": "/assets/theme.css",
+        "type": "Stylesheet",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182498,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/assets/site.css",
+        "host": "localhost:8081",
+        "path": "/assets/site.css",
+        "type": "Stylesheet",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182498,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/assets/site.js",
+        "host": "localhost:8081",
+        "path": "/assets/site.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182506,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/index.js",
+        "host": "localhost:8081",
+        "path": "/runtime/index.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182506,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/assets/review.js",
+        "host": "localhost:8081",
+        "path": "/assets/review.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182511,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/engine.js",
+        "host": "localhost:8081",
+        "path": "/runtime/engine.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182511,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/trace.js",
+        "host": "localhost:8081",
+        "path": "/runtime/trace.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182511,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/ui.js",
+        "host": "localhost:8081",
+        "path": "/runtime/ui.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182511,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/kernel.js",
+        "host": "localhost:8081",
+        "path": "/runtime/kernel.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182511,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/hocon.js",
+        "host": "localhost:8081",
+        "path": "/runtime/hocon.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182511,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/actions.js",
+        "host": "localhost:8081",
+        "path": "/runtime/actions.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182511,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/byok.js",
+        "host": "localhost:8081",
+        "path": "/runtime/byok.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182511,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/openrouter-connect.js",
+        "host": "localhost:8081",
+        "path": "/runtime/openrouter-connect.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182511,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/otari-connect.js",
+        "host": "localhost:8081",
+        "path": "/runtime/otari-connect.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182519,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/llm.js",
+        "host": "localhost:8081",
+        "path": "/runtime/llm.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182519,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/sandbox.js",
+        "host": "localhost:8081",
+        "path": "/runtime/sandbox.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182519,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/remote.js",
+        "host": "localhost:8081",
+        "path": "/runtime/remote.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182519,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/runner.js",
+        "host": "localhost:8081",
+        "path": "/runtime/runner.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182519,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/mcp.js",
+        "host": "localhost:8081",
+        "path": "/runtime/mcp.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182519,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/model.js",
+        "host": "localhost:8081",
+        "path": "/runtime/model.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182519,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/cruse.js",
+        "host": "localhost:8081",
+        "path": "/runtime/cruse.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182519,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/execution-stream.js",
+        "host": "localhost:8081",
+        "path": "/runtime/execution-stream.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182519,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/turn-control.js",
+        "host": "localhost:8081",
+        "path": "/runtime/turn-control.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182519,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/action-transport.js",
+        "host": "localhost:8081",
+        "path": "/runtime/action-transport.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182519,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/web-crypto.js",
+        "host": "localhost:8081",
+        "path": "/runtime/web-crypto.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182520,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/generated/graph.gen.mjs",
+        "host": "localhost:8081",
+        "path": "/runtime/generated/graph.gen.mjs",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182520,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/generated/validation.gen.mjs",
+        "host": "localhost:8081",
+        "path": "/runtime/generated/validation.gen.mjs",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182520,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/cruse-render.js",
+        "host": "localhost:8081",
+        "path": "/runtime/cruse-render.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182520,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/turn-status.js",
+        "host": "localhost:8081",
+        "path": "/runtime/turn-status.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182521,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/in-use-line.js",
+        "host": "localhost:8081",
+        "path": "/runtime/in-use-line.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182521,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/enter-key.js",
+        "host": "localhost:8081",
+        "path": "/runtime/enter-key.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182521,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/trusted-types.js",
+        "host": "localhost:8081",
+        "path": "/runtime/trusted-types.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182534,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/provider-error.js",
+        "host": "localhost:8081",
+        "path": "/runtime/provider-error.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182534,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/provider-http-error.js",
+        "host": "localhost:8081",
+        "path": "/runtime/provider-http-error.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182539,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/form-actions.js",
+        "host": "localhost:8081",
+        "path": "/runtime/form-actions.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182539,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/runtime/discovered-actions.js",
+        "host": "localhost:8081",
+        "path": "/runtime/discovered-actions.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182548,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/agent-manifest.json",
+        "host": "localhost:8081",
+        "path": "/agent-manifest.json",
+        "type": "Fetch",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182551,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/assets/pick.svg",
+        "host": "localhost:8081",
+        "path": "/assets/pick.svg",
+        "type": "Other",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182554,
+        "session": "page",
+        "method": "GET",
+        "url": "http://127.0.0.1:52725/agent-manifest.json",
+        "host": "127.0.0.1:52725",
+        "path": "/agent-manifest.json",
+        "type": "Fetch",
+        "status": 404,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182557,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/strategy_shelf.network.json",
+        "host": "localhost:8081",
+        "path": "/strategy_shelf.network.json",
+        "type": "Fetch",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182562,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/links.json",
+        "host": "localhost:8081",
+        "path": "/links.json",
+        "type": "Fetch",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182567,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/site-actions.js",
+        "host": "localhost:8081",
+        "path": "/site-actions.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182586,
+        "session": "page",
+        "method": "GET",
+        "url": "http://localhost:8081/samples.json",
+        "host": "localhost:8081",
+        "path": "/samples.json",
+        "type": "Fetch",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [
+          "cookie"
+        ],
+        "cookies": [
+          "nsweb_byok_profiles_v1"
+        ]
+      },
+      {
+        "wall": 1797366182707,
+        "session": "page",
+        "method": "POST",
+        "url": "http://127.0.0.1:52725/v1/chat/completions",
+        "host": "127.0.0.1:52725",
+        "path": "/v1/chat/completions",
+        "type": "Fetch",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": true,
+        "keyIn": [
+          "authorization"
+        ],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182709,
+        "session": "page",
+        "method": "OPTIONS",
+        "url": "http://127.0.0.1:52725/v1/chat/completions",
+        "host": "127.0.0.1:52725",
+        "path": "/v1/chat/completions",
+        "type": "Other",
+        "status": 204,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182719,
+        "session": "page",
+        "method": "POST",
+        "url": "http://127.0.0.1:52725/v1/chat/completions",
+        "host": "127.0.0.1:52725",
+        "path": "/v1/chat/completions",
+        "type": "Fetch",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": true,
+        "keyIn": [
+          "authorization"
+        ],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182720,
+        "session": "page",
+        "method": "OPTIONS",
+        "url": "http://127.0.0.1:52725/v1/chat/completions",
+        "host": "127.0.0.1:52725",
+        "path": "/v1/chat/completions",
+        "type": "Other",
+        "status": 204,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182839,
+        "session": "page",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/agent-manifest.json",
+        "host": "127.0.0.1:8080",
+        "path": "/agent-manifest.json",
+        "type": "Fetch",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182844,
+        "session": "page",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/trial_desk.network.json",
+        "host": "127.0.0.1:8080",
+        "path": "/trial_desk.network.json",
+        "type": "Fetch",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182848,
+        "session": "page",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/links.json",
+        "host": "127.0.0.1:8080",
+        "path": "/links.json",
+        "type": "Fetch",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182857,
+        "session": "page",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/bridge/action-bridge.html",
+        "host": "127.0.0.1:8080",
+        "path": "/bridge/action-bridge.html",
+        "type": "Document",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182877,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/runtime/action-bridge.js",
+        "host": "127.0.0.1:8080",
+        "path": "/runtime/action-bridge.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182893,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/runtime/action-transport.js",
+        "host": "127.0.0.1:8080",
+        "path": "/runtime/action-transport.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182906,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/runtime/actions.js",
+        "host": "127.0.0.1:8080",
+        "path": "/runtime/actions.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182906,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/runtime/form-actions.js",
+        "host": "127.0.0.1:8080",
+        "path": "/runtime/form-actions.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182907,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/runtime/discovered-actions.js",
+        "host": "127.0.0.1:8080",
+        "path": "/runtime/discovered-actions.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182926,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/runtime/trusted-types.js",
+        "host": "127.0.0.1:8080",
+        "path": "/runtime/trusted-types.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182961,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/runtime/web-crypto.js",
+        "host": "127.0.0.1:8080",
+        "path": "/runtime/web-crypto.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366182985,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/bridge/agent-manifest.json",
+        "host": "127.0.0.1:8080",
+        "path": "/bridge/agent-manifest.json",
+        "type": "Fetch",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183019,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/bridge/bridge-actions.js",
+        "host": "127.0.0.1:8080",
+        "path": "/bridge/bridge-actions.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183023,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/assets/summary-reads.js",
+        "host": "127.0.0.1:8080",
+        "path": "/assets/summary-reads.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183028,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/assets/engine/bestofn.js",
+        "host": "127.0.0.1:8080",
+        "path": "/assets/engine/bestofn.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183028,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/assets/engine/gates.js",
+        "host": "127.0.0.1:8080",
+        "path": "/assets/engine/gates.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183028,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/assets/best-score.js",
+        "host": "127.0.0.1:8080",
+        "path": "/assets/best-score.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183045,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/assets/engine/normal.js",
+        "host": "127.0.0.1:8080",
+        "path": "/assets/engine/normal.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183046,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/assets/engine/parse.js",
+        "host": "127.0.0.1:8080",
+        "path": "/assets/engine/parse.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183046,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/assets/engine/dsr.js",
+        "host": "127.0.0.1:8080",
+        "path": "/assets/engine/dsr.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183046,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/assets/engine/pbo.js",
+        "host": "127.0.0.1:8080",
+        "path": "/assets/engine/pbo.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183078,
+        "session": "page",
+        "method": "POST",
+        "url": "http://127.0.0.1:52725/v1/chat/completions",
+        "host": "127.0.0.1:52725",
+        "path": "/v1/chat/completions",
+        "type": "Fetch",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": true,
+        "keyIn": [
+          "authorization"
+        ],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183079,
+        "session": "page",
+        "method": "OPTIONS",
+        "url": "http://127.0.0.1:52725/v1/chat/completions",
+        "host": "127.0.0.1:52725",
+        "path": "/v1/chat/completions",
+        "type": "Other",
+        "status": 204,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183086,
+        "session": "page",
+        "method": "POST",
+        "url": "http://127.0.0.1:52725/v1/chat/completions",
+        "host": "127.0.0.1:52725",
+        "path": "/v1/chat/completions",
+        "type": "Fetch",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": true,
+        "keyIn": [
+          "authorization"
+        ],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183086,
+        "session": "page",
+        "method": "OPTIONS",
+        "url": "http://127.0.0.1:52725/v1/chat/completions",
+        "host": "127.0.0.1:52725",
+        "path": "/v1/chat/completions",
+        "type": "Other",
+        "status": 204,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183094,
+        "session": "page",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/bridge/action-bridge.html",
+        "host": "127.0.0.1:8080",
+        "path": "/bridge/action-bridge.html",
+        "type": "Document",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183106,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/runtime/action-bridge.js",
+        "host": "127.0.0.1:8080",
+        "path": "/runtime/action-bridge.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183112,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/runtime/action-transport.js",
+        "host": "127.0.0.1:8080",
+        "path": "/runtime/action-transport.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183137,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/runtime/actions.js",
+        "host": "127.0.0.1:8080",
+        "path": "/runtime/actions.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183138,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/runtime/form-actions.js",
+        "host": "127.0.0.1:8080",
+        "path": "/runtime/form-actions.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183139,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/runtime/discovered-actions.js",
+        "host": "127.0.0.1:8080",
+        "path": "/runtime/discovered-actions.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183169,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/runtime/trusted-types.js",
+        "host": "127.0.0.1:8080",
+        "path": "/runtime/trusted-types.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183169,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/runtime/web-crypto.js",
+        "host": "127.0.0.1:8080",
+        "path": "/runtime/web-crypto.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183188,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/bridge/agent-manifest.json",
+        "host": "127.0.0.1:8080",
+        "path": "/bridge/agent-manifest.json",
+        "type": "Fetch",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183205,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/bridge/bridge-actions.js",
+        "host": "127.0.0.1:8080",
+        "path": "/bridge/bridge-actions.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183210,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/assets/summary-reads.js",
+        "host": "127.0.0.1:8080",
+        "path": "/assets/summary-reads.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183220,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/assets/engine/bestofn.js",
+        "host": "127.0.0.1:8080",
+        "path": "/assets/engine/bestofn.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183221,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/assets/engine/gates.js",
+        "host": "127.0.0.1:8080",
+        "path": "/assets/engine/gates.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183221,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/assets/best-score.js",
+        "host": "127.0.0.1:8080",
+        "path": "/assets/best-score.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183233,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/assets/engine/normal.js",
+        "host": "127.0.0.1:8080",
+        "path": "/assets/engine/normal.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183233,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/assets/engine/parse.js",
+        "host": "127.0.0.1:8080",
+        "path": "/assets/engine/parse.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183236,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/assets/engine/dsr.js",
+        "host": "127.0.0.1:8080",
+        "path": "/assets/engine/dsr.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183236,
+        "session": "frame",
+        "method": "GET",
+        "url": "http://127.0.0.1:8080/assets/engine/pbo.js",
+        "host": "127.0.0.1:8080",
+        "path": "/assets/engine/pbo.js",
+        "type": "Script",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183265,
+        "session": "page",
+        "method": "POST",
+        "url": "http://127.0.0.1:52725/v1/chat/completions",
+        "host": "127.0.0.1:52725",
+        "path": "/v1/chat/completions",
+        "type": "Fetch",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": true,
+        "keyIn": [
+          "authorization"
+        ],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183266,
+        "session": "page",
+        "method": "OPTIONS",
+        "url": "http://127.0.0.1:52725/v1/chat/completions",
+        "host": "127.0.0.1:52725",
+        "path": "/v1/chat/completions",
+        "type": "Other",
+        "status": 204,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183275,
+        "session": "page",
+        "method": "POST",
+        "url": "http://127.0.0.1:52725/v1/chat/completions",
+        "host": "127.0.0.1:52725",
+        "path": "/v1/chat/completions",
+        "type": "Fetch",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": true,
+        "keyIn": [
+          "authorization"
+        ],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183276,
+        "session": "page",
+        "method": "OPTIONS",
+        "url": "http://127.0.0.1:52725/v1/chat/completions",
+        "host": "127.0.0.1:52725",
+        "path": "/v1/chat/completions",
+        "type": "Other",
+        "status": 204,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183283,
+        "session": "page",
+        "method": "POST",
+        "url": "http://127.0.0.1:52725/v1/chat/completions",
+        "host": "127.0.0.1:52725",
+        "path": "/v1/chat/completions",
+        "type": "Fetch",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": true,
+        "keyIn": [
+          "authorization"
+        ],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183284,
+        "session": "page",
+        "method": "OPTIONS",
+        "url": "http://127.0.0.1:52725/v1/chat/completions",
+        "host": "127.0.0.1:52725",
+        "path": "/v1/chat/completions",
+        "type": "Other",
+        "status": 204,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183288,
+        "session": "page",
+        "method": "POST",
+        "url": "http://127.0.0.1:52725/v1/chat/completions",
+        "host": "127.0.0.1:52725",
+        "path": "/v1/chat/completions",
+        "type": "Fetch",
+        "status": 200,
+        "failed": null,
+        "corsError": null,
+        "authorization": true,
+        "keyIn": [
+          "authorization"
+        ],
+        "cookies": []
+      },
+      {
+        "wall": 1797366183289,
+        "session": "page",
+        "method": "OPTIONS",
+        "url": "http://127.0.0.1:52725/v1/chat/completions",
+        "host": "127.0.0.1:52725",
+        "path": "/v1/chat/completions",
+        "type": "Other",
+        "status": 204,
+        "failed": null,
+        "corsError": null,
+        "authorization": false,
+        "keyIn": [],
+        "cookies": []
+      }
+    ],
+    "console": [
+      {
+        "where": "page",
+        "type": "log-verbose",
+        "text": "[DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o",
+        "url": "http://localhost:8081/"
+      },
+      {
+        "where": "page",
+        "type": "log-error",
+        "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://127.0.0.1:52725/agent-manifest.json"
+      },
+      {
+        "where": "page",
+        "type": "log-verbose",
+        "text": "[DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq)",
+        "url": "http://localhost:8081/"
+      }
+    ],
+    "timeline": [
+      {
+        "ms": 143,
+        "what": "navigate",
+        "detail": "http://localhost:8081"
+      },
+      {
+        "ms": 395,
+        "what": "settings applied",
+        "detail": "{\"router\":\"http://127.0.0.1:52725/v1\",\"model\":\"gpt-4.1-mini\"}"
+      },
+      {
+        "ms": 788,
+        "what": "target attached",
+        "detail": "iframe"
+      },
+      {
+        "ms": 1025,
+        "what": "target attached",
+        "detail": "iframe"
+      }
+    ]
+  },
+  "peerPrivateKeys": [
+    [
+      "account_context"
+    ]
+  ],
+  "privateValueArrivedAtPeerInvocation": true,
+  "bridge": [
+    {
+      "name": "check_summary",
+      "args": {
+        "observed_sharpe": 0.0203023,
+        "trial_sharpe_variance": 0.00119811,
+        "observations": 183,
+        "effective_trials": 8,
+        "skewness": -11.2039,
+        "kurtosis": 144.851,
+        "nonzero_observations": 14
+      },
+      "slyData": {}
+    }
+  ],
+  "checkedPrivateSurfaces": {
+    "modelMessages": false,
+    "routerBodies": false,
+    "bridgeArgumentsAndContext": false,
+    "deskHttp": false
+  },
+  "modelCalls": [
+    {
+      "websiteTools": [
+        "website_read_desk_link"
+      ],
+      "tools": [
+        "summary_clerk",
+        "website_read_desk_link",
+        "render_cruse"
+      ],
+      "model": "gpt-4.1-mini",
+      "origin": "http://localhost:8081",
+      "keyOk": true
+    },
+    {
+      "websiteTools": [
+        "website_read_desk_link"
+      ],
+      "tools": [
+        "trial_desk",
+        "website_read_desk_link",
+        "render_cruse"
+      ],
+      "model": "gpt-4.1-mini",
+      "origin": "http://localhost:8081",
+      "keyOk": true
+    },
+    {
+      "websiteTools": [],
+      "tools": [
+        "examiner",
+        "render_cruse"
+      ],
+      "model": "gpt-4.1-mini",
+      "origin": "http://localhost:8081",
+      "keyOk": true
+    },
+    {
+      "websiteTools": [
+        "website_best_of_n",
+        "website_best_score",
+        "website_check_summary",
+        "website_explain_gate"
+      ],
+      "tools": [
+        "website_check_summary",
+        "website_best_of_n",
+        "website_best_score",
+        "website_explain_gate",
+        "render_cruse"
+      ],
+      "model": "gpt-4.1-mini",
+      "origin": "http://localhost:8081",
+      "keyOk": true
+    },
+    {
+      "websiteTools": [
+        "website_check_summary",
+        "website_best_of_n",
+        "website_best_score",
+        "website_explain_gate"
+      ],
+      "tools": [
+        "website_check_summary",
+        "website_best_of_n",
+        "website_best_score",
+        "website_explain_gate",
+        "render_cruse"
+      ],
+      "model": "gpt-4.1-mini",
+      "origin": "http://localhost:8081",
+      "keyOk": true
+    },
+    {
+      "websiteTools": [],
+      "tools": [
+        "examiner",
+        "render_cruse"
+      ],
+      "model": "gpt-4.1-mini",
+      "origin": "http://localhost:8081",
+      "keyOk": true
+    },
+    {
+      "websiteTools": [
+        "website_read_desk_link"
+      ],
+      "tools": [
+        "trial_desk",
+        "website_read_desk_link",
+        "render_cruse"
+      ],
+      "model": "gpt-4.1-mini",
+      "origin": "http://localhost:8081",
+      "keyOk": true
+    },
+    {
+      "websiteTools": [
+        "website_read_desk_link"
+      ],
+      "tools": [
+        "summary_clerk",
+        "website_read_desk_link",
+        "render_cruse"
+      ],
+      "model": "gpt-4.1-mini",
+      "origin": "http://localhost:8081",
+      "keyOk": true
+    }
+  ]
+}

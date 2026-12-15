@@ -1,0 +1,14 @@
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 20:26:53 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=0ZWEMwRixo3wPc2fstKfI5Hhj4my8hfCT%2FnbmZ0%2BJkIPTdnXHnoCi4R9h3XvaEVV6knjyv0eGYhnOFS8%2BjPu7NzgFKtoOgMAB36lmqqE2vrPyw6IHt7YDSuPWjhnFPqAnvVHyBHLH3Qr"}]}
+Server: cloudflare
+CF-RAY: a6a82f93ec5a4a00-TPE
+alt-svc: h3=":443"; ma=86400

@@ -1,5 +1,7 @@
 /.omx/
 /dist/
+/node_modules/
+/.wrangler/
 /shelf/runtime/
 /.m1-oracle-*/
 __pycache__/

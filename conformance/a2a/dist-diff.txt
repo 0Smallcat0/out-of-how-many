@@ -1,0 +1,5 @@
+ /dev/null => dist/desk/.well-known/agent-card.json | 88 ++++++++++++++++++++++
+ {.omx/a2a-before => dist}/desk/CALLING.md          | 39 +++++-----
+ {.omx/a2a-before => dist}/desk/_headers            |  4 +
+ /dev/null => dist/desk/_routes.json                |  1 +
+ 4 files changed, 115 insertions(+), 17 deletions(-)

@@ -1,0 +1,5 @@
+stage desk 0
+stage shelf 0
+capture desk 0
+capture shelf 0
+M3 0

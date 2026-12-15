@@ -8,6 +8,7 @@ Production roots are `https://outofhowmany.pages.dev/` and `https://strategy-she
 
 | Plan item | Artifact or check | Loopback and build evidence | Live HTTPS |
 | --- | --- | --- | --- |
+| A2A | Four read-only desk checks over A2A 1.0 and 0.3 | [Tests](a2a/tests.txt), [SDK calls](a2a/sdk-local.txt), [desk Stage 1](a2a/desk-local.txt), [build comparison](a2a/dist-diff.txt) | [Agent card](https://outofhowmany.pages.dev/.well-known/agent-card.json), [HTTP checks](a2a/http.txt), [SDK calls](a2a/sdk-live.txt), [four checks in both versions](a2a/verification.txt), [desk](a2a/desk-live.txt) and [shelf](a2a/shelf-live.txt) scripted Stage 1, [consent outcomes](a2a/flow.txt) |
 | S1 | Stage 1 scripted checks at PR #224 (`e467ca2`) | [Shelf PASS](s1/shelf-local.txt), [build](s1/build-local.txt), [browser checks](s1/runs.txt) | [Desk PASS](s1/desk-live.txt), [shelf PASS](s1/shelf-live.txt), [desk chat](s1/desk-live.png), [shelf chat](s1/shelf-live.png), [consent](s1/consent.png), [approval and refusal](s1/flow.txt), [desk partner](s1/partner-desk.txt), [shelf partner](s1/partner-shelf.txt). The checker skipped real model requests. |
 | A1 | Public URL over HTTPS | — | [Desk response headers and hashes](m3/desk-http.txt), [shelf response headers and hashes](m3/shelf-http.txt) |
 | A2 | Public network JSON | [Desk build](m5-fix/build-desk.txt), [shelf build](m5-fix/build-shelf.txt), [HTTPS example build and origin audit](m5-fix/https-build.txt) | [Production build](m3/build.txt), [desk partner check](m3/partner-desk.txt), [shelf partner check](m3/partner-shelf.txt) |

@@ -1,0 +1,14 @@
+HTTP/1.1 204 No Content
+Date: Tue, 15 Dec 2026 20:28:36 GMT
+Content-Type: application/json
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: no-store
+Access-Control-Allow-Headers: Content-Type, A2A-Version, A2A-Extensions
+Access-Control-Allow-Methods: POST, OPTIONS
+Access-Control-Max-Age: 86400
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=6FE1Zx9l%2F4HZ7A77edlT64wVYt%2BcPSEiqEUd2abVrb4iUEFB%2BEckczjFwB0SuWBjXQ8q3CjlizFtqAQIIVAUXP%2FrZBg0URcYvouoEAc3e7S1fftIHF6WYMemMl6EXdbP495rFPJxg8aq"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a83217bad34a62-TPE
+alt-svc: h3=":443"; ma=86400

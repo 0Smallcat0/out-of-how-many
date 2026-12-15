@@ -1,0 +1,5 @@
+Bridge catalog received by http://localhost:8081 from http://127.0.0.1:8080/trial_desk:
+best_of_n (read, bridge)
+best_score (read, bridge)
+check_summary (read, bridge)
+explain_gate (read, bridge)

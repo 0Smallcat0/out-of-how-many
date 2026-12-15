@@ -1,0 +1,5 @@
+agent-manifest.json HTTP/1.1 200 OK headers match except volatile edge metadata, SHA256 7B2C7AE1DF991E1C4CA65FE20A30856DC09F0F5F8A91BA5A2065D46FC44FEE09 identical before, after and dist
+trial_desk.network.json HTTP/1.1 200 OK headers match except volatile edge metadata, SHA256 46C0A1C285105D9D3E52926273A400488BD851FD36C57AAFC5666FE711BEC007 identical before, after and dist
+links.json HTTP/1.1 200 OK headers match except volatile edge metadata, SHA256 B0E7F3E76883FA26CDD016D3EAF9557A2C1D36D8B8CDE48E34963E1E6AF455F3 identical before, after and dist
+out-of-how-many.js HTTP/1.1 200 OK headers match except volatile edge metadata, SHA256 21C9F9EE68C1670F1A333B09AADCE2CA5EBC00A886D157221398CF8A8984E13B identical before, after and dist
+runtime/sandbox-worker.js HTTP/1.1 200 OK headers match except volatile edge metadata, SHA256 BC087B21C5D5424466FF890A9DE2E62E4CD563D58D00E6CC2184D7EB02CF139E identical before, after and dist

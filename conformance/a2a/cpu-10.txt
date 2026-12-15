@@ -1,0 +1,10 @@
+v26.15.0 threadCpuUsage ms/request, warm bundle, 7 batches. Includes HTTP, SDK and reading the response.
+check_summary {"observed_sharpe":0.0203023,"trial_sharpe_variance":0.00119811,"observations":9007199254740991,"effective_trials":1000000,"skewness":-11.2039,"kurtosis":144.851,"nonzero_observations":9007199254740991} ok
+n 500 CPU, wall [median, max] ms [ '0.2200', '0.4360' ] [ '0.2186', '0.4126' ]
+best_of_n {"observed":2,"trials":1000000} ok
+n 500 CPU, wall [median, max] ms [ '0.1560', '0.1880' ] [ '0.1534', '0.1929' ]
+best_score {"best_correct":1000000,"average_correct":1000000,"questions":1000000,"tries":1000000} A2A accepts up to 10000 questions. Use the browser module for larger checks.
+best_score {"best_correct":10000,"average_correct":5000,"questions":10000,"tries":1000000} ok
+n 60 CPU, wall [median, max] ms [ '2.0833', '2.8667' ] [ '2.2304', '2.8042' ]
+explain_gate {"gate":9} ok
+n 500 CPU, wall [median, max] ms [ '0.3140', '0.3760' ] [ '0.6419', '0.8173' ]

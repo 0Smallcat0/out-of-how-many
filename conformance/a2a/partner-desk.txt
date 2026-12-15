@@ -1,0 +1,33 @@
+Partner network: https://outofhowmany.pages.dev/trial_desk
+Caller origin: https://strategy-shelf.pages.dev
+Read: https://outofhowmany.pages.dev/agent-manifest.json (200)
+Read: https://outofhowmany.pages.dev/trial_desk.network.json (200)
+Read: https://outofhowmany.pages.dev/links.json (200)
+Read: https://outofhowmany.pages.dev/bridge/action-bridge (200)
+Read: https://outofhowmany.pages.dev/runtime/action-bridge.js (200)
+Read: https://outofhowmany.pages.dev/bridge/agent-manifest.json (200)
+Read: https://outofhowmany.pages.dev/bridge/bridge-actions.js (200)
+
+What the partner's network can reach. It runs in this site's visitor's browser, on the visitor's key, and its instructions read every request.
+Its bridge loads https://outofhowmany.pages.dev/bridge/bridge-actions.js. The partner's agents get the reads in it that list this site's origin or "*" in callerOrigins, are in the partner's actions.agentTools, and that each agent lists in its tools. Each runs in a hidden frame on the partner's origin.
+Its front agent's instructions start: "You are the intake clerk. You can check winning question scores and trading results against the tries behind them."
+It runs on the visitor's model, or else this site's front-agent model, within this site's step limit. Below are the models it names:
+  - intake_clerk (front agent): model alibaba/qwen3.8-flash, max_steps 12
+      website action list_loaded_trials, if the partner's bridge shares it with this site
+  - examiner: model alibaba/qwen3.8-flash, max_steps 12
+      website action check_trials, if the partner's bridge shares it with this site
+      website action check_summary, if the partner's bridge shares it with this site
+      website action best_of_n, if the partner's bridge shares it with this site
+      website action best_score, if the partner's bridge shares it with this site
+      website action explain_gate, if the partner's bridge shares it with this site
+      website action run_noise_demo, if the partner's bridge shares it with this site
+      website action commit_trial, if the partner's bridge shares it with this site
+  links.json: none
+
+Add to this site:
+  allowed_peers in agent-manifest.json: "https://outofhowmany.pages.dev"
+  tools of the calling agent: "https://outofhowmany.pages.dev/trial_desk"
+  link_labels in the .hocon: "https://outofhowmany.pages.dev/trial_desk": "Trial desk" (suggested; write your own)
+  Tool name the model sees: trial_desk
+
+OK: https://outofhowmany.pages.dev/trial_desk can be called from https://strategy-shelf.pages.dev.

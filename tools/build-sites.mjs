@@ -5,6 +5,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { summaryRequest } from "../shelf/assets/review.js";
 import { shelfSamples } from "./shelf-samples.mjs";
 import { configuredOrigins, deskNetwork, deskOrigin, shelfOrigin } from "./site-origins.mjs";
+import { agentCard, maxScoreQuestions } from "./a2a-card.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const builder = fileURLToPath(new URL("../../upstream/skills/agentify-website/scripts/build_network.mjs", import.meta.url));
@@ -14,7 +15,9 @@ const provider = "https://api.otari.ai/api/v1";
 export async function renderCalling(desk = deskOrigin) {
   const template = await readFile(new URL("./CALLING.md.in", import.meta.url), "utf8");
   const { epochs } = await shelfSamples();
-  return template.replaceAll("@DESK_NETWORK@", deskNetwork.replace(deskOrigin, desk))
+  const examples = Object.fromEntries(agentCard(desk).skills.map(skill => [skill.id, skill.examples[0]]));
+  return template.replace(/@EXAMPLE_(\w+)@/g, (_, id) => examples[id])
+    .replace("@MAX_QUESTIONS@", String(maxScoreQuestions)).replaceAll("@DESK_NETWORK@", deskNetwork.replace(deskOrigin, desk))
     .replaceAll("@DESK_ORIGIN@", desk).replace("@TRADING_REQUEST@", summaryRequest(epochs));
 }
 
@@ -84,6 +87,8 @@ export async function buildSites(origins, output = path.resolve(root, "dist")) {
           return `${JSON.stringify(manifest, null, 2)}\n`;
         });
       } else {
+        await writeFile(path.join(folder, ".well-known/agent-card.json"), JSON.stringify(agentCard(origins.desk), null, 2) + "\n");
+        await writeFile(path.join(folder, "_routes.json"), '{"version":1,"include":["/a2a"],"exclude":[]}\n');
         await writeFile(path.join(folder, "CALLING.md"), await renderCalling(origins.desk));
         // The denied-origin fixture still asks for consent and then fails the
         // closed peer policy. Use the configured shelf as its denied destination.

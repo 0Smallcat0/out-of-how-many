@@ -1,0 +1,13 @@
+HTTP/1.1 405 Method Not Allowed
+Date: Tue, 15 Dec 2026 20:28:36 GMT
+Content-Type: application/json
+Content-Length: 69
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Allow: POST, OPTIONS
+Cache-Control: no-store
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=E6xsBpQJ1K1Cf6mUx7DLcfVjbc3WTfoynC7Wmni2GH%2B2AMm5JvbxZEHmvD2rla3wBefRklDJw58VsOIG3KvgGGFzCYjIFDRsBioeTbb9B%2FTmCk%2FLR1LU85QDhf7U4a%2B0AOZFeAPFI770"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a8321899e61ca0-TPE
+alt-svc: h3=":443"; ma=86400

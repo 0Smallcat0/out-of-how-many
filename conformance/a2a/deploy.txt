@@ -1,0 +1,14 @@
+
+ ⛅️ wrangler 4.154.0 (update available 4.173.1)
+───────────────────────────────────────────────
+✨ Compiled Worker successfully
+Uploading... (87/89)
+Uploading... (88/89)
+Uploading... (89/89)
+✨ Success! Uploaded 2 files (87 already uploaded) (1.13 sec)
+
+✨ Uploading _headers
+✨ Uploading Functions bundle
+✨ Uploading _routes.json
+🌎 Deploying...
+✨ Deployment complete! Take a peek over at https://f6892278.outofhowmany.pages.dev

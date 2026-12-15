@@ -1,0 +1,1 @@
+M6 browser checks passed at 1280x800 and 390x844.

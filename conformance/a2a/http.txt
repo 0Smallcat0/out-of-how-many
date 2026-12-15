@@ -1,0 +1,11 @@
+card HTTP/1.1 200 OK 0.544373 s
+Exact card bytes and generated object match. No redirect.
+options HTTP/1.1 204 No Content 0.100038 s
+get HTTP/1.1 405 Method Not Allowed 0.079118 s
+curl -sS https://outofhowmany.pages.dev/a2a -H 'Content-Type: application/json' -H 'A2A-Version: 1.0' -d '{"jsonrpc":"2.0","id":1,"method":"SendMessage","params":{"message":{"messageId":"score-1","role":"ROLE_USER","parts":[{"data":{"skill":"best_score","args":{"best_correct":39,"average_correct":32.5,"questions":50,"tries":12}},"mediaType":"application/json"}]}}}'
+post-10 HTTP/1.1 200 OK 0.278044 s
+expected {"ok":true,"evidence":"luck check on scores","chance":0.34163232037738167,"expected_best":37.866142035864314} received {"ok":true,"evidence":"luck check on scores","chance":0.3416323203773815,"expected_best":37.866142035864314}
+curl -sS https://outofhowmany.pages.dev/a2a -H 'Content-Type: application/json' -d '{"jsonrpc":"2.0","id":2,"method":"message/send","params":{"message":{"kind":"message","messageId":"gate-5","role":"user","parts":[{"kind":"data","data":{"skill":"explain_gate","args":{"gate":5}}}]}}}'
+post-03 HTTP/1.1 200 OK 0.09218 s
+expected {"ok":true,"gate":5,"explanation":"Reserve one untouched holdout and evaluate it once.","outside_page":[{"gate":5,"status":"outside this page","next":"Reserve one untouched holdout and evaluate it once."}]} received {"ok":true,"gate":5,"explanation":"Reserve one untouched holdout and evaluate it once.","outside_page":[{"gate":5,"status":"outside this page","next":"Reserve one untouched holdout and evaluate it once."}]}
+PASS card, preflight, GET and both published calls.

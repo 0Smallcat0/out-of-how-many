@@ -15,6 +15,10 @@ The page checks need no model key. The assistant needs a supported model, a brow
 
 The [caller guide](desk/CALLING.md) has working examples for a partner network, a direct bridge read and a dependency-free browser module.
 
+## A2A
+
+Clients can discover the [desk card](https://outofhowmany.pages.dev/.well-known/agent-card.json) and call the four read-only checks over A2A 1.0 or 0.3 using JSON-RPC. Send public counts or summary figures. The function stores no request data. See [Call over A2A](desk/CALLING.md#call-over-a2a) for requests and limits.
+
 ## What counting the tries changed
 
 The experiment runs 1,000 seeded searches per world. Each rule judges the same pick, chosen by the highest annualized Sharpe ratio, a measure of gains relative to swings. The noise has zero mean after costs. The full exam counts all 20 or 100 tries, including in the world where the tries have 0.8 correlation. It also checks consistency across splits and scores the pick at higher costs.
@@ -44,6 +48,7 @@ git -C ../upstream checkout c664b0f2a7b8bb9a7d2a82468dfe474c4725001a
 Run the checks from the project checkout.
 
 ```sh
+npm ci
 node --test --test-concurrency=1 tests/
 node ../upstream/skills/agentify-website/scripts/build_network.mjs desk/trial_desk.hocon --manifest desk/agent-manifest.json --check
 node tools/build-shelf.mjs --check
@@ -54,6 +59,8 @@ node tools/m6-browser.mjs
 The archive test uses the checkout's `HEAD`. Browser verification needs Chrome, a temporary profile and free loopback ports. Set `CHROME` if Chrome is outside a standard install location. The driver uses a local scripted router and a fake key. The [conformance evidence](conformance/evidence.md) lists the recorded checks.
 
 The static build writes `dist/desk` and `dist/shelf`, including the runtime in each. Their defaults are `http://127.0.0.1:8080` and `http://localhost:8081`. For a live build, set `DESK_ORIGIN` and `SHELF_ORIGIN` to the public HTTPS origins before running `tools/build-sites.mjs`. It checks both networks and audits origins, including the caller guide. Serve the build roots with the response rules in their `_headers` files.
+
+For Cloudflare Pages, run Wrangler from this project root so it bundles `functions/a2a.js`, and pass the absolute path to `dist/desk`. The desk routes file sends just `/a2a` to the function. The shelf has no function, so deploy `dist/shelf` from a working directory that has no `functions/` folder.
 
 ## Statistics and license
 

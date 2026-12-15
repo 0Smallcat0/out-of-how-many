@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","id":1,"result":{"message":{"messageId":"840c3191-6de1-40e6-9e59-4e0c56a20786","contextId":"cb48cf20-d940-4db8-9098-ad991894258d","role":"ROLE_AGENT","parts":[{"data":{"ok":true,"evidence":"luck check on scores","chance":0.3416323203773815,"expected_best":37.866142035864314},"mediaType":"application/json"},{"text":"best_score result attached as JSON."}]}}}

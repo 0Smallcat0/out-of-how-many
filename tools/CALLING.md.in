@@ -1,13 +1,10 @@
 # Use Out of How Many? in your own site
 
-For builders who show a winning result from several prompts, models, quizzes or trading tries.
-Use the count behind the pick to give readers a luck check before they act on it.
-The examples target this desk origin. Keep the network URL and origin together when changing hosts.
+Use the try count behind a winning result to check for luck. Keep the network URL and origin together when changing hosts.
 
 ## 1. Let your agent ask the desk
 
-With a current nsdeploy runtime, use this as `caller.hocon`. The URL ends in `/trial_desk`,
-the network name published in the desk manifest.
+Use this as `caller.hocon` with a current nsdeploy runtime. The URL ends in the published network name, `/trial_desk`.
 
 ```hocon
 {
@@ -24,10 +21,8 @@ the network name published in the desk manifest.
 }
 ```
 
-Set your caller manifest's closed peer policy and add the desk to `allowed_peers`.
-Here is a minimal caller manifest. Replace `YOUR_ROUTER_URL` with your model provider's API base URL.
-Set `model_name` to a model that provider serves.
-If you set a Content Security Policy, allow the desk in `connect-src` and `frame-src`.
+Use a closed peer policy and add the desk to `allowed_peers`. Allow it in `connect-src` and `frame-src` if you set a Content Security Policy.
+Replace `YOUR_ROUTER_URL` with your provider's API base URL and set `model_name` to a model it serves.
 
 ```json
 {
@@ -42,8 +37,7 @@ If you set a Content Security Policy, allow the desk in `connect-src` and `frame
 }
 ```
 
-For the explicit tool URL, the `links.json` line leaves your network's link-slot map empty.
-Build `caller.network.json` with your runtime's network builder.
+For an explicit tool URL, leave the link-slot map empty in `links.json`. Build `caller.network.json` with the runtime's network builder.
 
 ```json
 {"version":1,"networks":{"caller":{}}}
@@ -67,8 +61,7 @@ A decline, skip or transport error means the caller should report that the desk 
 
 ## 2. Call a bridge read directly
 
-Save this module beside your `runtime/` copy and call it after your visitor approves the request.
-It opens a hidden frame on the desk and needs no model key.
+Save this module beside `runtime/` and call it after visitor approval. It opens a hidden desk frame and needs no model key.
 
 ```js
 import { ActionBridgeClient } from "./runtime/action-transport.js";
@@ -81,10 +74,8 @@ export const result = await bridge.request("execute", {
 }).finally(() => bridge.dispose());
 ```
 
-Success gives `{ok:true, evidence, chance, expected_best}`. Chance is a fraction and expected best is a count.
-A refusal such as a best count above the question count gives `{ok:false, field, reason}`.
-A request that breaks the bridge schema or fails to connect rejects with an error.
-The same bridge exposes `check_summary`, `best_of_n` and `explain_gate`.
+Success gives `{ok:true, evidence, chance, expected_best}`. Chance is a fraction and expected best is a count. A best count above the question count gives `{ok:false, field, reason}`.
+Schema or connection errors reject the request. The bridge also exposes `check_summary`, `best_of_n` and `explain_gate`.
 
 ## 3. Import the module
 
@@ -101,6 +92,19 @@ It returns the same score result, or `{ok:false, field, reason}`. It also export
 Matrix rows, return fractions and cost fractions are per period. Input Sharpe and variance for a
 summary are per period. The matrix exam reports annualized Sharpe using the supplied periods per year.
 
+## Call over A2A
+
+Read the [agent card](@DESK_ORIGIN@/.well-known/agent-card.json). Send one JSON data part with `{skill,args}`.
+The two examples use A2A 1.0 and 0.3. The reply carries the result or `{ok:false, field, reason}` in a data part, unless your accepted output modes list text/plain without application/json.
+For `best_score`, A2A accepts up to @MAX_QUESTIONS@ questions. Use the browser module for larger checks.
+
+```sh
+curl -sS @DESK_ORIGIN@/a2a -H 'Content-Type: application/json' -H 'A2A-Version: 1.0' -d '{"jsonrpc":"2.0","id":1,"method":"SendMessage","params":{"message":{"messageId":"score-1","role":"ROLE_USER","parts":[{"data":@EXAMPLE_best_score@,"mediaType":"application/json"}]}}}'
+curl -sS @DESK_ORIGIN@/a2a -H 'Content-Type: application/json' -d '{"jsonrpc":"2.0","id":2,"method":"message/send","params":{"message":{"kind":"message","messageId":"gate-5","role":"user","parts":[{"kind":"data","data":@EXAMPLE_explain_gate@}]}}}'
+```
+
+Other data parts are `@EXAMPLE_best_of_n@` and `@EXAMPLE_check_summary@`.
+
 ## What travels, and what you learn
 
 - The network call loads public desk files. The request and the tool results can go to the visitor's
@@ -109,6 +113,7 @@ summary are per period. The matrix exam reports annualized Sharpe using the supp
 - A direct bridge call sends the specified arguments to the desk frame in the browser. It makes no
   model call. The import fetches code from the desk and runs it locally. Values passed to the module
   stay on the calling page.
+- An A2A call sends the arguments to a function on the desk origin. It runs the same check, returns the result and stores no request data. Send public counts or summary figures. Keep private data out.
 - The score check assumes equal chances and independence. It cannot tell whether a prompt will
   generalize to new questions. A trading summary checks the active data and the pick's score. Use
   aligned returns to assess consistency and costs. The desk cannot predict profit or examine a

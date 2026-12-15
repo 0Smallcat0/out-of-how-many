@@ -1,0 +1,17 @@
+v26.15.0 threadCpuUsage ms/request, warm bundle, 7 batches. Includes HTTP, SDK and reading the response.
+check_summary {"observed_sharpe":0.0203023,"trial_sharpe_variance":0.00119811,"observations":9007199254740991,"effective_trials":1000000,"skewness":-11.2039,"kurtosis":144.851,"nonzero_observations":9007199254740991} ok
+n 500 CPU, wall [median, max] ms [ '0.0940', '0.1560' ] [ '0.0752', '0.1603' ]
+best_of_n {"observed":2,"trials":1000000} ok
+n 500 CPU, wall [median, max] ms [ '0.0620', '0.0640' ] [ '0.0608', '0.0660' ]
+best_score {"best_correct":1000000,"average_correct":1000000,"questions":1000000,"tries":1000000} ok
+n 500 CPU, wall [median, max] ms [ '0.0620', '0.0640' ] [ '0.0489', '0.0663' ]
+best_score {"best_correct":1000000,"average_correct":500000,"questions":1000000,"tries":1000000} ok
+n 1 CPU, wall [median, max] ms [ '94.0000', '94.0000' ] [ '91.3899', '94.3065' ]
+best_score {"best_correct":20000,"average_correct":10000,"questions":20000,"tries":1000000} ok
+n 30 CPU, wall [median, max] ms [ '2.0667', '2.6000' ] [ '2.0655', '2.4373' ]
+best_score {"best_correct":10000,"average_correct":5000,"questions":10000,"tries":1000000} ok
+n 60 CPU, wall [median, max] ms [ '1.0500', '1.3000' ] [ '1.0991', '1.3467' ]
+best_score {"best_correct":5000,"average_correct":2500,"questions":5000,"tries":1000000} ok
+n 120 CPU, wall [median, max] ms [ '2.2083', '2.6083' ] [ '2.2551', '2.8116' ]
+explain_gate {"gate":9} ok
+n 500 CPU, wall [median, max] ms [ '0.2200', '0.2500' ] [ '0.2223', '0.2340' ]

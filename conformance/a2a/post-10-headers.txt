@@ -1,0 +1,12 @@
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 20:28:36 GMT
+Content-Type: application/json
+Content-Length: 375
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: no-store
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=sFZadHjdRNz5224tr%2FsFw75mWLu%2F4a8cgmtdUmMmU459mz7pejm01Ecvx8zBZMIkBnd%2BYLd7EISL%2FBhMrkqMGHTF0j5I5AcO8LJpM%2BNMsWX5f6rS2atEdP2umYC1WLE7sA%2FLC0VBoFf5"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a8321add344a9f-TPE
+alt-svc: h3=":443"; ma=86400

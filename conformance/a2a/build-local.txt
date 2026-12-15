@@ -1,0 +1,3 @@
+desk: build_network.mjs --check passed
+shelf: build_network.mjs --check passed
+Built dist/desk for http://127.0.0.1:8080 and dist/shelf for http://localhost:8081

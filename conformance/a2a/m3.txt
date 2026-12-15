@@ -1,0 +1,11 @@
+free
+free
+Chrome/159.0.8154.59
+chrome-no-key-1280 0 PASS
+chrome-exam-1280 5 PASS
+chrome-no-key-390 0 PASS
+chrome-exam-390 5 PASS
+registry 8 PASS
+allow 8 PASS
+decline 4 PASS
+refusals 0 PASS

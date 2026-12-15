@@ -1,0 +1,19 @@
+Network: strategy_shelf
+Front agent: shelf_keeper
+Agents: 2
+Toolbox agents for website actions: 1, 1 of them added by this build for names agents list
+  - shelf_keeper: 645 instruction chars (+1612 CRUSE context added by the runtime); tools: [summary_clerk, website_read_desk_link]
+  - summary_clerk: 1519 instruction chars (+1678 CRUSE context added by the runtime); tools: [http://127.0.0.1:8080/trial_desk, website_read_desk_link]
+  - website_read_desk_link: toolbox agent for the website action read_desk_link (added)
+Website tools: each agent gets only the toolbox agents in its tools. On this site's page, it gets those the page registers as local-only. Called from another site, it gets none, because no bridge shares actions.
+Added to every agent by the runtime: render_cruse
+Bridge: bridge/action-bridge.html (shares no actions)
+Partner tools: trial_desk -> http://127.0.0.1:8080/trial_desk ("Trial desk")
+  Before hosting: http://127.0.0.1:8080/trial_desk works only on this machine. Put the partner's https network URL in tools and link_labels, and its origin in allowed_peers, then build again. The tool name comes from the URL's path, so change the "How to work" line if the build then warns about it.
+OK: these files are up to date:
+  - shelf\strategy_shelf.network.json
+  - shelf\agent-mcp.json
+  - shelf\.well-known\nsdeploy.json
+  - shelf\.well-known\nsdeploy-agent.json
+  - shelf\bridge\action-bridge.html
+  - shelf\bridge\agent-manifest.json
