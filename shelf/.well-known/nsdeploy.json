@@ -1,0 +1,15 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "strategy_shelf",
+      "front_man": "shelf_keeper",
+      "aliases": [
+        "strategy_shelf",
+        "shelf_keeper"
+      ],
+      "url": "strategy_shelf"
+    }
+  ],
+  "imports": []
+}

@@ -1,0 +1,10 @@
+desk-live https://outofhowmany.pages.dev/ stand-in setup applied: true
+{
+  width: 1280,
+  overflow: 0,
+  inputBar: 'flex',
+  widthPx: 501.953125,
+  heightPx: 44,
+  hit: true,
+  typed: true
+}

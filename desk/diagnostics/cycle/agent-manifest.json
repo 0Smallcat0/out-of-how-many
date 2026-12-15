@@ -1,0 +1,5 @@
+{
+  "brand": "Composition cycle example",
+  "networks": [{ "name": "cycle", "hocon": "./cycle.network.json" }],
+  "llm_router": { "base_url": "https://provider.invalid/api/v1", "mock": false }
+}

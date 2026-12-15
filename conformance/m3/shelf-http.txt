@@ -1,0 +1,1160 @@
+GET with Origin: https://example.org, redirects disabled
+
+https://strategy-shelf.pages.dev/.well-known/nsdeploy-agent.json
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:54:57 GMT
+Content-Type: application/json
+Content-Length: 182
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "e687e985d09f6e6c0d6258d96ab85c53"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=W5tawP2RDClWvcQLDm2Rc%2BOBcuVkI%2BOM9WEkTymScMaJUkIe6zFfClcG5sQORHOyrg4iFueMyCrPMlFKiuGxmW8kRm1x1yvyqNv1uJp8HDoi4FTqF14oPzAncZlwZHHN0%2BiZylk3ruO8wrI%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a37294d7a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 b2f88939fff5b2e5e5ba6f409ef78815813b0ba6a972484286921674a23c4f65
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/.well-known/nsdeploy.json
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:54:57 GMT
+Content-Type: application/json
+Content-Length: 263
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "e4c07377a759649db6ccf9a71f8ff42c"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=yNByJmAY3bvBA%2FuqlXNLoavS0acdPRcvZYs1bxiNtWhunKLGFHX4xvEaOhtAYvTgrq%2FTu22LBZa6DvrkW1CSZVFuzQLWGo1cOQHO10oYRGuzrR9rcaqwmmAAgLpyd6NkJT15OSSTnSUQSc4%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a394ac77a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 8c97ee4bc004a480161cc0bcd3eacfd5ad65509c08d76e98cb8bd2cfc03185e5
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev//agent-manifest.json
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:54:58 GMT
+Content-Type: application/json
+Content-Length: 1470
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "f9bc4d22a7399e799bab34768e036ab5"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=qpx0H1XOCsbrfBk5Bw3wGAACcDIOkG%2B9%2Bs2GMrx78lzpe2fiQthRKeJEx4pVmqRomy1bTNO2qRqDoBg6wbYkN%2BsH6EPqIO%2BtXKQC9K%2Fgc5cf8nEev004xq7q5QdXDn9%2Fd4HS8D3%2F2WcxQqk%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a3c4f057a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 ad7dee6dacb46a262a4c4b1443923adbe1077ee4007d584f5e4a447d0511e19c
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev//agent-mcp.json
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:54:58 GMT
+Content-Type: application/json
+Content-Length: 182
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "e687e985d09f6e6c0d6258d96ab85c53"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=7VKdYdO61q7vf5Uis1Ex7QNkLCXoZn%2BaQjAdTAU1FLWZsWdCx7hzewXPepKLf2dWWeYlhP%2FEpnnTy%2FJGhyz4SBRPcNCwpLdViHGKaIiZk0E8COZs0d%2BroXMGGm52fEw49H39tQQRm42uobY%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a3f1ad67a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 b2f88939fff5b2e5e5ba6f409ef78815813b0ba6a972484286921674a23c4f65
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev//
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:54:58 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ES%2Bxt6MAOivnLwTRu3DR8zfqYikQd9aoQtCvePdWvfdz8oWlLvwzfRbhiVAtneNPbwAtD9OVxqc7RsoteQB2zC6J0ouhX1sTlzdqs430z0X9R8yKxW16%2Bk0Kt8w1F08P0KVnCK9rZjDlnho%3D"}]}
+Server: cloudflare
+CF-RAY: a6a38a3f4bb07a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 e26c146bdc84215644024020b85614d004623f63f093a6af872dfa1538e16382
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev//links.json
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:54:58 GMT
+Content-Type: application/json
+Content-Length: 59
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "3bd62e5c66cc481b7c8a86ee0e15360f"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=%2B6vu2snK7ha8qnf5TMCALgp0xTiNScGcLhyMztbwJuYZNZ25lb%2FCizTL0CtxHUleaK03bgodda1pyDlnSLiVqSGFAV9Gon4a6FIuuNtXcSOyTj2zfrELN5Hcu52mXpM4WUO7ajj5wPHFcb0%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a3f9ca17a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 4fd16e092807c4975bd017cc3e495bfded1690f129080ccffb0ad1f191bef015
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev//samples.json
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:54:59 GMT
+Content-Type: application/json
+Content-Length: 549
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "2ae5b14bc177951e3e31b47313f13770"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=B09tiGT1auDIQxHQypc66HxUzMXpk7hrVxVBC%2F6Fosqp1dEjaAS1tY9kyJmzQSoNi8bIj4khO2dM8HzuJD0DZlw36YnWrLXFHZd3EJ4scEqoIoNmDfn86rHJyHf8Bp4eyvpVqnVLMorWeKA%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a417c017a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 4f1fb76392dcec317706a369409e465e52a81b99925d2ecae871540bc6d9a1ad
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev//site-actions.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:54:59 GMT
+Content-Type: application/javascript
+Content-Length: 356
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "7b4a554415dfea4594077f4d5a92bbfb"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=uMWIxez5hrk83%2FloFxfI4TTdeVvYZ1Uzhc8G31bXRPDk55UMU0Jp%2Bbe0yQxDV94F8xO%2FJzLnWOPjdxPQ8JSlhLUN12uaSkeMWJMXJ31FphHZDF2b0Sr2oRPgMNo8vUjkMPuihWeDCw5GA0c%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a43fd597a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 bc2a6bdcdd585b9a9e977f6ccdec1e714154bc33ec1319fbbd7c73dc10a6294e
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev//strategy_shelf.hocon
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:54:59 GMT
+Content-Type: application/octet-stream
+Content-Length: 3223
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "07b6b1d8dc58b00cdcbfd4c0c14b2959"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=dBP2spWjMiiZyC54OdpE86eEvfcKDrkJkdw0HnkaqYgO1pXq1J3m8DIKK3J5XpKnL%2FI2tKGhMbZvfJOjKlunMh9kMXJ%2Ba%2FzJLYfOEDnBimSnVts0nqVsk%2FakahnmhaAVcBEhrsPtmfbAK7s%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a45ed177a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 8d3c078191df7f53da4703b4f904c8ae965f2c26512ae99f609828fb3f293ddc
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev//strategy_shelf.network.json
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:00 GMT
+Content-Type: application/json
+Content-Length: 3550
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "2eb17464e8f45516d4920ce0bd50efcc"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=xsrdc3vdbZuDD%2BbDaUzfNAI%2FbZBrKuJuw4MPjZkMAlOG%2BaVBlljmSTyuOCVlLe3jNGAwe2Z8jPRIM1W4s27DvJ0pPASyKKXDN9TQeB%2BZceeONSoZl0WiBCLINpxFkIxAeLSPYKVulNQjTkc%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a483e757a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 68d6b3d4f646b2591ee161b31dbfb2e35811d2183b10be55fc43614f00719c81
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/assets/pick.svg
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:00 GMT
+Content-Type: image/svg+xml
+Content-Length: 332
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "4cb6081509f02902b15e70de3671edd6"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=7hmvmpTD9nyM0lF7dkIdErK5RErtQS%2BotxR8sW5Eu9cHRTDdS%2FjNAk4oxTro6Kq1B2GUp36MSLD2PHgKiXcl1cEAtNYR3KRhgol730gTt3lGSzN1aQ0rfRUraIJ0fr%2FjJWUoYRoyy2bgnc4%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a4a2dc47a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 07c4050111408d28521be03496ceb1d55489533913f6848e7adb243ff72e4482
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/assets/preview.png
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:00 GMT
+Content-Type: image/png
+Content-Length: 75228
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "3ee509c1df49973e232f14db86391a37"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=TTvDvq9kceUsOYVmjvl9mizTMsUY4n%2FBq8E9Au0kXYj32kZGa7SJwK3lHlbTMZ%2FQLh2rwlEZ%2BlyDAEshAa8Q31Tr%2BRkwWaoUO9fVbrwVbK2QeUZAZ0SMkJwn3zqGPWiV96%2BGeWUjkaucIWg%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a4c1d587a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 7ec0068f0dd7efef50ec2673e6a82264a804509bc529b4e7abd28eff12fe92a8
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/assets/review.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:01 GMT
+Content-Type: application/javascript
+Content-Length: 3986
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "3a25ffd16524185bc247b0ae9770441a"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=n9W7Ulk0%2FW5Wl9JPPXBziyhrh2q%2BsTde39zd%2Fk%2Fij2czab6zhZWXYdu67D2%2BY0bBMJ1gU0%2FFywTOdPTAyEv3WuFexMhQOsHkiAgG12SSDdlZrc%2BmrWSzsgD%2FXKvkpWg6DXlpql1vcH3fPpM%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a4f4b1d7a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 7cfdafd00de1c37ac8aa8affa9c3ef95e0dc92f4123ef039ee8554ecd8d9129d
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/assets/site.css
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:01 GMT
+Content-Type: text/css; charset=utf-8
+Content-Length: 2065
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "60fe67aef335a0b049e8126ade6c15fb"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ZzDs2PxxBIivKU5ji9fNI10xnixIWorVlyUPdVzFnc0ZjNCaosP1fhcdegXpGrA97T2YmgJQ%2BZ2oDyC6L5FVwW0rGYnYpS8tskWZXecyUBZwd0b7PtVngcFxtus2jcHGCOCjsuUc1Pc5HkM%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a519cd57a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 2b4a296d5389daa0861d3ea5865ada156c158f8729f0e24982312d9e2a2848f8
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/assets/site.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:01 GMT
+Content-Type: application/javascript
+Content-Length: 3696
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "39cf187ac8c0b1197d1b79a64b2b1ef9"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Rkv8N27Ao8YJE8Q0GB%2FOeKPICBM3BVcHkHjGvsn709mDxGRE1ftwWbRXzz1jenJSSffbuVCZrc6CU4XOzs76EjyD%2F0vSEG2D931SEFj7vw7DAquCCbxHRr8WsWXI8JsTSIahfYD8N%2Fg4IF8%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a536d037a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 f787ca95752cc75c77222839ae13798f36ffe0058fddccacab157a9ef0f6275f
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/assets/theme.css
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:02 GMT
+Content-Type: text/css; charset=utf-8
+Content-Length: 3942
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "90fea67b8d81561f8940ee0e3ce708d5"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Kb0reSSLqcAXVxsHZ%2B6qouG2X5tGAWqmJODfQQjxJGsHo1x3BQjnVb7EGC4AVipJz9VufToGbFPGXGe3IIV6Q8yBnQIoeDVG9pJonz%2F461QQNDcSAUhb%2FpYTOMj0ZTibwXLJquNoCgfSIyU%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a54daf47a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 bcb621bec661a94513aa885cddf94fbc0422afa38c7a52c476057a1a36744f55
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/bridge/action-bridge
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:02 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=%2Fj%2BTzn5gVdSqsbV0xXjSH9AlJoFNFHCQcelTuC95QBujipZMECWZzyX94Ob9n6ikuQQDm6R3EAT0hdIfdaafJWD38qZHs%2FHTv8PW8OJve6IgiEOm2lInNMf2DXEE0IL0n85lLxx%2FP55HaZw%3D"}]}
+Server: cloudflare
+CF-RAY: a6a38a56594a7a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 eeb33a3db01f0165e652ac07449d7a14b65ce07438301632ab8e58e3bda552a3
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/bridge/agent-manifest.json
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:02 GMT
+Content-Type: application/json
+Content-Length: 104
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "66b876945f1e6b87009476729064aef6"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=d73gO4Tel7o5k9FBb%2BXqnKsyqFlm%2FrexbXAXRTWLPPlJusC%2FJHzVOmZ55AH4VaUnmm7mbM3Vdov2h4mB1g75ojG9L3RIOEFHxgKTs0VhdavUIsLnVPYPmRqIrpPahEwiYGCOM9x3CZFvLnE%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a5689f97a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 8d85c707526c8b8854a9ea4a0da5b89e44e506d87fb3fadec90f9d6d2c4da089
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/LICENSE.txt
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:03 GMT
+Content-Type: text/plain; charset=utf-8
+Content-Length: 10349
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "07afc39175b2d1bcd452da66aa554ca5"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=wBwTZRDJ%2F6qV%2BVLJeCrv16g0YP%2F9TkOMF359zusk5MjzgubBf0JrV%2Brxv2LXvVbLzLJhBCixQV%2FTXDI2VPdRgirkKTO9FRLCkAN5%2BqBwchC4LKj9zf7H69Kj1jie6Cta8FSaiIi0QMDIlyA%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a592d917a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 6d1d968fb225eca367cb7f0b8831ab012a35d92b547e945e17ef8e7b05c3e5cc
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/README.md
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:03 GMT
+Content-Type: text/markdown; charset=utf-8
+Content-Length: 15989
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "415aca893f490f9ba2aa5ebdb0b878b8"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=k2tr5T2DWh0UlAg%2FnyqDa2DLYMRJA31jeQqjAKA4a9SDF7wP6YTvwfjgpmLEI%2FUP7jHr%2Ff7Ys8W3IZKv9Cg8SxWijujkRicGsruGWG2osZYzi78Vg%2BazkHwdFvRcqX4eBt9WFjp6RwvT77U%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a5c3ac77a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 55e86dea33ea90d8c9ed45413288f5531edeaadd6afd24b1e1b30f991e0ef47e
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/VERSION
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:03 GMT
+Content-Type: application/octet-stream
+Content-Length: 42
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "fd98c4693a30ac3b66f1eff80bf79307"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=TinETeLxJsM4vcfdIizqkXito8VoZiP178TNXucG3Ty1Bguu4QHeq7%2Ff%2F4e02CwCtxDRk%2Fnxeb52WocXP9fx9pILXyI5ClnJhGhl8AbW2%2BqeyJg8WZev2utucPfPdNZc10XCsEsK8oyzO1M%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a5e8d337a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 79798e3d6a3e816f09623c4af244d8fbf208cdffd4045c927d97b3cdd9b4d3b0
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/action-bridge.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:04 GMT
+Content-Type: application/javascript
+Content-Length: 171
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "b3d84915a1d82927ad966752527216e5"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=FNAgEdp%2FxA1R%2Ft08qw1Q0L3YMP1iwck6HLQvAtPRmMseymYL85spYy2Te%2Ftbtjz%2BgpCzc0rb3e6T%2FCTXJT4Mq%2F43MoEgGDDeKhFvnr1NxFNGXcqu2mOgBbdhEEb38x9tjw4XdLCjy0XHdh0%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a6159317a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 ed40e1d8dd567dea149056488b3e55bf2c7d8ad432ba5c91a463b0948ac29aa9
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/action-transport.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:04 GMT
+Content-Type: application/javascript
+Content-Length: 15618
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "6ffd7a97e9c5687989206201ba6efcac"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=DhrGSDI80Nqhk0Fk9hcCJ4%2FPbwZPfsehv07YL5eyzeihSuTTOwRhEE4tQFKBbWw%2BQCHyOcCbRMxcSr%2BJvuqGrqZ4ri1J%2B3Mbic9G%2B%2BGb0qTG67cCIFzeOEiaASLrmyRyZxxGW%2Bwu5QEWoCc%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a639bd47a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 f01381cd29e797cc1fb0410df7ceb62baff3bbcd9be4a630dbc2860c8f80f713
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/actions.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:05 GMT
+Content-Type: application/javascript
+Content-Length: 14224
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "4ea1c9add5d60a21f0fe11fcb45c89eb"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=q0cxij0%2BHzbDaqroZcEU3MKHOxM9ZirNqTKnlcfXTkV7otCUmp1rmq%2FRqgB4%2FSwm3YV%2FBffWPYTHvhqyuZQfxj1MHy6ShoTkBX6a6RP5byFJ7KGvA3%2BjTe6qje4UgP%2Ft%2B6GqoQwwK4KYK4o%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a65fdf97a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 da7e5115ee84433e5ce025f79adca78694314d96111da94bc39665551d0318c9
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/byok.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:05 GMT
+Content-Type: application/javascript
+Content-Length: 9337
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "3fa339858d2547802335bbee2d617ebb"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=z3R3UKc4rdVc4twUEFRNNlZb6sIrSUjAJNnUp7gZHaeuq44oEHSyozzrsDiZ41GyPJ38n%2BxRgN9CFUqWJYYQYpO2VK6J%2Bn8q9XYOp3tvH1lQSLNtb3amykC5UfR8es4%2Fv%2FjyDAMV11eUQIM%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a68fb487a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 11af9520d94b936c82f63cbc204720ee7e71ea634b57412c604a8df133954b65
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/cruse-render.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:05 GMT
+Content-Type: application/javascript
+Content-Length: 11984
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "85f5504d59b719fe147a978f023061ab"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=32n6E%2BN2FojqI7ooChjI5KTZNQuwdvbljCI%2BUfixcynfPXFTxqWPV46TZGUO9XM5hszvX5J2Z5hWOTtcpRa95mYKPuBq4zIeekXpua0Bek0eNtPKEL7yjDHgmXInipitx32A%2B1VCcEaL2Dk%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a6b0cc57a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 e5ea0ce90fc56b3f998981fc8e85935572bc0d56e0f34c558152a4fa309f12fd
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/cruse.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:06 GMT
+Content-Type: application/javascript
+Content-Length: 10979
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "aa0e66520e56bb6b122f29b382feaee4"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=A6LUv8nbmg351m0Xfayo96SaPGFMwH8zdaX3iCOjlv5t6zTurq3Rt6qsIvbUKuE8RvwMrs8aFdl3A45eXtdm2hzIVVNnN67Ahyd8guUwoUjmGPuofS9UdO7SIWOkQbFjoxZP8vGdXeVtbqc%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a6d6f9b7a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 ee38ad08990f0498c725bbbadafa517e6748a7762f5d98f93bded4dabe058967
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/discovered-actions.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:06 GMT
+Content-Type: application/javascript
+Content-Length: 8006
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "5eef2d4ffbba96a3be93f389cc3b8700"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=E5lQzft%2FlyFTluP9ZTdQh6gK2GUfODi4HDZfXgI11a6rcUdZgEzppDKQkcHfm502%2Bo4mIurAJnjkNrzzamX8tYUJ5%2B0HtKFsVy5t%2BAQV%2Fr1KvBAZurKWzvY%2BeJCGv8TVZbVsFGxYnGE04R4%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a6fa9877a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 08447b6e8a62556a30eccfb8ccf7894a066f61662636c421570daa183fb44740
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/engine.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:07 GMT
+Content-Type: application/javascript
+Content-Length: 33471
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "0bf1d6990c7e6a5c4334865556931534"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=lovgk%2BP22zWvGi7ALX6A9EXj0MXMHeQYnG90gUpbJp%2BUxa8On1wWUuGUb%2FevpdVwEFrTGOusTgeV%2Ft4L2FSbyl1tXupnyhDgtAlybjMcdt4kfPocU1IUVs5u74z9bzlunskEgOS8cV6h8Ug%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a722bc67a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 358471085fbc625b5e9e704e36959de9d50fa7bfea2afe0203128e7be0a67834
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/enter-key.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:07 GMT
+Content-Type: application/javascript
+Content-Length: 1111
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "ed974cf2673e8a6ede811aac9978cdde"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=5XieB36MUyqloTvWVUmbfHIq6J9qqtky4TnKEx3e501IBDpKJ4KgEn5segKF3gctpBgRcmERr%2FT%2B9vyQV0WVWjDVhW4dGox2SSL%2BX9fg8KGCImttNY0Jp5kDBInhUJiApBfrVj5ldxmO%2F8s%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a74df207a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 69dcd83117d2805c834c6668af75de6ae716a951f5f686a243375e4858b62c8e
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/execution-stream.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:07 GMT
+Content-Type: application/javascript
+Content-Length: 7131
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "ba24c251943706b64fb02b05132698ae"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=o8SJQZaXxy0Jleq%2FCyc7E4cXyUJxO%2BV1K%2Fdv%2F1oelMRU02mZ5BiGGm6G07TKM2Oe34nehc%2FmnXYIz85o2%2FeYSAgl%2F0nuTuJl6JZdGwh7Xi4nswS0YUtxmntdIVk3u5A%2Fa5DHotOw8K7smPc%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a76dfc47a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 57aefdccba53632fe6a7acb7beb49749aa5a5f558b2ce36a541f76ef8b640fe1
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/form-actions.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:08 GMT
+Content-Type: application/javascript
+Content-Length: 15955
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "867515de2de24e4277fb1ad1c6bdffba"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=WgoEr4UNcF6LW0j9rbw%2FYPmR53qotM76jB8A2IbqTKqV2W5XA7FuKPAewSFy8W2%2BFDZrwYuxDaV3gbXF8DnoGRqosch1Fw8BOe6mEnTw2DDSxJv8q%2BffntdfvlOBN2I3NUK7L%2Bb56gItdEA%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a795a077a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 395c37489b02edf4d5b170d4355f14912140c0a534a8df6fb0ddc147d20fd7b6
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/generated/agent-runner.bundle.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:08 GMT
+Content-Type: application/javascript
+Content-Length: 1574315
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "258cde190e705b26964d6a62730beefd"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ooJAkiyEf3uc7LL2E7jevR5ZR4q4ErwYcAM94swmHdtgVdS5vrlbZgO02LIFITRCIzhQ49ODDHJntgqQozvJ%2BRsl%2Bv2T5GmhU%2BOHDp7LG3Ccrm3ioNNMDmutXz4xow2QELNe%2FIyRyAf%2BbL0%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a7bbb9d7a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 add32a553ad4dc8cf55e905a243dc414c3e6bcca593ac02ebec879aaeb94dbb2
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/generated/graph.gen.mjs
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:09 GMT
+Content-Type: application/javascript
+Content-Length: 2422
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "11c2ae29419be462885fa76983f96dbe"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Al9GWD3IBVt9D9PZGWjyr%2Bs9GN68IVb%2BDJV2vTK7mw07aHynrOTIiEDPAub0Fi7wS08pz2S0O7dGzDvcvGmvD6mTEL1mfVcd31O%2Fy4d%2BRbOU1AZT2bQ6xK16fOMcosdG%2B90BwRbJ1whNJE0%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a844eb67a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 c2fc25c06244c3bb93731bb363a9d46bae9fc4f838d6f80b0874cb2462ffd68a
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/generated/sly_data.gen.mjs
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:10 GMT
+Content-Type: application/javascript
+Content-Length: 1283
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "25d7a36beb79d92f394fd59a505e8ac5"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=7dZ2n9XNpxwemx5J32nf9FV5v9bwiI3fxvtSPAmlqFBQGyhDPY2lawXk6%2BSQFN%2BI4s57jQG%2FMCa16rmvTe52bcdR3DeHnFPWyDzH7gx17L7zCsRHHiBaIb5Q2bZKWAVLjJ1FvwqtvMfEsDs%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a86b8ad7a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 395efcdda446f576244be8c3caae71a2d951f0484639518bdbcf3a91b02a46c6
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/generated/validation.gen.mjs
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:10 GMT
+Content-Type: application/javascript
+Content-Length: 2158
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "301c0958244a16dd547232f1367d3649"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=rgQKN5Gpogmjl9FKBGaZUCs3Hj4arxRYNVzFhcqHfj08T%2BDs8wGAg%2FXMrZayHSPhwAExWm3hqMHUU%2B8x5JOKq5rYtxfzb7GpvFv3PFZBSyvrtVzKra159p%2FInEvNoLSMK6wePdf28MaIMSY%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a88f93f7a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 f7c451c95b226e7c6c194a6062cdfbdb7efec03c80df1563c76d222c840bafd4
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/hocon.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:10 GMT
+Content-Type: application/javascript
+Content-Length: 7920
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "742da9692f9be62362535a4845c6606e"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=vZzWW%2F24OOiLNHDV9PDQGrqZ3ZYm9Hy0O4pSit1G6KII3dE67HeaStrTTxJ8oyae4QA0MrbPl3pYTG8AGzzFO4Y%2B2qjDV5JSeOZysoSY1C8fcqrSM6222VLKjuANW2NgdjM2IVQFpoYjBPo%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a8b5a1e7a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 1f545b763dfc706699995e0952db551a560806b9593992d67e030f2c70b62804
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/in-use-line.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:11 GMT
+Content-Type: application/javascript
+Content-Length: 4021
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "f656e556d0119e5955ce0e789b2e56f1"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=CLkpEiXcXWJkY9aUM4yXLtfihZ8IbQYJXfQettjElTTf%2B73sKCY0F%2F3SfMx1glDsJR%2FdC8RIkg6D0k9mRXAUlMmbcN1b%2BYZNCPomwFZUHjP%2Bz71Tdzz9fZppVG8MrYhbDnGToH3E5ahqQUU%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a8dcb857a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 72d740d4b6f593882da10068bfe6095e168bb5b81f4e6babc2a54a6cde79e870
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/index.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:11 GMT
+Content-Type: application/javascript
+Content-Length: 6282
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "49a24d4d0924518189df0667cd0066fd"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=YUA6%2FaBFYzGSbqis2YM9JrJScqbETsYzdZB5DIdzKBc9n%2FCxdf8CcJxNbUVz%2FpcAiHhxuN0oqF1mpkNYkD242vFpcWykjKYFdFe1rQUxlMm0v6Gn%2B%2FDGeJ6SQBvTQ%2B99pdlRQd7WBPwnVGw%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a8fcb197a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 b965a25187d39889091214d9caec995416c14c51d916a999533b894c175a57ff
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/kernel.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:12 GMT
+Content-Type: application/javascript
+Content-Length: 10200
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "fd8c39a13c806350ff51e8d7988edc57"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=0rzdrztM81qpF0FJaa2ut1MDMgVqAYduUyOZd2J60YzyPpnzwckA34HNH9pY6Hmh014X3NYIIx8DO%2FGv3dk%2FZdjjOuSoIHLbq9I%2BOGNeKYsoswhwVtf5d1tUocPUpVMvDqU4czeA0HlQ8Ds%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a923d427a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 eda206f8298f1476185e1b36e8771032e999d60a6bb821e1a3234bb1d260ffd3
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/langchain-runner.mjs
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:12 GMT
+Content-Type: application/javascript
+Content-Length: 6741
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "f18f6b149e4d82437795fd7da437e8cf"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=DxI5WWrEuNnFwyURNTCo6bDd8jo0WCovdyV9GDEKkChiFuAyF4N4UdMVLHNFcLqwIuurO2ZVgsmUbOtycDQ1tzuBgThW2nIq4Rqw%2Bj%2FZHQo9Jj8EvO4dJMeo4pBcd4bdwSCE7S8oF1kda0k%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a94afe87a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 32653c25bf3416caef9941a239c6b931246c39fcb948524125b08c6b87f256db
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/llm.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:12 GMT
+Content-Type: application/javascript
+Content-Length: 13011
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "856dc8117727cfd9612c18b48510ce1d"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=tbDWDp5RyrnL88g8G6t5sjrvxLZ9u2lj5r%2FuqOtT%2BlajouT%2FArzq2Fwens9p03XX47BqMiqj%2B3B167%2FAde%2FBkU0SmnLR%2BtDbQ%2BFjJHz16avM0pxAbah%2Bh83zy%2BDiH3qTMYLWKkX%2FZUYqkS0%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a9739477a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 c6ba630f54de94859c51bed56d7742573c7ad021d3e43365c9c078797f037764
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/mcp.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:13 GMT
+Content-Type: application/javascript
+Content-Length: 7337
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "6110c194caace1b4eaa9457e0cac852e"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=q39vGQVrIlbyDk162Rha0bqLxa1G5bMjtAmsl7mb0OO2kBgHqBSCFZxA5ySsrDtB4AXJDHHm8%2FX6U5sN2Pb7zJrLKo01Dwz9k0fzDDQseOT16zpGC0%2B1OTsn%2Fz%2B%2F9ZzlmnHbfu1Op0xC2oc%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a9939327a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 fad67c06cabd23075927a3fbd74c25f56d16acea23f66e4214d15531773909d2
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/model.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:13 GMT
+Content-Type: application/javascript
+Content-Length: 3064
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "5847069321df32bcd925d5fcff2f0b7f"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=qcwPdgieLW4vxU2wRKjethkgFmsEgV6WS%2BvL5h4VA9ogmbCtzK30Lkp7wKixkT06DsygL7zCI%2Fg644dHDzhgyrxww3H5apm50%2FEuOZ%2FCT473QsvC2K2BkhARtWDOe2bfMpX1%2BAJLgNmUV7Y%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a9b38407a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 b9308c4f0fa9c82353bff373408c5b39ac154e3cd1bf6df7e06b125942c95ab5
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/openrouter-connect.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:13 GMT
+Content-Type: application/javascript
+Content-Length: 15544
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "5007182ebdd041d6de6d08ec50bcd43c"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=GxjWKhdfgS4xdfPM39lWjti%2FFUVK60BkjpT5949Ea5HNYxwtG9TtAULOFEHuhJH0ny%2Fyr0%2F0KpUSX%2B%2FCDBnjxh7iiDPgrHMlDCa%2B4htNG%2BLhaQR1Ml%2B4d1K0TrRa5aRCgFk8LitMPPcuu9k%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a9cf8237a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 f3c7d78c98146e65ccafdfe0ecd6f2d17d8078fd605cfbef52154163cf2d99d3
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/otari-connect.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:14 GMT
+Content-Type: application/javascript
+Content-Length: 15332
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "5eeb29f84f5c06bf43fc936738adb839"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=2vIBBvha4bOn1DzL7t7eSIPcRTaz65uEVqqYeLGZo8RUQf9hz2whDLIBd1BpZTZVpy%2FJ1WdUzIhdtyhYSUoJjzafSf8iEqkcjDoQBknAWPHro9al28uV12NDn%2FF95Ii7gJdApIVDbaL4HZY%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38a9f6a5b7a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 d773f07ef89b8d9b3fb568d9c27152641ea2495a71664bb2348a8f39bbef305f
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/provider-error.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:14 GMT
+Content-Type: application/javascript
+Content-Length: 4318
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "f7c45b6c66cc6152499c4ba7956b9c4a"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=B5NL92er%2BfO6b9cCNYE%2FRc0l6Pztf%2FMkimHnPQ9pImH4jL%2FlLHUYDfJYhrrq1ko22iS7xVgqPEEgy2ROaHMlBTLHv4%2BfcSy1mZtzVLYotaLZOmeO6npCaPa6Tscdof0ZsWYYPw6fmw68OZs%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38aa16bb07a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 72d7a8fc28ea39340748a23fc39df63c6b41ced1f4e0b8243c18b152fa684775
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/provider-http-error.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:14 GMT
+Content-Type: application/javascript
+Content-Length: 6178
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "282295b10d915bd50c04761fab7fe460"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=4gGKRYQhlNCpWksa5acBpKq7Adfux%2Fg0ygW8a%2B5wSXKFleq3bRbrusaMdEgvhD47PfgzeTU1qctm4OqliNP0Awh4Au6cK5NkBsCiGcAFwmujVMPFPtRNt0ejj%2FSIFwEZfgUX73XNyLS97aQ%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38aa3de417a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 4e52e563fbd34acefc089be745c0936c7abfde49c575de6283c376a23b397cce
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/remote.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:15 GMT
+Content-Type: application/javascript
+Content-Length: 4197
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "e323ff76e75559413d6f0d05e5cea4a3"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=c5gvEWW8G5XT2O710Lq8NcLffArDUb921D2ce9r%2FMiIXAjxgS%2BBycYG8M%2Fk7BguXqCe0MyhvSZ2kn%2Bm0PB1yYBxutfLqhT1IITxK0idXsTRIp0Zt6zYWopzm%2FrGG6HyJHAbxxDoF0eRvxKg%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38aa5ff0d7a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 5e8738203f21433be841d1ec982959d449906fbd9053a467896ee49a0c102eb9
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/runner.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:15 GMT
+Content-Type: application/javascript
+Content-Length: 38987
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "bd6cf4a73c3535e52c3a0a7db7aab91b"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=JzpXXOzbUBW4uZuoxO3AKlEqxxUQwdUDyRVHBC5uLBZkMeMnm27BTirRRe5S3u%2B%2BbBDHanqSdwvdYoVxpkMpPr3GpM23TYBHbZj%2FtBAgxcMxY2L3vxWFPk3V6onHS7RE3XEMU6%2Bdr2P%2FbPs%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38aa85a047a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 74672c90baab240448005607fb4bf1725dead37b74a2624c33117a2e7fa112fe
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/sandbox-worker.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:15 GMT
+Content-Type: application/javascript
+Content-Length: 6574
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "45b40c70d94a59d4d1fa54d237dc24c5"
+content-security-policy: default-src 'none'; script-src blob:; connect-src 'none'; worker-src 'none'
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=JoIpZJ3GyqptH%2BBTIT74Nup7T8dqD1N0wY7AZ8envAVTak0t3Ta91PALlkWbJnpxB4i3CNCPKehk1xAc0lto8pG%2BvL9GLCre9wtmq8T7SNpyILrCoB5UD%2FRktTh%2BHqCSHnpM7OHfrNGmRA8%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38aab4dc87a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 bc087b21c5d5424466ff890a9de2e62e4cd563d58d00e6cc2184d7eb02cf139e
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/sandbox.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:16 GMT
+Content-Type: application/javascript
+Content-Length: 5614
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "64c624a7a14b7d5ad9819d4b29d1df24"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ccGAl59ssgpbUD5WRHIzeL1hSpnnb69ND%2Bw602lBqhKu4WZmoASxPd1ivGQbABREOF8R8PKvZ7Vii0Fpftj5quhVMD5yTdYO1wAmzupzIeFqptzST1BlyvfS%2FmCVqbJwY2OP4wTTxqgiN5o%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38aab6e4d7a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 7e12098c030e22fa7f2de004e609c9e0ab4d04f87edb3eb309730a85b8a23185
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/trace.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:16 GMT
+Content-Type: application/javascript
+Content-Length: 2115
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "e9d7e9e4ab7beb298b9fa0b47cc42592"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=W5cIYkcUA328gBUEOLQXJV4neqPoAJAsDdhNm8Y1g9dqv4NKoWgR2A5zrtog%2Bf2LpaaHlieuUn7UluQvYykWqLwqOB3tzMJRRpoveu2F6IjJnbYXGNbS9e9ciq%2BNtLvfUPT7WUjK6B0WEzE%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38aad4d837a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 e9c363ac8da04892eaf72792e446e89ecfc4cd395dcb81d343cf0a212f729d79
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/trusted-types.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:16 GMT
+Content-Type: application/javascript
+Content-Length: 1941
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "653ed4cd25b1fc440111df00717d8d95"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=rE%2Byb%2BuflHDyI%2Bum7ST26OM4AltsuqvWKdmDyiIj6m1YEfy033J4m%2B5KaidK6%2BBdHBem03VBpZsDP%2F0rC3UESPgxOP3%2FnlS0GjFEMzayBuZDqUEmTFBbBS3%2Foz%2BhGZ%2BTj0N4rKafScERlq8%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38aafbf187a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 9b2988c28a7107b03d44599b75dee87310af4af8c34fab41e0197107afc5f510
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/turn-control.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:17 GMT
+Content-Type: application/javascript
+Content-Length: 4197
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "a1c5e008a2a054c14b5b9be2d3748126"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ghbfAsSODPnpEwGTyfqd%2F85HFVeUYf0Dql6scL1HreNiLjJMM9pQN5HN1afb7nk%2BFNaii65gqhm80QVfXCf3Bxto%2Fza%2B6Qnfud%2F4pq5EZKwPGFXLPhjXlExwwsAiZV%2BY2CAdGmzJCnW8140%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38ab1e8067a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 06c303c6f8135dfd6c869967e0d46f7c83403d0c0db8ae9c66a2bf09715e8186
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/turn-status.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:17 GMT
+Content-Type: application/javascript
+Content-Length: 2627
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "c7c782e07f6a4bc86888e9ed89232d91"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=4yMBh3Uiju0N9uhtJKPO11DB9HGJm%2FVrBLWEAT%2BIxuYwVtPA0pu6aYV30aZUvwkMMWwP2blz8aLKB35QmGkPTfV%2FB2vplMa6W5rlZh4%2B%2FSJMJIE3j5IRYB1UJEd7ZLSSHJuEauiifTU%2FSQU%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38ab3cf727a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 ef3a49ab4e3d00db270970d3c95519a867975743a7edc2886eccbb23d680eccc
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/ui.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:17 GMT
+Content-Type: application/javascript
+Content-Length: 105456
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "1f6bad0393dafb1409e6be3233c6d1ee"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Wn%2FZ8C9VHN%2FsQmVwmyyNHlpT9c8MrRPZ%2FBGjRf3TyiT6V%2FhanrLSZ2mIaWvWJ6wr7k2wVSMC566ByLJUghdw2Xpc9qVfNYZ7P9%2F4vRS3xPAvCqq5qPjK6RwuYSpfbFD4F258V3Lf0NJvXf8%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38ab5cf3c7a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 def1d67ee57caccdfe8d0fe744d58abd4702760e3699deb0c3dc7c1fab90e689
+Matches dist true
+PASS
+
+https://strategy-shelf.pages.dev/runtime/web-crypto.js
+HTTP/1.1 200 OK
+Date: Tue, 15 Dec 2026 06:55:18 GMT
+Content-Type: application/javascript
+Content-Length: 3989
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+ETag: "e9172a56bcf6628c242096716c5118b2"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=8dwYKb1eXyTmSqQkZfbjT85mWuAoiphVUec5uRYAXfeBnvLAchAWJbe6awCXzCMQsJUY9blbtj%2BNhvUzgDzoBvbYbDZvoToL%2B8zwmYPkk4%2FaydxFPLpDna17a3lx73cb0iFF%2F5iaR1wrQEA%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6a38ab8dada7a64-TPE
+alt-svc: h3=":443"; ma=86400
+Body SHA256 ba78e91bd035ccbf2f50c49db32fd2b4dcd6a400c71ad175f8a482dc523b1f30
+Matches dist true
+PASS

@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "strategy_shelf"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}

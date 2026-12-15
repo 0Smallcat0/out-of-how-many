@@ -1,0 +1,4 @@
+The browser runtime in runtime/ comes from the Open Agentic Web Challenge
+organiser's agentify-website skill. Its upstream revision is in runtime/VERSION.
+The runtime is distributed under the Apache License, Version 2.0, reproduced in
+runtime/LICENSE.txt. See runtime/README.md for upstream attribution.

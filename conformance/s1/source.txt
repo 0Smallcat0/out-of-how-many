@@ -1,0 +1,43 @@
+Site base 28fec86a3706e63f59fbcb0a49b040059adebfec
+PR #224 e467ca2233b461f9efb3abd40ff47e122b432e1b
+Build and partner tools c664b0f2a7b8bb9a7d2a82468dfe474c4725001a
+555d385 Keep the focus ring clear of the score units
+shelf/index.html:60:        <div class="review-layout">
+shelf/index.html:62:          <section id="boundary" aria-labelledby="boundary-heading" hidden>
+shelf/index.html:63:            <h2 id="boundary-heading">What leaves the shelf</h2>
+shelf/assets/site.css:18:.review-layout { display: grid; gap: var(--s4); margin-block: var(--s3); }
+shelf/assets/site.css:19:.review-layout:has(#boundary:not([hidden])) { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: start; }
+shelf/assets/site.css:21:#boundary-heading { font-size: var(--subheading); }
+shelf/assets/site.css:32:#agent-app .ns-inputbar, #agent-app [data-d="always"], #agent-app #ns-newchat { display: none; }
+shelf/assets/site.css:35:  .ranking article, .review-layout:has(#boundary:not([hidden])) { grid-template-columns: minmax(0, 1fr); }
+shelf/runtime/ui.js:242:.ns-inputbar{display:flex;flex-wrap:wrap;gap:8px;padding:10px;border-top:1px solid var(--ns-border,#e2e2e2)}
+shelf/runtime/ui.js:243:.ns-inputbar input{flex:1 1 220px;min-width:0;padding:8px 10px;border:1px solid var(--ns-border,#ccc);border-radius:8px;font-size:14px}
+shelf/runtime/ui.js:244:.ns-inputbar button{padding:8px 16px;background:var(--ns-primary,#2563eb);color:#fff;border:0;border-radius:8px;cursor:pointer;font-weight:600}
+shelf/runtime/ui.js:245:.ns-inputbar button:disabled{opacity:.5;cursor:default}
+shelf/runtime/ui.js:246:.ns-inputbar[data-turn-active="true"]{border-top-color:color-mix(in srgb,var(--ns-primary,#2563eb) 45%,var(--ns-border,#e2e2e2))}
+shelf/runtime/ui.js:247:.ns-inputbar[data-turn-active="true"] .ns-input{box-shadow:0 0 0 2px color-mix(in srgb,var(--ns-primary,#2563eb) 12%,transparent)}
+shelf/runtime/ui.js:248:.ns-send.ns-send-steering{background:var(--ns-accent,var(--ns-primary,#2563eb))}
+shelf/runtime/ui.js:441:      <div class="ns-inputbar" data-turn-active="false">
+shelf/runtime/ui.js:442:        <input id="ns-input" class="ns-input" placeholder="Type a request…" />
+shelf/runtime/ui.js:443:        <button id="ns-send" class="ns-send">Send</button>
+shelf/runtime/ui.js:519:  const input = root.querySelector("#ns-input");
+shelf/runtime/ui.js:520:  const sendBtn = root.querySelector("#ns-send");
+shelf/runtime/ui.js:521:  const inputBar = root.querySelector(".ns-inputbar");
+shelf/runtime/ui.js:630:    sendBtn.classList.toggle("ns-send-steering", active);
+shelf/runtime/ui.js:1503:    location.reload();
+shelf/assets/review.js:26:export function summaryLabel(receipt) {
+shelf/assets/review.js:37:export function createShelfReview(engine, deskNetwork, showBoundary) {
+shelf/assets/review.js:43:        info.requestText !== active.request || active.reviewed) return "decline";
+shelf/assets/review.js:44:    active.reviewed = true;
+shelf/assets/review.js:45:    showBoundary(info.requestText, active.args);
+shelf/assets/review.js:47:    active.decision = decision === "decline" ? "decline" : "allow";
+shelf/assets/review.js:48:    return active.decision;
+shelf/assets/review.js:56:    if (!active || active.decision !== "allow" || active.called || plan.length !== 1 ||
+shelf/assets/review.js:61:    active.called = true;
+shelf/assets/review.js:75:      const turn = await engine.runTurn(request, { slyData: { account_context: privateExample } });
+shelf/assets/review.js:78:      const label = summaryLabel(receipt);
+../upstream-pr224/conformance/page_check.mjs:1220:    if (typeof start.mode === "string") {
+../upstream-pr224/conformance/page_check.mjs:1240:    await this.shoot(browser);
+../upstream-pr224/conformance/page_check.mjs:2073:    return typeof start.mode === "string";
+tools/m3-live.mjs:20:const mode = process.argv[2];
+tools/m3-live.mjs:21:assert.ok(["chrome","edge","byok","leak"].includes(mode));

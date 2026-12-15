@@ -1,0 +1,667 @@
+{
+  "origin": "https://outofhowmany.pages.dev",
+  "generatedAt": "2026-12-15T08:20:57.038Z",
+  "width": 1280,
+  "router": "https://api.anthropic.com/v1",
+  "modelNote": "Haiku 5.5 is the display name. The trace image shows the API identifier. Bracketed omissions mark wording removed from text.",
+  "captureNote": "The screenshot guard stopped capture after the live answer. The card image is a separate live explanation.",
+  "prompts": [
+    "I ran 20 hyperopt epochs and the best looks great, keep it?",
+    "I confirm 8 in optimizer-epochs.json plus the 12 earlier tries entered on the page, 20 total. Read the loaded trials now and ask the examiner to check this matrix using the form count."
+  ],
+  "answer": "Verdict: not qualified. The exam ran on optimizer-epochs.json (version 3), candidate trial 4, across 20 total tries: 8 from the file plus 12 from \"Earlier session\" on the form. No other saved strategies were counted, and no registry commits were counted.\n\nFigures returned\n\nAnnualized Sharpe: 0.3879\nPBO: 1\nDSR: 0.2910\nSplits: 12,870\n\nGate results\n\nGate 2, data floor: failed. [omitted] 14 of 183 periods had a return. A period returning exactly zero doesn't count as evidence, so 986 more real-return periods are needed.\nGate 3, PBO: failed. PBO was 1 against a limit of 0.05 or less. PBO uses [omitted] the 8 loaded columns.\nGate 4, DSR: failed. DSR was 0.2910 against a required 0.95 or more. It is a one-sided confidence level that the pick beats the best score luck alone would give across the 20 tries.\nGate 8, declared costs: passed. Costs were declared on all 8 checks.\nGate 9, cost stress: failed. At 2x the declared costs, DSR fell to 0.1935. The mean return reaches zero at 2.06x those costs. The tool advises including a nonzero cost series for the pick.\nGates 5 and 6 happen outside this page. Gate 5 is a single holdout evaluated once. Gate 6 is locking live deviation bands before monitoring.\n\nCoverage gap: DSR counts all 20 tries, but PBO covers [omitted] the 8 loaded columns. Full coverage is needed to qualify.\n\nTo progress: load a file with real returns for most of the 183 periods, include a nonzero cost series, and provide PBO coverage for all 20 tries. Then rerun the exam on the page.\n\nSo I can't keep this strategy based on this run. The result doesn't show whether it would make money either way.",
+  "exam": {
+    "ok": true,
+    "evidence": "trial matrix",
+    "qualification": "NOT QUALIFIED",
+    "strategy": "optimizer-epochs.json",
+    "candidate_trial_id": 4,
+    "periods": 183,
+    "annualized_sharpe": 0.3878745050346033,
+    "pbo": 1,
+    "dsr": 0.29095894381918885,
+    "splits": 12870,
+    "dsr_definition": "The deflated Sharpe ratio is a one-sided confidence level that the pick beats the best score luck alone would give across this many tries.",
+    "checks": [
+      {
+        "gate": "data floor (gate 2)",
+        "observed": 14,
+        "threshold": 1000,
+        "comparison": ">=",
+        "passed": false,
+        "detail": "[omitted] 14 of 183 periods had a return; a period that returned exactly zero is not evidence. 986 more needed"
+      },
+      {
+        "gate": "PBO (gate 3)",
+        "observed": 1,
+        "threshold": 0.05,
+        "comparison": "<=",
+        "passed": false,
+        "detail": ""
+      },
+      {
+        "gate": "DSR (gate 4)",
+        "observed": 0.29095894381918885,
+        "threshold": 0.95,
+        "comparison": ">=",
+        "passed": false,
+        "detail": ""
+      },
+      {
+        "gate": "declared costs (gate 8)",
+        "observed": 8,
+        "threshold": 8,
+        "comparison": ">=",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "gate": "cost stress (gate 9)",
+        "observed": 0.19346450812236182,
+        "threshold": 0.95,
+        "comparison": ">=",
+        "passed": false,
+        "detail": "at 2x the costs its returns were charged (DSR 0.290959 at 1x); its mean return reaches zero at 2.06x those costs"
+      }
+    ],
+    "gate_advice": {
+      "9": "Include a nonzero cost series for the pick."
+    },
+    "outside_answered": true,
+    "other_saved_strategies": [],
+    "trials": {
+      "loaded": 8,
+      "committed": 0,
+      "outside": [
+        {
+          "source": "Earlier session",
+          "count": 12
+        }
+      ],
+      "total": 20,
+      "pbo_coverage": 8
+    },
+    "coverage_note": "DSR counts all 20 trials. PBO uses [omitted] the 8 loaded columns. Full coverage is needed for qualification.",
+    "registry": {
+      "gate": 1,
+      "status": "no local commits counted"
+    },
+    "outside_page": [
+      {
+        "gate": 5,
+        "status": "outside this page",
+        "next": "Reserve one untouched holdout and evaluate it once."
+      },
+      {
+        "gate": 6,
+        "status": "outside this page",
+        "next": "Lock the live deviation bands before monitoring live returns."
+      }
+    ]
+  },
+  "bridge": [],
+  "models": [
+    {
+      "id": "s5",
+      "parent": "s4",
+      "agent": "intake_clerk",
+      "origin": "outofhowmany.pages.dev",
+      "routerHost": "api.anthropic.com",
+      "model": "Haiku 5.5",
+      "verifiedReal": true,
+      "status": "ok",
+      "toolCalls": [
+        "render_cruse"
+      ],
+      "usage": {
+        "completion_tokens": 707,
+        "prompt_tokens": 2246,
+        "total_tokens": 2953
+      }
+    },
+    {
+      "id": "s10",
+      "parent": "s4",
+      "agent": "intake_clerk",
+      "origin": "outofhowmany.pages.dev",
+      "routerHost": "api.anthropic.com",
+      "model": "Haiku 5.5",
+      "verifiedReal": true,
+      "status": "ok",
+      "toolCalls": [],
+      "usage": {
+        "completion_tokens": 401,
+        "prompt_tokens": 2614,
+        "total_tokens": 3015
+      }
+    },
+    {
+      "id": "s92",
+      "parent": "s91",
+      "agent": "intake_clerk",
+      "origin": "outofhowmany.pages.dev",
+      "routerHost": "api.anthropic.com",
+      "model": "Haiku 5.5",
+      "verifiedReal": true,
+      "status": "ok",
+      "toolCalls": [
+        "website_list_loaded_trials"
+      ],
+      "usage": {
+        "completion_tokens": 148,
+        "prompt_tokens": 2625,
+        "total_tokens": 2773
+      }
+    },
+    {
+      "id": "s97",
+      "parent": "s91",
+      "agent": "intake_clerk",
+      "origin": "outofhowmany.pages.dev",
+      "routerHost": "api.anthropic.com",
+      "model": "Haiku 5.5",
+      "verifiedReal": true,
+      "status": "ok",
+      "toolCalls": [
+        "examiner"
+      ],
+      "usage": {
+        "completion_tokens": 399,
+        "prompt_tokens": 2986,
+        "total_tokens": 3385
+      }
+    },
+    {
+      "id": "s101",
+      "parent": "s100",
+      "agent": "examiner",
+      "origin": "outofhowmany.pages.dev",
+      "routerHost": "api.anthropic.com",
+      "model": "Haiku 5.5",
+      "verifiedReal": true,
+      "status": "ok",
+      "toolCalls": [
+        "website_check_trials"
+      ],
+      "usage": {
+        "completion_tokens": 571,
+        "prompt_tokens": 4537,
+        "total_tokens": 5108
+      }
+    },
+    {
+      "id": "s106",
+      "parent": "s100",
+      "agent": "examiner",
+      "origin": "outofhowmany.pages.dev",
+      "routerHost": "api.anthropic.com",
+      "model": "Haiku 5.5",
+      "verifiedReal": true,
+      "status": "ok",
+      "toolCalls": [],
+      "usage": {
+        "completion_tokens": 851,
+        "prompt_tokens": 5518,
+        "total_tokens": 6369
+      }
+    },
+    {
+      "id": "s241",
+      "parent": "s91",
+      "agent": "intake_clerk",
+      "origin": "outofhowmany.pages.dev",
+      "routerHost": "api.anthropic.com",
+      "model": "Haiku 5.5",
+      "verifiedReal": true,
+      "status": "ok",
+      "toolCalls": [],
+      "usage": {
+        "completion_tokens": 707,
+        "prompt_tokens": 3966,
+        "total_tokens": 4673
+      }
+    }
+  ],
+  "auth": [
+    {
+      "source": "https://outofhowmany.pages.dev",
+      "host": "api.anthropic.com",
+      "method": "POST",
+      "path": "/v1/chat/completions",
+      "headers": [
+        "authorization"
+      ]
+    },
+    {
+      "source": "https://outofhowmany.pages.dev",
+      "host": "api.anthropic.com",
+      "method": "POST",
+      "path": "/v1/chat/completions",
+      "headers": [
+        "authorization"
+      ]
+    },
+    {
+      "source": "https://outofhowmany.pages.dev",
+      "host": "api.anthropic.com",
+      "method": "POST",
+      "path": "/v1/chat/completions",
+      "headers": [
+        "authorization"
+      ]
+    },
+    {
+      "source": "https://outofhowmany.pages.dev",
+      "host": "api.anthropic.com",
+      "method": "POST",
+      "path": "/v1/chat/completions",
+      "headers": [
+        "authorization"
+      ]
+    },
+    {
+      "source": "https://outofhowmany.pages.dev",
+      "host": "api.anthropic.com",
+      "method": "POST",
+      "path": "/v1/chat/completions",
+      "headers": [
+        "authorization"
+      ]
+    },
+    {
+      "source": "https://outofhowmany.pages.dev",
+      "host": "api.anthropic.com",
+      "method": "POST",
+      "path": "/v1/chat/completions",
+      "headers": [
+        "authorization"
+      ]
+    },
+    {
+      "source": "https://outofhowmany.pages.dev",
+      "host": "api.anthropic.com",
+      "method": "POST",
+      "path": "/v1/chat/completions",
+      "headers": [
+        "authorization"
+      ]
+    }
+  ],
+  "unsafe": 0,
+  "privateHits": 0,
+  "interceptionErrors": 0,
+  "beforeDelete": {
+    "profiles": 1,
+    "selected": true,
+    "local": true,
+    "session": true,
+    "cookie": false,
+    "active": true,
+    "sessionSlots": [
+      "nsweb-byok-tab-key",
+      "nsweb-byok-model",
+      "nsweb-byok-key",
+      "nsweb-byok-router"
+    ]
+  },
+  "afterDelete": {
+    "profiles": 0,
+    "selected": false,
+    "local": false,
+    "session": true,
+    "cookie": false,
+    "active": true,
+    "sessionSlots": [
+      "nsweb-byok-tab-key",
+      "nsweb-byok-model",
+      "nsweb-byok-key",
+      "nsweb-byok-router"
+    ]
+  },
+  "reopened": {
+    "profiles": 0,
+    "selected": false,
+    "local": false,
+    "session": false,
+    "cookie": false,
+    "active": false,
+    "sessionSlots": []
+  },
+  "requests": [
+    {
+      "wall": 1797322833038,
+      "session": "page",
+      "method": "GET",
+      "url": "https://api.anthropic.com/v1/models",
+      "host": "api.anthropic.com",
+      "path": "/v1/models",
+      "type": "Fetch",
+      "status": null,
+      "failed": "net::ERR_FAILED",
+      "corsError": "PreflightMissingAllowOriginHeader",
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    },
+    {
+      "wall": 1797322833038,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/models",
+      "host": "api.anthropic.com",
+      "path": "/v1/models",
+      "type": "Other",
+      "status": 400,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322833682,
+      "session": "page",
+      "method": "GET",
+      "url": "https://api.anthropic.com/agent-manifest.json",
+      "host": "api.anthropic.com",
+      "path": "/agent-manifest.json",
+      "type": "Fetch",
+      "status": null,
+      "failed": "net::ERR_FAILED",
+      "corsError": "MissingAllowOriginHeader",
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322834244,
+      "session": "page",
+      "method": "GET",
+      "url": "https://api.anthropic.com/v1/models",
+      "host": "api.anthropic.com",
+      "path": "/v1/models",
+      "type": "Fetch",
+      "status": null,
+      "failed": "net::ERR_FAILED",
+      "corsError": "PreflightMissingAllowOriginHeader",
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    },
+    {
+      "wall": 1797322834245,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/models",
+      "host": "api.anthropic.com",
+      "path": "/v1/models",
+      "type": "Other",
+      "status": 400,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322834468,
+      "session": "page",
+      "method": "POST",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Fetch",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    },
+    {
+      "wall": 1797322834468,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Other",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322838247,
+      "session": "page",
+      "method": "POST",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Fetch",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    },
+    {
+      "wall": 1797322838247,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Other",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322841336,
+      "session": "page",
+      "method": "GET",
+      "url": "https://api.anthropic.com/v1/models",
+      "host": "api.anthropic.com",
+      "path": "/v1/models",
+      "type": "Fetch",
+      "status": null,
+      "failed": "net::ERR_FAILED",
+      "corsError": "PreflightMissingAllowOriginHeader",
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    },
+    {
+      "wall": 1797322841336,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/models",
+      "host": "api.anthropic.com",
+      "path": "/v1/models",
+      "type": "Other",
+      "status": 400,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322841544,
+      "session": "page",
+      "method": "POST",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Fetch",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    },
+    {
+      "wall": 1797322841545,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Other",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322843143,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Other",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322843143,
+      "session": "page",
+      "method": "POST",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Fetch",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    },
+    {
+      "wall": 1797322845792,
+      "session": "page",
+      "method": "POST",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Fetch",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    },
+    {
+      "wall": 1797322845793,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Other",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322848941,
+      "session": "page",
+      "method": "POST",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Fetch",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    },
+    {
+      "wall": 1797322848942,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Other",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322853557,
+      "session": "page",
+      "method": "POST",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Fetch",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    },
+    {
+      "wall": 1797322853558,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Other",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    }
+  ]
+}

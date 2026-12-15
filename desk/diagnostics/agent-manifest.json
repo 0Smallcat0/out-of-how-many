@@ -1,0 +1,8 @@
+{
+  "brand": "Failure examples",
+  "networks": [{ "name": "diagnostics", "hocon": "./diagnostics.network.json" }],
+  "llm_router": { "base_url": "https://provider.invalid/api/v1", "mock": false },
+  "allowed_peers": [],
+  "peer_policy": { "mode": "closed" },
+  "actions": { "version": 1, "agentTools": ["demo_write"] }
+}

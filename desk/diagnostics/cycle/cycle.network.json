@@ -1,0 +1,7 @@
+{
+  "llm_config": { "model_name": "demo-model" },
+  "tools": [
+    { "name": "front", "instructions": "Check for a cycle.", "tools": ["/diagnostics/cycle/cycle", "worker"] },
+    { "name": "worker", "instructions": "Finish the diagnostic work." }
+  ]
+}

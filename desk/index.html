@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https: http:; worker-src 'self'; frame-src 'self' http://localhost:8081; base-uri 'none'; object-src 'none'; form-action 'self'">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Out of How Many?</title>
+    <meta name="description" content="See what a winning trading result looks like beside all the tries that produced it.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Out of How Many?">
+    <meta property="og:description" content="See what a winning trading result looks like beside all the tries that produced it.">
+    <meta property="og:image" content="./assets/preview.png">
+    <meta property="og:image:alt" content="The selected result surrounded by the other tries on the Out of How Many page.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="./assets/pick.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./assets/theme.css">
+    <link rel="stylesheet" href="./assets/app.css">
+    <script type="module" src="./assets/site.js"></script>
+  </head>
+  <body>
+    <main>
+      <header class="hero">
+        <h1>Out of How Many?</h1>
+        <p class="lede">One result looks like a win until you see the tries it came from.</p>
+        <figure id="opening-picture" class="picture" aria-labelledby="opening-caption">
+          <div class="plot-label" aria-hidden="true">Final result of each try</div>
+          <div class="plot" aria-hidden="true"></div>
+          <div class="plot-axis" aria-hidden="true"></div>
+          <figcaption id="opening-caption" role="status">A picture of the picked result.</figcaption>
+        </figure>
+        <div class="hero-actions">
+          <button class="primary" id="show-tries" type="button" aria-controls="opening-picture" disabled>Show the other tries</button>
+          <a href="#exam">Check your own results</a>
+        </div>
+        <p id="noise-note" role="status" hidden></p>
+        <noscript><p>Enable JavaScript to reveal the tries and check your results in this browser.</p></noscript>
+      </header>
+
+      <section id="exam" class="page-section" aria-labelledby="trials-heading">
+        <h2 id="trials-heading">Check your own results</h2>
+        <p class="lede">Start with a sample or choose a file with one column for each try.</p>
+        <div id="sample-controls" class="samples-ledger">
+          <button id="load-sample" type="button" data-case="optimizer" disabled>Open-source trading bot optimizer</button>
+          <button type="button" data-case="noise" disabled>Tries on a random walk</button>
+          <button type="button" data-case="planted" disabled>One try with a real advantage</button>
+        </div>
+        <div id="drop-zone">
+          <div>
+            <button id="choose-file" type="button" aria-describedby="file-help chosen-file" disabled>Choose file</button>
+            <span id="chosen-file">No file chosen</span>
+          </div>
+          <input id="trial-file" type="file" accept=".csv,.json,text/csv,application/json" hidden>
+          <p id="file-help" class="muted">You can also drop a file here. Use a CSV with one row per period, or an optimizer JSON file. An optional CSV column named <code>candidate_period_cost</code> lists one try’s cost in each period, in the same units as returns.</p>
+          <p class="muted">Download a CSV sample. <a id="planted-download" href="./samples/planted-edge.csv" download>One try with a real advantage</a></p>
+        </div>
+        <p id="file-status" role="status">No file loaded.</p>
+        <p id="desk-error" role="alert" hidden></p>
+        <form id="trial-form" novalidate>
+          <fieldset id="trial-settings" disabled>
+            <div class="trial-fields selection-fields" id="selection-fields">
+              <label>Strategy name <input id="strategy" required maxlength="120"></label>
+              <label>Pick <select id="candidate"></select></label>
+              <label>Periods per year <input id="periods-per-year" type="number" required min="1" step="1"></label>
+            </div>
+            <div class="trial-fields outside-fields" id="csv-cost-fields" hidden>
+              <div id="cost-declaration" hidden>
+                <label>Trading cost already taken out of every try
+                  <input id="cost-bps" type="number" inputmode="decimal" min="0" step="any" aria-describedby="cost-help">
+                </label>
+                <p id="cost-help" class="muted">Enter basis points per trade. One basis point is one hundredth of a percent.</p>
+              </div>
+              <label id="cost-owner-field" hidden>Which try do the costs in this file belong to?
+                <select id="cost-owner"></select>
+              </label>
+            </div>
+            <div class="trial-fields outside-fields">
+              <label>Other tries not in this file
+                <input id="other-tries" type="number" inputmode="numeric" min="0" step="1" aria-describedby="outside-help">
+              </label>
+              <label>Where were they?
+                <input id="outside-source" maxlength="120" placeholder="Another file or an earlier session">
+              </label>
+            </div>
+            <p id="outside-help" class="muted">Count tries missing from the file and the tries saved in this browser. Enter zero if there were none.</p>
+            <div class="check-action">
+              <button id="check-trials" class="primary" type="submit">Check</button>
+              <p id="exam-progress" role="status"></p>
+            </div>
+          </fieldset>
+        </form>
+        <p id="check-error" role="alert" hidden></p>
+        <p id="registry-status" role="status" hidden></p>
+
+        <article id="verdict" aria-labelledby="verdict-heading" hidden>
+          <h3 id="verdict-heading" tabindex="-1"></h3>
+          <p id="verdict-why"></p>
+          <figure id="verdict-picture" class="picture" aria-labelledby="verdict-caption">
+            <div class="plot-label" aria-hidden="true">Final result of each try in the file</div>
+            <div class="plot" aria-hidden="true"></div>
+            <div class="plot-axis" aria-hidden="true"></div>
+            <figcaption id="verdict-caption"></figcaption>
+          </figure>
+          <p id="verdict-count"></p>
+          <p id="verdict-saved-strategies" hidden></p>
+          <p id="verdict-coverage"></p>
+          <ul id="verdict-gates" class="check-ledger"></ul>
+          <h4>What this page cannot check</h4>
+          <p id="verdict-limits"></p>
+        </article>
+      </section>
+
+      <section id="best-score" class="page-section" aria-labelledby="score-heading">
+        <h2 id="score-heading">Check any best score</h2>
+        <p class="muted" id="score-example">Example: picking a prompt after trying several on the same questions.</p>
+        <form id="score-form" novalidate aria-describedby="score-example">
+          <div class="trial-fields score-fields">
+            <label>Best try <span><input name="best_correct" type="number" value="39" min="0" step="1" inputmode="numeric"> right</span></label>
+            <label>Average of all tries <span><input name="average_correct" type="number" value="32.5" min="0" step="any" inputmode="decimal"> right</span></label>
+            <label>Questions <span><input name="questions" type="number" value="50" min="1" step="1" inputmode="numeric"></span></label>
+            <label>Tries <span><input name="tries" type="number" value="12" min="1" step="1" inputmode="numeric"></span></label>
+          </div>
+          <button class="primary" type="submit" disabled>Check score</button>
+        </form>
+        <p id="score-error" role="alert" hidden></p>
+        <div id="score-result" role="status" hidden>
+          <h3 id="score-outcome"></h3>
+          <p id="score-numbers"></p>
+          <p class="muted">This treats the tries as independent. Tries on the same questions can move together, so the check can make a lucky high score look more likely.</p>
+        </div>
+      </section>
+
+      <section id="search-experiment" class="page-section" aria-labelledby="experiment-heading">
+        <h2 id="experiment-heading">Does counting the tries matter?</h2>
+        <p>Each rule judged the same pick in 1,000 simulated searches per row. A pick looked good if gains were high compared with swings. The full check also tests consistency and higher costs.</p>
+        <table class="experiment-table" aria-labelledby="experiment-heading">
+          <thead>
+            <tr><th scope="col">What we tried</th><th scope="col">Looked good</th><th scope="col">Tested without the try count</th><th scope="col">Counted the tries</th></tr>
+          </thead>
+          <tbody id="experiment-counts">
+            <tr><th scope="row">20 tries on noise</th><td>382</td><td>633</td><td>0</td></tr>
+            <tr><th scope="row">100 tries on noise</th><td>890</td><td>993</td><td>0</td></tr>
+            <tr><th scope="row">One modest advantage, 1,000 days</th><td>983</td><td>996</td><td>309</td></tr>
+            <tr><th scope="row">Same advantage, 2,000 days</th><td>998</td><td>1,000</td><td>867</td></tr>
+            <tr><th scope="row">One stronger advantage, 1,000 days</th><td>1,000</td><td>1,000</td><td>915</td></tr>
+          </tbody>
+        </table>
+        <p id="experiment-takeaway">A real but modest advantage often needed more history to pass, with 309 real picks kept at 1,000 days and 867 at 2,000 days.</p>
+      </section>
+
+      <section id="assistant" class="page-section" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">Ask the assistant</h2>
+        <p class="lede">Talk through what you tried and ask what the results mean. This part needs a model key.</p>
+        <p>Your chat, file details and computed results can go to your chosen model provider. Raw returns stay in this browser.</p>
+        <p id="assistant-status" role="status">The assistant needs JavaScript.</p>
+        <p id="assistant-error" role="status" hidden></p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-panels">
+            <div data-ns-slot="chat"></div>
+            <div data-ns-slot="agents"></div>
+          </div>
+          <div data-ns-slot="settings"></div>
+        </div>
+      </section>
+
+      <section class="page-section" aria-labelledby="calling-heading">
+        <h2 id="calling-heading">Use it in your own site</h2>
+        <p><a href="./CALLING.md">Read the caller guide</a> to ask from another assistant, call a read, or import the calculations.</p>
+      </section>
+
+      <section class="page-section" aria-labelledby="failure-heading">
+        <h2 id="failure-heading">Try the failure cases</h2>
+        <p>For builders checking how the assistant handles failed requests.</p>
+        <details id="failure-drawer">
+          <summary>Open failure examples</summary>
+          <p>These examples use scripted input. The write example uses a temporary marker.</p>
+          <div class="failure-buttons">
+            <button type="button" data-failure="invalid">Invalid network</button>
+            <button type="button" data-failure="cycle">Composition cycle</button>
+            <button type="button" data-failure="budget">Over-budget request</button>
+            <button type="button" data-failure="denied">Denied origin</button>
+            <button type="button" data-failure="missing-key">Missing key</button>
+            <button type="button" data-failure="unknown">Unknown write outcome</button>
+            <button type="button" data-failure="steps">Step limit</button>
+          </div>
+          <p>For the blocked-site example, <a href="#assistant">review the consent card in the assistant</a>.</p>
+          <p role="status"></p>
+        </details>
+      </section>
+    </main>
+  </body>
+</html>

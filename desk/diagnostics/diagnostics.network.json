@@ -1,0 +1,14 @@
+{
+  "llm_config": { "model_name": "demo-model" },
+  "max_steps": 2,
+  "link_labels": { "https://blocked.invalid/denied": "Blocked example site" },
+  "tools": [
+    {
+      "name": "front",
+      "instructions": "Run the selected failure example.",
+      "tools": ["https://blocked.invalid/denied", "worker", "website_demo_write"]
+    },
+    { "name": "worker", "instructions": "Finish the diagnostic work." },
+    { "name": "website_demo_write", "toolbox": "website_demo_write" }
+  ]
+}

@@ -1,0 +1,28 @@
+[
+    {
+        "name":  "allow",
+        "preConsent":  0,
+        "deskRequests":  39,
+        "privateHits":  0,
+        "unsafe":  0,
+        "before":  "Best",
+        "result":  {
+                       "label":  "Best label removed",
+                       "status":  "The desk returned both summary checks.",
+                       "detail":  "14 of 183 periods had a change in value (1,000 needed). Confidence that the pick beats the best score luck alone would give across 8 tries is 35.74% (95% needed)."
+                   }
+    },
+    {
+        "name":  "decline",
+        "preConsent":  0,
+        "deskRequests":  0,
+        "privateHits":  0,
+        "unsafe":  0,
+        "before":  "Best",
+        "result":  {
+                       "label":  "Best",
+                       "status":  "You declined. The desk was not contacted.",
+                       "detail":  ""
+                   }
+    }
+]

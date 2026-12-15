@@ -1,0 +1,5 @@
+/.omx/
+/dist/
+/shelf/runtime/
+/.m1-oracle-*/
+__pycache__/

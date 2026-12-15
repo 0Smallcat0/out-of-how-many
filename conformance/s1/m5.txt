@@ -1,0 +1,6 @@
+free
+free
+PASS no-key keyboard journey at 1280×800. Checking: 539.4 ms with 31 frames and 31 timer ticks.
+PASS CSV and assistant review findings at 1280×800
+PASS no-key keyboard journey at 390×844. Checking: 538.6 ms with 31 frames and 31 timer ticks.
+PASS CSV and assistant review findings at 390×844

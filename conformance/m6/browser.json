@@ -1,0 +1,162 @@
+{
+  "390": {
+    "page": "With 12 equal tries on 50 questions, luck alone puts the best near 37.87 right. 39 or more turns up in about 34.16 of 100 such searches.",
+    "experiment": [
+      [
+        382,
+        633,
+        0
+      ],
+      [
+        890,
+        993,
+        0
+      ],
+      [
+        983,
+        996,
+        309
+      ],
+      [
+        998,
+        1000,
+        867
+      ],
+      [
+        1000,
+        1000,
+        915
+      ]
+    ],
+    "assistant": {
+      "ok": true,
+      "evidence": "luck check on scores",
+      "chance": 0.3416323203773815,
+      "expected_best": 37.866142035864314
+    },
+    "bridge": {
+      "ok": true,
+      "evidence": "luck check on scores",
+      "chance": 0.3416323203773815,
+      "expected_best": 37.866142035864314
+    },
+    "module": {
+      "ok": true,
+      "evidence": "luck check on scores",
+      "chance": 0.3416323203773815,
+      "expected_best": 37.866142035864314
+    },
+    "network": {
+      "scores": {
+        "ok": true,
+        "evidence": "luck check on scores",
+        "chance": 0.3416323203773815,
+        "expected_best": 37.866142035864314
+      },
+      "trading": [
+        {
+          "gate": "data floor (gate 2)",
+          "observed": 14,
+          "threshold": 1000,
+          "comparison": ">=",
+          "passed": false,
+          "detail": "only 14 of 183 periods had a return; a period that returned exactly zero is not evidence. 986 more needed"
+        },
+        {
+          "gate": "DSR (gate 4)",
+          "observed": 0.35735700825216354,
+          "threshold": 0.95,
+          "comparison": ">=",
+          "passed": false,
+          "detail": ""
+        }
+      ],
+      "consent": [
+        "🔗 Contact Trial desk on your behalf?\n127.0.0.1:8080 · est. ~204 tokens\n“Best of 12 prompts on 50 questions: best 39 right, average of all tries 32.5 right. Check the role of luck.”\nAllow\nAlways allow\nDecline",
+        "🔗 Contact Trial desk on your behalf?\n127.0.0.1:8080 · est. ~206 tokens\n“Check summary Sharpe=0.0203023 Variance=0.00119811 Periods=183 Tries=8 Skew=-11.2039 Kurtosis=144.851 Active=14”\nAllow\nAlways allow\nDecline",
+        "🔗 Contact Trial desk on your behalf?\n127.0.0.1:8080 · est. ~204 tokens\n“Best of 12 prompts on 50 questions: best 51 right, average of all tries 32.5 right. Check the role of luck.”\nAllow\nAlways allow\nDecline",
+        "🔗 Contact Trial desk on your behalf?\n127.0.0.1:8080 · est. ~204 tokens\n“Best of 12 prompts on 50 questions: best 39 right, average of all tries 32.5 right. Check the role of luck.”\nAllow\nAlways allow\nDecline"
+      ]
+    }
+  },
+  "1280": {
+    "page": "With 12 equal tries on 50 questions, luck alone puts the best near 37.87 right. 39 or more turns up in about 34.16 of 100 such searches.",
+    "experiment": [
+      [
+        382,
+        633,
+        0
+      ],
+      [
+        890,
+        993,
+        0
+      ],
+      [
+        983,
+        996,
+        309
+      ],
+      [
+        998,
+        1000,
+        867
+      ],
+      [
+        1000,
+        1000,
+        915
+      ]
+    ],
+    "assistant": {
+      "ok": true,
+      "evidence": "luck check on scores",
+      "chance": 0.3416323203773815,
+      "expected_best": 37.866142035864314
+    },
+    "bridge": {
+      "ok": true,
+      "evidence": "luck check on scores",
+      "chance": 0.3416323203773815,
+      "expected_best": 37.866142035864314
+    },
+    "module": {
+      "ok": true,
+      "evidence": "luck check on scores",
+      "chance": 0.3416323203773815,
+      "expected_best": 37.866142035864314
+    },
+    "network": {
+      "scores": {
+        "ok": true,
+        "evidence": "luck check on scores",
+        "chance": 0.3416323203773815,
+        "expected_best": 37.866142035864314
+      },
+      "trading": [
+        {
+          "gate": "data floor (gate 2)",
+          "observed": 14,
+          "threshold": 1000,
+          "comparison": ">=",
+          "passed": false,
+          "detail": "only 14 of 183 periods had a return; a period that returned exactly zero is not evidence. 986 more needed"
+        },
+        {
+          "gate": "DSR (gate 4)",
+          "observed": 0.35735700825216354,
+          "threshold": 0.95,
+          "comparison": ">=",
+          "passed": false,
+          "detail": ""
+        }
+      ],
+      "consent": [
+        "🔗 Contact Trial desk on your behalf?\n127.0.0.1:8080 · est. ~204 tokens\n“Best of 12 prompts on 50 questions: best 39 right, average of all tries 32.5 right. Check the role of luck.”\nAllow\nAlways allow\nDecline",
+        "🔗 Contact Trial desk on your behalf?\n127.0.0.1:8080 · est. ~206 tokens\n“Check summary Sharpe=0.0203023 Variance=0.00119811 Periods=183 Tries=8 Skew=-11.2039 Kurtosis=144.851 Active=14”\nAllow\nAlways allow\nDecline",
+        "🔗 Contact Trial desk on your behalf?\n127.0.0.1:8080 · est. ~204 tokens\n“Best of 12 prompts on 50 questions: best 51 right, average of all tries 32.5 right. Check the role of luck.”\nAllow\nAlways allow\nDecline",
+        "🔗 Contact Trial desk on your behalf?\n127.0.0.1:8080 · est. ~204 tokens\n“Best of 12 prompts on 50 questions: best 39 right, average of all tries 32.5 right. Check the role of luck.”\nAllow\nAlways allow\nDecline"
+      ]
+    }
+  }
+}

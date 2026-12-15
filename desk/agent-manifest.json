@@ -1,0 +1,55 @@
+{
+  "brand": "Trial desk",
+  "networks": [
+    {
+      "name": "trial_desk",
+      "front_man": "intake_clerk",
+      "hocon": "./trial_desk.network.json",
+      "description": "Examine a winning result against the attempts behind it.",
+      "tags": ["agentified-website"],
+      "sample_queries": [
+        "I loaded the optimizer sample. I confirm there were no other attempts. Please examine it.",
+        "I tried 12 prompts on 50 questions. The best got 39 right and the average was 32.5. How often would luck do that?",
+        "What does the PBO gate measure?",
+        "Run the random-walk example.",
+        "Commit run-21 for demo-strategy from my earlier session. It is outside my loaded file.",
+        "Can you place a trade for me?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": { "mode": "closed", "deny_origins": [], "note": "Local actions only." },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "trial_desk",
+    "front_man": "intake_clerk",
+    "available": false,
+    "reason": "Static site without a public MCP facade."
+  },
+  "theme": { "primary": "#216747" },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [{ "network": "trial_desk", "front_man": "intake_clerk", "aliases": ["trial_desk", "intake_clerk"], "url": "trial_desk" }],
+    "imports": [],
+    "link_updates": { "mode": "browser-local" }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": ["list_loaded_trials", "check_trials", "check_summary", "best_of_n", "best_score", "explain_gate", "run_noise_demo", "commit_trial"]
+  }
+}

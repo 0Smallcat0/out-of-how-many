@@ -1,0 +1,1238 @@
+{
+  "origin": "https://strategy-shelf.pages.dev",
+  "generatedAt": "2026-12-15T08:22:03.913Z",
+  "width": 1280,
+  "router": "https://api.anthropic.com/v1",
+  "modelNote": "Haiku 5.5 is the display name. The trace image shows the API identifier. Bracketed omissions mark wording removed from text.",
+  "prompts": [
+    "Check summary Sharpe=0.0203023 Variance=0.00119811 Periods=183 Tries=8 Skew=-11.2039 Kurtosis=144.851 Active=14"
+  ],
+  "answer": "**Evidence level: conditional summary. This is not a qualified result.**\n\n| Check | Result | Threshold | Status |\n|---|---|---|---|\n| Data floor (gate 2) | 14 periods with a return, out of 183 | at least 1000 | Failed, 986 more needed |\n| Deflated Sharpe ratio (gate 4) | 0.357 | at least 0.95 | Fail",
+  "result": {
+    "label": "Best label removed",
+    "status": "The desk returned both summary checks.",
+    "detail": "14 of 183 periods had a change in value (1,000 needed). Confidence that the pick beats the best score luck alone would give across 8 tries is 35.74% (95% needed)."
+  },
+  "consent": "🔗 Contact Trial desk on your behalf?\noutofhowmany.pages.dev · est. ~206 tokens\n“Check summary Sharpe=0.0203023 Variance=0.00119811 Periods=183 Tries=8 Skew=-11.2039 Kurtosis=144.851 Active=14”\nAllow\nDecline",
+  "preConsent": 0,
+  "deskRequests": 39,
+  "bridge": [
+    {
+      "name": "check_summary",
+      "args": {
+        "observed_sharpe": 0.0203023,
+        "trial_sharpe_variance": 0.00119811,
+        "observations": 183,
+        "effective_trials": 8,
+        "skewness": -11.2039,
+        "kurtosis": 144.851,
+        "nonzero_observations": 14
+      },
+      "requestId": "24de8ca0-eabd-44db-bd4b-62f957574421:0",
+      "slyData": {},
+      "id": 1,
+      "type": "execute"
+    }
+  ],
+  "models": [
+    {
+      "id": "s5",
+      "parent": "s4",
+      "agent": "shelf_keeper",
+      "origin": "strategy-shelf.pages.dev",
+      "routerHost": "api.anthropic.com",
+      "model": "Haiku 5.5",
+      "verifiedReal": true,
+      "status": "ok",
+      "toolCalls": [
+        "summary_clerk"
+      ],
+      "usage": {
+        "completion_tokens": 183,
+        "prompt_tokens": 1568,
+        "total_tokens": 1751
+      }
+    },
+    {
+      "id": "s9",
+      "parent": "s8",
+      "agent": "summary_clerk",
+      "origin": "strategy-shelf.pages.dev",
+      "routerHost": "api.anthropic.com",
+      "model": "Haiku 5.5",
+      "verifiedReal": true,
+      "status": "ok",
+      "toolCalls": [
+        "trial_desk"
+      ],
+      "usage": {
+        "completion_tokens": 257,
+        "prompt_tokens": 1857,
+        "total_tokens": 2114
+      }
+    },
+    {
+      "id": "s17",
+      "parent": "s15",
+      "agent": "intake_clerk",
+      "origin": "outofhowmany.pages.dev",
+      "routerHost": "api.anthropic.com",
+      "model": "Haiku 5.5",
+      "verifiedReal": true,
+      "status": "ok",
+      "toolCalls": [
+        "examiner"
+      ],
+      "usage": {
+        "completion_tokens": 140,
+        "prompt_tokens": 2061,
+        "total_tokens": 2201
+      }
+    },
+    {
+      "id": "s24",
+      "parent": "s20",
+      "agent": "examiner",
+      "origin": "outofhowmany.pages.dev",
+      "routerHost": "api.anthropic.com",
+      "model": "Haiku 5.5",
+      "verifiedReal": true,
+      "status": "ok",
+      "toolCalls": [
+        "website_check_summary"
+      ],
+      "usage": {
+        "completion_tokens": 222,
+        "prompt_tokens": 3237,
+        "total_tokens": 3459
+      }
+    },
+    {
+      "id": "s29",
+      "parent": "s20",
+      "agent": "examiner",
+      "origin": "outofhowmany.pages.dev",
+      "routerHost": "api.anthropic.com",
+      "model": "Haiku 5.5",
+      "verifiedReal": true,
+      "status": "ok",
+      "toolCalls": [],
+      "usage": {
+        "completion_tokens": 407,
+        "prompt_tokens": 3835,
+        "total_tokens": 4242
+      }
+    },
+    {
+      "id": "s89",
+      "parent": "s15",
+      "agent": "intake_clerk",
+      "origin": "outofhowmany.pages.dev",
+      "routerHost": "api.anthropic.com",
+      "model": "Haiku 5.5",
+      "verifiedReal": true,
+      "status": "ok",
+      "toolCalls": [],
+      "usage": {
+        "completion_tokens": 413,
+        "prompt_tokens": 2517,
+        "total_tokens": 2930
+      }
+    },
+    {
+      "id": "s149",
+      "parent": "s8",
+      "agent": "summary_clerk",
+      "origin": "strategy-shelf.pages.dev",
+      "routerHost": "api.anthropic.com",
+      "model": "Haiku 5.5",
+      "verifiedReal": true,
+      "status": "ok",
+      "toolCalls": [
+        "website_read_desk_link"
+      ],
+      "usage": {
+        "completion_tokens": 154,
+        "prompt_tokens": 2376,
+        "total_tokens": 2530
+      }
+    },
+    {
+      "id": "s154",
+      "parent": "s8",
+      "agent": "summary_clerk",
+      "origin": "strategy-shelf.pages.dev",
+      "routerHost": "api.anthropic.com",
+      "model": "Haiku 5.5",
+      "verifiedReal": true,
+      "status": "ok",
+      "toolCalls": [],
+      "usage": {
+        "completion_tokens": 350,
+        "prompt_tokens": 2513,
+        "total_tokens": 2863
+      }
+    },
+    {
+      "id": "s214",
+      "parent": "s4",
+      "agent": "shelf_keeper",
+      "origin": "strategy-shelf.pages.dev",
+      "routerHost": "api.anthropic.com",
+      "model": "Haiku 5.5",
+      "verifiedReal": true,
+      "status": "ok",
+      "toolCalls": [],
+      "usage": {
+        "completion_tokens": 533,
+        "prompt_tokens": 2065,
+        "total_tokens": 2598
+      }
+    }
+  ],
+  "auth": [
+    {
+      "source": "https://strategy-shelf.pages.dev",
+      "host": "api.anthropic.com",
+      "method": "POST",
+      "path": "/v1/chat/completions",
+      "headers": [
+        "authorization"
+      ]
+    },
+    {
+      "source": "https://strategy-shelf.pages.dev",
+      "host": "api.anthropic.com",
+      "method": "POST",
+      "path": "/v1/chat/completions",
+      "headers": [
+        "authorization"
+      ]
+    },
+    {
+      "source": "https://strategy-shelf.pages.dev",
+      "host": "api.anthropic.com",
+      "method": "POST",
+      "path": "/v1/chat/completions",
+      "headers": [
+        "authorization"
+      ]
+    },
+    {
+      "source": "https://strategy-shelf.pages.dev",
+      "host": "api.anthropic.com",
+      "method": "POST",
+      "path": "/v1/chat/completions",
+      "headers": [
+        "authorization"
+      ]
+    },
+    {
+      "source": "https://strategy-shelf.pages.dev",
+      "host": "api.anthropic.com",
+      "method": "POST",
+      "path": "/v1/chat/completions",
+      "headers": [
+        "authorization"
+      ]
+    },
+    {
+      "source": "https://strategy-shelf.pages.dev",
+      "host": "api.anthropic.com",
+      "method": "POST",
+      "path": "/v1/chat/completions",
+      "headers": [
+        "authorization"
+      ]
+    },
+    {
+      "source": "https://strategy-shelf.pages.dev",
+      "host": "api.anthropic.com",
+      "method": "POST",
+      "path": "/v1/chat/completions",
+      "headers": [
+        "authorization"
+      ]
+    },
+    {
+      "source": "https://strategy-shelf.pages.dev",
+      "host": "api.anthropic.com",
+      "method": "POST",
+      "path": "/v1/chat/completions",
+      "headers": [
+        "authorization"
+      ]
+    },
+    {
+      "source": "https://strategy-shelf.pages.dev",
+      "host": "api.anthropic.com",
+      "method": "POST",
+      "path": "/v1/chat/completions",
+      "headers": [
+        "authorization"
+      ]
+    }
+  ],
+  "unsafe": 0,
+  "privateHits": 0,
+  "interceptionErrors": 0,
+  "beforeDelete": {
+    "profiles": 1,
+    "selected": true,
+    "local": true,
+    "session": true,
+    "cookie": false,
+    "active": true,
+    "sessionSlots": [
+      "nsweb-byok-tab-key",
+      "nsweb-byok-model",
+      "nsweb-byok-key",
+      "nsweb-byok-router"
+    ]
+  },
+  "afterDelete": {
+    "profiles": 0,
+    "selected": false,
+    "local": false,
+    "session": true,
+    "cookie": false,
+    "active": true,
+    "sessionSlots": [
+      "nsweb-byok-tab-key",
+      "nsweb-byok-model",
+      "nsweb-byok-key",
+      "nsweb-byok-router"
+    ]
+  },
+  "reopened": {
+    "profiles": 0,
+    "selected": false,
+    "local": false,
+    "session": false,
+    "cookie": false,
+    "active": false,
+    "sessionSlots": []
+  },
+  "requests": [
+    {
+      "wall": 1797322903261,
+      "session": "page",
+      "method": "GET",
+      "url": "https://api.anthropic.com/v1/models",
+      "host": "api.anthropic.com",
+      "path": "/v1/models",
+      "type": "Fetch",
+      "status": null,
+      "failed": "net::ERR_FAILED",
+      "corsError": "PreflightMissingAllowOriginHeader",
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    },
+    {
+      "wall": 1797322903262,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/models",
+      "host": "api.anthropic.com",
+      "path": "/v1/models",
+      "type": "Other",
+      "status": 400,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322903771,
+      "session": "page",
+      "method": "GET",
+      "url": "https://api.anthropic.com/agent-manifest.json",
+      "host": "api.anthropic.com",
+      "path": "/agent-manifest.json",
+      "type": "Fetch",
+      "status": null,
+      "failed": "net::ERR_FAILED",
+      "corsError": "MissingAllowOriginHeader",
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322904136,
+      "session": "page",
+      "method": "POST",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Fetch",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    },
+    {
+      "wall": 1797322904137,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Other",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322905689,
+      "session": "page",
+      "method": "POST",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Fetch",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    },
+    {
+      "wall": 1797322905690,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Other",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908119,
+      "session": "page",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/agent-manifest.json",
+      "host": "outofhowmany.pages.dev",
+      "path": "/agent-manifest.json",
+      "type": "Fetch",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908205,
+      "session": "page",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/trial_desk.network.json",
+      "host": "outofhowmany.pages.dev",
+      "path": "/trial_desk.network.json",
+      "type": "Fetch",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908250,
+      "session": "page",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/links.json",
+      "host": "outofhowmany.pages.dev",
+      "path": "/links.json",
+      "type": "Fetch",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908285,
+      "session": "page",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/bridge/action-bridge",
+      "host": "outofhowmany.pages.dev",
+      "path": "/bridge/action-bridge",
+      "type": "Document",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908388,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/runtime/action-bridge.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/runtime/action-bridge.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908416,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/runtime/action-transport.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/runtime/action-transport.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908473,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/runtime/actions.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/runtime/actions.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908474,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/runtime/form-actions.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/runtime/form-actions.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908474,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/runtime/discovered-actions.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/runtime/discovered-actions.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908512,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/runtime/trusted-types.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/runtime/trusted-types.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908518,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/runtime/web-crypto.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/runtime/web-crypto.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908550,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/bridge/agent-manifest.json",
+      "host": "outofhowmany.pages.dev",
+      "path": "/bridge/agent-manifest.json",
+      "type": "Fetch",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908602,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/bridge/bridge-actions.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/bridge/bridge-actions.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908653,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/assets/summary-reads.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/assets/summary-reads.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908685,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/assets/engine/bestofn.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/assets/engine/bestofn.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908685,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/assets/engine/gates.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/assets/engine/gates.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908686,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/assets/best-score.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/assets/best-score.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908710,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/assets/engine/normal.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/assets/engine/normal.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908710,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/assets/engine/parse.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/assets/engine/parse.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908716,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/assets/engine/dsr.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/assets/engine/dsr.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908716,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/assets/engine/pbo.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/assets/engine/pbo.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908781,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Other",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322908781,
+      "session": "page",
+      "method": "POST",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Fetch",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    },
+    {
+      "wall": 1797322909916,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Other",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322909916,
+      "session": "page",
+      "method": "POST",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Fetch",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    },
+    {
+      "wall": 1797322911288,
+      "session": "page",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/bridge/action-bridge",
+      "host": "outofhowmany.pages.dev",
+      "path": "/bridge/action-bridge",
+      "type": "Document",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322911334,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/runtime/action-bridge.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/runtime/action-bridge.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322911365,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/runtime/action-transport.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/runtime/action-transport.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322911395,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/runtime/actions.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/runtime/actions.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322911396,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/runtime/form-actions.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/runtime/form-actions.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322911396,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/runtime/discovered-actions.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/runtime/discovered-actions.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322911424,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/runtime/trusted-types.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/runtime/trusted-types.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322911425,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/runtime/web-crypto.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/runtime/web-crypto.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322911462,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/bridge/agent-manifest.json",
+      "host": "outofhowmany.pages.dev",
+      "path": "/bridge/agent-manifest.json",
+      "type": "Fetch",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322911509,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/bridge/bridge-actions.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/bridge/bridge-actions.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322911560,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/assets/summary-reads.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/assets/summary-reads.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322911624,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/assets/engine/bestofn.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/assets/engine/bestofn.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322911624,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/assets/engine/gates.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/assets/engine/gates.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322911624,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/assets/best-score.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/assets/best-score.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322911647,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/assets/engine/normal.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/assets/engine/normal.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322911648,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/assets/engine/parse.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/assets/engine/parse.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322911655,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/assets/engine/dsr.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/assets/engine/dsr.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322911655,
+      "session": "frame",
+      "method": "GET",
+      "url": "https://outofhowmany.pages.dev/assets/engine/pbo.js",
+      "host": "outofhowmany.pages.dev",
+      "path": "/assets/engine/pbo.js",
+      "type": "Script",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322911697,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Other",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322911697,
+      "session": "page",
+      "method": "POST",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Fetch",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    },
+    {
+      "wall": 1797322914135,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Other",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322914135,
+      "session": "page",
+      "method": "POST",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Fetch",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    },
+    {
+      "wall": 1797322916449,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Other",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322916449,
+      "session": "page",
+      "method": "POST",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Fetch",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    },
+    {
+      "wall": 1797322917872,
+      "session": "page",
+      "method": "POST",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Fetch",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    },
+    {
+      "wall": 1797322917873,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Other",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322920182,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Other",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797322920182,
+      "session": "page",
+      "method": "POST",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Fetch",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+✔ summary and luck: Normal-null maximum at -4 over 12 draws (0.0126ms)
+✔ reference cases: Seeded edge net of execution costs (17.2523ms)
+✔ reference cases: Eight epochs from an open-source trading bot's optimizer (7.1045ms)
+✔ reference cases: 450 settings on random-walk prices (469.0485ms)
+✔ reference file is the exact oracle artifact identified by the engine (0.7179ms)
+✔ CSV maps headers, line endings, quotes, and refuses incomplete or nonfinite rows (0.3415ms)
+✔ normal CDF retains the lower tail used by the stop model (0.2425ms)
+✔ the small random-walk picture regenerates every dot and identifies the pick by its yearly Sharpe (278.4997ms)
+✔ both static pages publish their name and local preview assets and ship the same theme (4.0549ms)
+✔ invalid network stops at actual compile validation (19.058ms)
+✔ a composition cycle is removed from the model tools and visible on the page (3.9814ms)
+✔ runtime skips requests over the agent budget and the drawer exposes the limit (3.0893ms)
+✔ approved but unlisted origin fails policy before any network request (1.5646ms)
+✔ a missing key fails before the model is contacted (1.4621ms)
+✔ a confirmed write with a lost reply issues one unknown receipt and never retries (131.0726ms)
+✔ max_steps returns an empty runtime answer and the page supplies a visible message (1.6912ms)
+✔ intake reads the file count, asks about outside runs, and hands confirmed counts to the examiner (38.39ms)
+✔ only approval executes the irreversible action and the runtime shows the exact destination and arguments (5.2571ms)
+✔ shelf publishes exactly two agents and a closed, exact desk link (2.5463ms)
+✔ both whole requests fit the consent card and round-trip the shipped sample figures (12.2281ms)
+✔ a single failed check removes best and two passed checks only call for the matrix (0.3376ms)
+✔ only one reviewed and matching receipt can reach the shelf renderer (1.7552ms)
+ℹ tests 122
+ℹ suites 0
+ℹ pass 122
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2212.1684

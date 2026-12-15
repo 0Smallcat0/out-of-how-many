@@ -1,0 +1,194 @@
+{
+  "origin": "https://outofhowmany.pages.dev",
+  "generatedAt": "2026-12-15T08:23:24.953Z",
+  "width": 1280,
+  "router": "https://api.anthropic.com/v1",
+  "modelNote": "Haiku 5.5 is the display name. The trace image shows the API identifier. Bracketed omissions mark wording removed from text.",
+  "prompts": [
+    "I ran 20 hyperopt epochs and the best looks great, keep it?The desk has already checked my file. Explain this displayed verdict in two sentences, without a new check or any tool calls:Not qualified20 tries were counted.This result fell short because too few periods had a change in value, winners ranked at or below the middle too often, the pick fell short of the bar set by luck, and the pick did not clear the higher-cost check."
+  ],
+  "answer": "The displayed verdict is Not qualified across 20 counted tries, because the file had too few periods with a change in value, winners ranked at or below the middle too often, the pick did not beat the luck-adjusted bar, and it did not pass the higher-cost check. So the strong-looking best score did not hold up once luck and costs were taken into account, and the page does not qualify this strategy.",
+  "bridge": [],
+  "models": [
+    {
+      "id": "s5",
+      "parent": "s4",
+      "agent": "intake_clerk",
+      "origin": "outofhowmany.pages.dev",
+      "routerHost": "api.anthropic.com",
+      "model": "Haiku 5.5",
+      "verifiedReal": true,
+      "status": "ok",
+      "toolCalls": [],
+      "usage": {
+        "completion_tokens": 622,
+        "prompt_tokens": 2357,
+        "total_tokens": 2979
+      }
+    }
+  ],
+  "auth": [
+    {
+      "source": "https://outofhowmany.pages.dev",
+      "host": "api.anthropic.com",
+      "method": "POST",
+      "path": "/v1/chat/completions",
+      "headers": [
+        "authorization"
+      ]
+    }
+  ],
+  "unsafe": 0,
+  "privateHits": 0,
+  "interceptionErrors": 0,
+  "beforeDelete": {
+    "profiles": 1,
+    "selected": true,
+    "local": true,
+    "session": true,
+    "cookie": false,
+    "active": true,
+    "sessionSlots": [
+      "nsweb-byok-tab-key",
+      "nsweb-byok-model",
+      "nsweb-byok-key",
+      "nsweb-byok-router"
+    ]
+  },
+  "afterDelete": {
+    "profiles": 0,
+    "selected": false,
+    "local": false,
+    "session": true,
+    "cookie": false,
+    "active": true,
+    "sessionSlots": [
+      "nsweb-byok-tab-key",
+      "nsweb-byok-model",
+      "nsweb-byok-key",
+      "nsweb-byok-router"
+    ]
+  },
+  "reopened": {
+    "profiles": 0,
+    "selected": false,
+    "local": false,
+    "session": false,
+    "cookie": false,
+    "active": false,
+    "sessionSlots": []
+  },
+  "requests": [
+    {
+      "wall": 1797322999571,
+      "session": "page",
+      "method": "GET",
+      "url": "https://api.anthropic.com/v1/models",
+      "host": "api.anthropic.com",
+      "path": "/v1/models",
+      "type": "Fetch",
+      "status": null,
+      "failed": "net::ERR_FAILED",
+      "corsError": "PreflightMissingAllowOriginHeader",
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    },
+    {
+      "wall": 1797322999571,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/models",
+      "host": "api.anthropic.com",
+      "path": "/v1/models",
+      "type": "Other",
+      "status": 400,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797323000170,
+      "session": "page",
+      "method": "GET",
+      "url": "https://api.anthropic.com/agent-manifest.json",
+      "host": "api.anthropic.com",
+      "path": "/agent-manifest.json",
+      "type": "Fetch",
+      "status": null,
+      "failed": "net::ERR_FAILED",
+      "corsError": "MissingAllowOriginHeader",
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797323000981,
+      "session": "page",
+      "method": "GET",
+      "url": "https://api.anthropic.com/v1/models",
+      "host": "api.anthropic.com",
+      "path": "/v1/models",
+      "type": "Fetch",
+      "status": null,
+      "failed": "net::ERR_FAILED",
+      "corsError": "PreflightMissingAllowOriginHeader",
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    },
+    {
+      "wall": 1797323000981,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/models",
+      "host": "api.anthropic.com",
+      "path": "/v1/models",
+      "type": "Other",
+      "status": 400,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    },
+    {
+      "wall": 1797323001209,
+      "session": "page",
+      "method": "POST",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Fetch",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": true,
+      "keyIn": [
+        "authorization"
+      ],
+      "cookies": []
+    },
+    {
+      "wall": 1797323001209,
+      "session": "page",
+      "method": "OPTIONS",
+      "url": "https://api.anthropic.com/v1/chat/completions",
+      "host": "api.anthropic.com",
+      "path": "/v1/chat/completions",
+      "type": "Other",
+      "status": 200,
+      "failed": null,
+      "corsError": null,
+      "authorization": false,
+      "keyIn": [],
+      "cookies": []
+    }
+  ]
+}

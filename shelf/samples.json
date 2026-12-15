@@ -1,0 +1,20 @@
+{
+  "epochs": {
+    "observed_sharpe": 0.020302279489794968,
+    "trial_sharpe_variance": 0.0011981110075037031,
+    "observations": 183,
+    "effective_trials": 8,
+    "skewness": -11.203853635037706,
+    "kurtosis": 144.85139984213237,
+    "nonzero_observations": 14
+  },
+  "planted": {
+    "observed_sharpe": 0.16072977018662798,
+    "trial_sharpe_variance": 0.004604776076713312,
+    "observations": 2000,
+    "effective_trials": 5,
+    "skewness": -0.03877655406681751,
+    "kurtosis": 3.039682818834474,
+    "nonzero_observations": 2000
+  }
+}

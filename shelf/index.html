@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https: http:; worker-src 'self'; frame-src 'self' http://127.0.0.1:8080; base-uri 'none'; object-src 'none'; form-action 'self'">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Strategy shelf</title>
+    <meta name="description" content="See whether a top-ranked strategy keeps its Best badge after another site checks the figures.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Strategy shelf">
+    <meta property="og:description" content="See whether a top-ranked strategy keeps its Best badge after another site checks the figures.">
+    <meta property="og:image" content="./assets/preview.png">
+    <meta property="og:image:alt" content="Two sample strategies ranked on the Strategy shelf.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="./assets/pick.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./assets/theme.css">
+    <link rel="stylesheet" href="./assets/site.css">
+    <script type="module" src="./assets/site.js"></script>
+  </head>
+  <body>
+    <main>
+      <header class="shelf-heading">
+        <h1>Strategy shelf</h1>
+        <p class="lede">A winning result earns the top spot here. Ask <a id="desk-link">Out of How Many?</a> whether it should keep it.</p>
+      </header>
+      <section aria-labelledby="rank-heading">
+        <h2 id="rank-heading">Ranked strategies</h2>
+        <ol class="ranking" role="list">
+          <li>
+            <article>
+              <div>
+                <h3>Open-source trading bot optimizer</h3>
+                <p class="sample-meta" id="meta-epochs"></p>
+              </div>
+              <div class="rank-review">
+                <strong id="label-epochs" class="best">Best</strong>
+                <button type="button" data-sample="epochs" disabled>Check optimizer sample</button>
+              </div>
+              <div class="rank-result" hidden><p id="result-epochs"></p><small>Deflated Sharpe ratio</small></div>
+            </article>
+          </li>
+          <li>
+            <article>
+              <div>
+                <h3>Simulated strategy</h3>
+                <p class="sample-meta" id="meta-planted"></p>
+              </div>
+              <div class="rank-review">
+                <strong id="label-planted" hidden></strong>
+                <button type="button" data-sample="planted" disabled>One try with a real advantage</button>
+              </div>
+              <div class="rank-result" hidden><p id="result-planted"></p><small>Deflated Sharpe ratio</small></div>
+            </article>
+          </li>
+        </ol>
+      </section>
+      <p id="shelf-status" role="status">Loading the shelf assistant.</p>
+      <section id="agent-app" aria-label="Shelf assistant">
+        <div data-ns-slot="header"></div>
+        <div class="review-layout">
+          <div data-ns-slot="chat"></div>
+          <section id="boundary" aria-labelledby="boundary-heading" hidden>
+            <h2 id="boundary-heading">What leaves the shelf</h2>
+            <div class="boundary-fields">
+              <div>
+                <h3>Sent if you allow</h3>
+                <code id="boundary-request"></code>
+                <details>
+                  <summary>See the seven desk fields</summary>
+                  <ul id="boundary-values"></ul>
+                </details>
+              </div>
+              <div>
+                <h3>Stays here</h3>
+                <p>Synthetic private account details</p>
+                <p id="private-account"></p>
+                <p id="private-notes"></p>
+              </div>
+            </div>
+          </section>
+        </div>
+        <div data-ns-slot="agents"></div>
+        <div data-ns-slot="settings"></div>
+      </section>
+      <noscript><p>Enable JavaScript to ask the desk for a review.</p></noscript>
+    </main>
+  </body>
+</html>

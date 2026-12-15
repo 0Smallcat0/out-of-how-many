@@ -1,0 +1,27 @@
+Partner network: http://localhost:8081/strategy_shelf
+Caller origin: http://127.0.0.1:8080
+Read: http://localhost:8081/agent-manifest.json (200)
+Read: http://localhost:8081/strategy_shelf.network.json (200)
+Read: http://localhost:8081/links.json (200)
+Read: http://localhost:8081/bridge/action-bridge.html (200)
+Read: http://localhost:8081/runtime/action-bridge.js (200)
+Read: http://localhost:8081/bridge/agent-manifest.json (200)
+
+What the partner's network can reach. It runs in this site's visitor's browser, on the visitor's key, and its instructions read every request.
+Its bridge shares no actions, so it gets none of the partner's website_* tools and answers only from its instructions.
+Its front agent's instructions start: "You are the strategy shelf keeper. Ask the trial desk to check the selected sample's public summary."
+It runs on the visitor's model, or else this site's front-agent model, within this site's step limit. Below are the models it names:
+  - shelf_keeper (front agent): model alibaba/qwen3.8-flash, max_steps 8
+      website action read_desk_link, if the partner's bridge shares it with this site
+  - summary_clerk: model alibaba/qwen3.8-flash, max_steps 8
+      partner network http://127.0.0.1:8080/trial_desk (on this site's origin: if it is this site's own network at a domain root, the runtime skips this call back)
+      website action read_desk_link, if the partner's bridge shares it with this site
+  links.json: none
+
+Add to this site:
+  allowed_peers in agent-manifest.json: "http://localhost:8081"
+  tools of the calling agent: "http://localhost:8081/strategy_shelf"
+  link_labels in the .hocon: "http://localhost:8081/strategy_shelf": "Strategy shelf" (suggested; write your own)
+  Tool name the model sees: strategy_shelf
+
+OK: http://localhost:8081/strategy_shelf can be called from http://127.0.0.1:8080.

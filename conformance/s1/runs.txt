@@ -1,0 +1,15 @@
+shelf-before: exit=1 new checker PNGs=0
+node --test --test-concurrency=1 tests/ exit=0
+node tools/build-shelf.mjs --check exit=0
+node tools/build-sites.mjs exit=0
+node tools/m4-browser.mjs exit=0
+node tools/m5-browser.mjs exit=0
+node tools/m6-browser.mjs exit=0
+node .omx/s1/local.mjs exit=0
+node tools/build-sites.mjs exit=0
+wrangler --cwd site pages deploy dist/shelf --project-name strategy-shelf --branch main exit=0
+desk-live: exit=0 new checker PNGs=0
+shelf-live: exit=0 new checker PNGs=0
+node tools/m3-live.mjs chrome exit=0
+node ../upstream/skills/agentify-website/scripts/check_partner.mjs https://outofhowmany.pages.dev/trial_desk --origin https://strategy-shelf.pages.dev exit=0
+node ../upstream/skills/agentify-website/scripts/check_partner.mjs https://strategy-shelf.pages.dev/strategy_shelf --origin https://outofhowmany.pages.dev exit=0

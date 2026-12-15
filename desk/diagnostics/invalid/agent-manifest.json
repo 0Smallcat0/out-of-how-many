@@ -1,0 +1,4 @@
+{
+  "brand": "Invalid network example",
+  "networks": [{ "name": "invalid", "hocon": "./invalid.network.json" }]
+}

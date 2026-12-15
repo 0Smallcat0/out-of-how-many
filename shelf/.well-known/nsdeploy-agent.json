@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "strategy_shelf",
+  "front_man": "shelf_keeper",
+  "available": false,
+  "reason": "Static site without a public MCP facade."
+}

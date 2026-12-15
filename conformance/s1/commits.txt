@@ -1,0 +1,2 @@
+2a9e8b5 Record both live Stage 1 passes and verify sample consent
+538ed1a Let visitors ask the shelf a question after model setup

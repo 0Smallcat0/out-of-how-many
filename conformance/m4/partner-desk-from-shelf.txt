@@ -1,0 +1,32 @@
+Partner network: http://127.0.0.1:8080/trial_desk
+Caller origin: http://localhost:8081
+Read: http://127.0.0.1:8080/agent-manifest.json (200)
+Read: http://127.0.0.1:8080/trial_desk.network.json (200)
+Read: http://127.0.0.1:8080/links.json (200)
+Read: http://127.0.0.1:8080/bridge/action-bridge.html (200)
+Read: http://127.0.0.1:8080/runtime/action-bridge.js (200)
+Read: http://127.0.0.1:8080/bridge/agent-manifest.json (200)
+Read: http://127.0.0.1:8080/bridge/bridge-actions.js (200)
+
+What the partner's network can reach. It runs in this site's visitor's browser, on the visitor's key, and its instructions read every request.
+Its bridge loads http://127.0.0.1:8080/bridge/bridge-actions.js. The partner's agents get the reads in it that list this site's origin or "*" in callerOrigins, are in the partner's actions.agentTools, and that each agent lists in its tools. Each runs in a hidden frame on the partner's origin.
+Its front agent's instructions start: "You are the intake clerk. Help visitors establish the number of attempts behind a winner."
+It runs on the visitor's model, or else this site's front-agent model, within this site's step limit. Below are the models it names:
+  - intake_clerk (front agent): model alibaba/qwen3.8-flash, max_steps 12
+      website action list_loaded_trials, if the partner's bridge shares it with this site
+  - examiner: model alibaba/qwen3.8-flash, max_steps 12
+      website action check_trials, if the partner's bridge shares it with this site
+      website action check_summary, if the partner's bridge shares it with this site
+      website action best_of_n, if the partner's bridge shares it with this site
+      website action explain_gate, if the partner's bridge shares it with this site
+      website action run_noise_demo, if the partner's bridge shares it with this site
+      website action commit_trial, if the partner's bridge shares it with this site
+  links.json: none
+
+Add to this site:
+  allowed_peers in agent-manifest.json: "http://127.0.0.1:8080"
+  tools of the calling agent: "http://127.0.0.1:8080/trial_desk"
+  link_labels in the .hocon: "http://127.0.0.1:8080/trial_desk": "Trial desk" (suggested; write your own)
+  Tool name the model sees: trial_desk
+
+OK: http://127.0.0.1:8080/trial_desk can be called from http://localhost:8081.

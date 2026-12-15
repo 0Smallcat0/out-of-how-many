@@ -1,0 +1,2117 @@
+[
+  {
+    "time": 1797131591449,
+    "method": "GET",
+    "path": "/agent-manifest.json",
+    "status": 200,
+    "origin": "https://caller.example",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131591461,
+    "method": "GET",
+    "path": "/trial_desk.network.json",
+    "status": 200,
+    "origin": "https://caller.example",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131591468,
+    "method": "GET",
+    "path": "/links.json",
+    "status": 200,
+    "origin": "https://caller.example",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131591472,
+    "method": "GET",
+    "path": "/bridge/action-bridge.html",
+    "status": 200,
+    "origin": "https://caller.example",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131591476,
+    "method": "GET",
+    "path": "/runtime/action-bridge.js",
+    "status": 200,
+    "origin": "https://caller.example",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131591481,
+    "method": "GET",
+    "path": "/bridge/agent-manifest.json",
+    "status": 200,
+    "origin": "https://caller.example",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131591484,
+    "method": "GET",
+    "path": "/bridge/bridge-actions.js",
+    "status": 200,
+    "origin": "https://caller.example",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131592597,
+    "method": "GET",
+    "path": "/agent-manifest.json",
+    "status": 200,
+    "origin": "http://localhost:8081",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131592607,
+    "method": "GET",
+    "path": "/trial_desk.network.json",
+    "status": 200,
+    "origin": "http://localhost:8081",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131592612,
+    "method": "GET",
+    "path": "/links.json",
+    "status": 200,
+    "origin": "http://localhost:8081",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131592616,
+    "method": "GET",
+    "path": "/bridge/action-bridge.html",
+    "status": 200,
+    "origin": "http://localhost:8081",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131592620,
+    "method": "GET",
+    "path": "/runtime/action-bridge.js",
+    "status": 200,
+    "origin": "http://localhost:8081",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131592624,
+    "method": "GET",
+    "path": "/bridge/agent-manifest.json",
+    "status": 200,
+    "origin": "http://localhost:8081",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131592627,
+    "method": "GET",
+    "path": "/bridge/bridge-actions.js",
+    "status": 200,
+    "origin": "http://localhost:8081",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131595852,
+    "method": "GET",
+    "path": "/agent-manifest.json",
+    "status": 200,
+    "origin": "http://localhost:8081",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131595856,
+    "method": "GET",
+    "path": "/trial_desk.network.json",
+    "status": 200,
+    "origin": "http://localhost:8081",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131595860,
+    "method": "GET",
+    "path": "/links.json",
+    "status": 200,
+    "origin": "http://localhost:8081",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131595868,
+    "method": "GET",
+    "path": "/bridge/action-bridge.html",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131595885,
+    "method": "GET",
+    "path": "/runtime/action-bridge.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131595973,
+    "method": "GET",
+    "path": "/runtime/action-transport.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596021,
+    "method": "GET",
+    "path": "/runtime/actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596024,
+    "method": "GET",
+    "path": "/runtime/form-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596024,
+    "method": "GET",
+    "path": "/runtime/discovered-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596049,
+    "method": "GET",
+    "path": "/runtime/trusted-types.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596051,
+    "method": "GET",
+    "path": "/runtime/web-crypto.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596071,
+    "method": "GET",
+    "path": "/bridge/agent-manifest.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596078,
+    "method": "GET",
+    "path": "/bridge/bridge-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596101,
+    "method": "GET",
+    "path": "/assets/summary-reads.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596122,
+    "method": "GET",
+    "path": "/assets/engine/gates.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596123,
+    "method": "GET",
+    "path": "/assets/engine/bestofn.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596139,
+    "method": "GET",
+    "path": "/assets/engine/parse.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596140,
+    "method": "GET",
+    "path": "/assets/engine/normal.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596152,
+    "method": "GET",
+    "path": "/assets/engine/dsr.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596156,
+    "method": "GET",
+    "path": "/assets/engine/pbo.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596220,
+    "method": "GET",
+    "path": "/bridge/action-bridge.html",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596230,
+    "method": "GET",
+    "path": "/runtime/action-bridge.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596247,
+    "method": "GET",
+    "path": "/runtime/action-transport.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596261,
+    "method": "GET",
+    "path": "/runtime/actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596263,
+    "method": "GET",
+    "path": "/runtime/discovered-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596264,
+    "method": "GET",
+    "path": "/runtime/form-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596268,
+    "method": "GET",
+    "path": "/runtime/web-crypto.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596270,
+    "method": "GET",
+    "path": "/runtime/trusted-types.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596293,
+    "method": "GET",
+    "path": "/bridge/agent-manifest.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596311,
+    "method": "GET",
+    "path": "/bridge/bridge-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596317,
+    "method": "GET",
+    "path": "/assets/summary-reads.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596334,
+    "method": "GET",
+    "path": "/assets/engine/gates.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596335,
+    "method": "GET",
+    "path": "/assets/engine/bestofn.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596352,
+    "method": "GET",
+    "path": "/assets/engine/normal.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596352,
+    "method": "GET",
+    "path": "/assets/engine/dsr.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596352,
+    "method": "GET",
+    "path": "/assets/engine/parse.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131596353,
+    "method": "GET",
+    "path": "/assets/engine/pbo.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599060,
+    "method": "GET",
+    "path": "/agent-manifest.json",
+    "status": 200,
+    "origin": "http://localhost:8081",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599065,
+    "method": "GET",
+    "path": "/trial_desk.network.json",
+    "status": 200,
+    "origin": "http://localhost:8081",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599070,
+    "method": "GET",
+    "path": "/links.json",
+    "status": 200,
+    "origin": "http://localhost:8081",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599080,
+    "method": "GET",
+    "path": "/bridge/action-bridge.html",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599180,
+    "method": "GET",
+    "path": "/runtime/action-bridge.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599294,
+    "method": "GET",
+    "path": "/runtime/action-transport.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599385,
+    "method": "GET",
+    "path": "/runtime/actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599387,
+    "method": "GET",
+    "path": "/runtime/form-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599387,
+    "method": "GET",
+    "path": "/runtime/discovered-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599411,
+    "method": "GET",
+    "path": "/runtime/web-crypto.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599411,
+    "method": "GET",
+    "path": "/runtime/trusted-types.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599437,
+    "method": "GET",
+    "path": "/bridge/agent-manifest.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599446,
+    "method": "GET",
+    "path": "/bridge/bridge-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599481,
+    "method": "GET",
+    "path": "/assets/summary-reads.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599513,
+    "method": "GET",
+    "path": "/assets/engine/gates.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599514,
+    "method": "GET",
+    "path": "/assets/engine/bestofn.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599524,
+    "method": "GET",
+    "path": "/assets/engine/dsr.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599525,
+    "method": "GET",
+    "path": "/assets/engine/normal.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599525,
+    "method": "GET",
+    "path": "/assets/engine/parse.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599542,
+    "method": "GET",
+    "path": "/assets/engine/pbo.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599578,
+    "method": "GET",
+    "path": "/bridge/action-bridge.html",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599589,
+    "method": "GET",
+    "path": "/runtime/action-bridge.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599594,
+    "method": "GET",
+    "path": "/runtime/action-transport.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599599,
+    "method": "GET",
+    "path": "/runtime/actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599600,
+    "method": "GET",
+    "path": "/runtime/form-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599600,
+    "method": "GET",
+    "path": "/runtime/discovered-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599629,
+    "method": "GET",
+    "path": "/runtime/trusted-types.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599630,
+    "method": "GET",
+    "path": "/runtime/web-crypto.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599635,
+    "method": "GET",
+    "path": "/bridge/agent-manifest.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599639,
+    "method": "GET",
+    "path": "/bridge/bridge-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599644,
+    "method": "GET",
+    "path": "/assets/summary-reads.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599648,
+    "method": "GET",
+    "path": "/assets/engine/gates.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599648,
+    "method": "GET",
+    "path": "/assets/engine/bestofn.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599653,
+    "method": "GET",
+    "path": "/assets/engine/normal.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599654,
+    "method": "GET",
+    "path": "/assets/engine/parse.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599655,
+    "method": "GET",
+    "path": "/assets/engine/dsr.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131599656,
+    "method": "GET",
+    "path": "/assets/engine/pbo.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131600977,
+    "method": "GET",
+    "path": "/agent-manifest.json",
+    "status": 200,
+    "origin": "http://localhost:8081",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131600986,
+    "method": "GET",
+    "path": "/trial_desk.network.json",
+    "status": 200,
+    "origin": "http://localhost:8081",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131600989,
+    "method": "GET",
+    "path": "/links.json",
+    "status": 200,
+    "origin": "http://localhost:8081",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131600998,
+    "method": "GET",
+    "path": "/bridge/action-bridge.html",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601047,
+    "method": "GET",
+    "path": "/runtime/action-bridge.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601059,
+    "method": "GET",
+    "path": "/runtime/action-transport.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601088,
+    "method": "GET",
+    "path": "/runtime/actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601090,
+    "method": "GET",
+    "path": "/runtime/form-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601091,
+    "method": "GET",
+    "path": "/runtime/discovered-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601117,
+    "method": "GET",
+    "path": "/runtime/web-crypto.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601117,
+    "method": "GET",
+    "path": "/runtime/trusted-types.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601215,
+    "method": "GET",
+    "path": "/bridge/agent-manifest.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601240,
+    "method": "GET",
+    "path": "/bridge/bridge-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601245,
+    "method": "GET",
+    "path": "/assets/summary-reads.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601281,
+    "method": "GET",
+    "path": "/assets/engine/gates.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601281,
+    "method": "GET",
+    "path": "/assets/engine/bestofn.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601337,
+    "method": "GET",
+    "path": "/assets/engine/dsr.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601338,
+    "method": "GET",
+    "path": "/assets/engine/normal.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601338,
+    "method": "GET",
+    "path": "/assets/engine/pbo.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601341,
+    "method": "GET",
+    "path": "/assets/engine/parse.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601413,
+    "method": "GET",
+    "path": "/bridge/action-bridge.html",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601425,
+    "method": "GET",
+    "path": "/runtime/action-bridge.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601583,
+    "method": "GET",
+    "path": "/runtime/action-transport.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601779,
+    "method": "GET",
+    "path": "/runtime/actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601780,
+    "method": "GET",
+    "path": "/runtime/form-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601781,
+    "method": "GET",
+    "path": "/runtime/discovered-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601802,
+    "method": "GET",
+    "path": "/runtime/web-crypto.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601802,
+    "method": "GET",
+    "path": "/runtime/trusted-types.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601824,
+    "method": "GET",
+    "path": "/bridge/agent-manifest.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601831,
+    "method": "GET",
+    "path": "/bridge/bridge-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601849,
+    "method": "GET",
+    "path": "/assets/summary-reads.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601867,
+    "method": "GET",
+    "path": "/assets/engine/gates.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601867,
+    "method": "GET",
+    "path": "/assets/engine/bestofn.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601872,
+    "method": "GET",
+    "path": "/assets/engine/normal.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601873,
+    "method": "GET",
+    "path": "/assets/engine/parse.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601874,
+    "method": "GET",
+    "path": "/assets/engine/dsr.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131601874,
+    "method": "GET",
+    "path": "/assets/engine/pbo.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603044,
+    "method": "GET",
+    "path": "/agent-manifest.json",
+    "status": 200,
+    "origin": "http://localhost:8081",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603148,
+    "method": "GET",
+    "path": "/links.json",
+    "status": 200,
+    "origin": "http://localhost:8081",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603159,
+    "method": "GET",
+    "path": "/bridge/action-bridge.html",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603215,
+    "method": "GET",
+    "path": "/runtime/action-bridge.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603427,
+    "method": "GET",
+    "path": "/runtime/action-transport.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603454,
+    "method": "GET",
+    "path": "/runtime/actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603456,
+    "method": "GET",
+    "path": "/runtime/form-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603456,
+    "method": "GET",
+    "path": "/runtime/discovered-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603466,
+    "method": "GET",
+    "path": "/runtime/web-crypto.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603467,
+    "method": "GET",
+    "path": "/runtime/trusted-types.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603476,
+    "method": "GET",
+    "path": "/bridge/agent-manifest.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603514,
+    "method": "GET",
+    "path": "/bridge/bridge-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603521,
+    "method": "GET",
+    "path": "/assets/summary-reads.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603573,
+    "method": "GET",
+    "path": "/assets/engine/gates.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603574,
+    "method": "GET",
+    "path": "/assets/engine/bestofn.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603606,
+    "method": "GET",
+    "path": "/assets/engine/dsr.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603607,
+    "method": "GET",
+    "path": "/assets/engine/normal.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603607,
+    "method": "GET",
+    "path": "/assets/engine/pbo.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603609,
+    "method": "GET",
+    "path": "/assets/engine/parse.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603678,
+    "method": "GET",
+    "path": "/bridge/action-bridge.html",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603692,
+    "method": "GET",
+    "path": "/runtime/action-bridge.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603711,
+    "method": "GET",
+    "path": "/runtime/action-transport.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603717,
+    "method": "GET",
+    "path": "/runtime/actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603718,
+    "method": "GET",
+    "path": "/runtime/form-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603718,
+    "method": "GET",
+    "path": "/runtime/discovered-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603726,
+    "method": "GET",
+    "path": "/runtime/web-crypto.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603727,
+    "method": "GET",
+    "path": "/runtime/trusted-types.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603736,
+    "method": "GET",
+    "path": "/bridge/agent-manifest.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603740,
+    "method": "GET",
+    "path": "/bridge/bridge-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603745,
+    "method": "GET",
+    "path": "/assets/summary-reads.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603767,
+    "method": "GET",
+    "path": "/assets/engine/gates.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603767,
+    "method": "GET",
+    "path": "/assets/engine/bestofn.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603783,
+    "method": "GET",
+    "path": "/assets/engine/dsr.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603783,
+    "method": "GET",
+    "path": "/assets/engine/normal.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603790,
+    "method": "GET",
+    "path": "/assets/engine/pbo.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131603790,
+    "method": "GET",
+    "path": "/assets/engine/parse.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604504,
+    "method": "GET",
+    "path": "/",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604511,
+    "method": "GET",
+    "path": "/assets/app.css",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604512,
+    "method": "GET",
+    "path": "/assets/site.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604545,
+    "method": "GET",
+    "path": "/assets/trial-desk.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604545,
+    "method": "GET",
+    "path": "/assets/failure-drawer.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604549,
+    "method": "GET",
+    "path": "/runtime/engine.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604551,
+    "method": "GET",
+    "path": "/runtime/action-transport.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604552,
+    "method": "GET",
+    "path": "/assets/engine/gates.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604552,
+    "method": "GET",
+    "path": "/assets/engine/parse.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604553,
+    "method": "GET",
+    "path": "/assets/engine/pbo.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604554,
+    "method": "GET",
+    "path": "/assets/registry.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604554,
+    "method": "GET",
+    "path": "/assets/summary-reads.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604556,
+    "method": "GET",
+    "path": "/runtime/actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604558,
+    "method": "GET",
+    "path": "/runtime/form-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604558,
+    "method": "GET",
+    "path": "/runtime/discovered-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604558,
+    "method": "GET",
+    "path": "/runtime/kernel.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604559,
+    "method": "GET",
+    "path": "/runtime/hocon.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604560,
+    "method": "GET",
+    "path": "/runtime/llm.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604561,
+    "method": "GET",
+    "path": "/runtime/sandbox.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604561,
+    "method": "GET",
+    "path": "/runtime/trace.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604562,
+    "method": "GET",
+    "path": "/runtime/remote.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604562,
+    "method": "GET",
+    "path": "/runtime/runner.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604563,
+    "method": "GET",
+    "path": "/runtime/model.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604564,
+    "method": "GET",
+    "path": "/runtime/mcp.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604564,
+    "method": "GET",
+    "path": "/runtime/cruse.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604565,
+    "method": "GET",
+    "path": "/runtime/execution-stream.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604566,
+    "method": "GET",
+    "path": "/runtime/turn-control.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604566,
+    "method": "GET",
+    "path": "/runtime/web-crypto.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604567,
+    "method": "GET",
+    "path": "/assets/engine/dsr.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604567,
+    "method": "GET",
+    "path": "/assets/engine/normal.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604568,
+    "method": "GET",
+    "path": "/assets/engine/bestofn.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604569,
+    "method": "GET",
+    "path": "/runtime/generated/graph.gen.mjs",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604570,
+    "method": "GET",
+    "path": "/runtime/trusted-types.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604570,
+    "method": "GET",
+    "path": "/runtime/provider-error.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604570,
+    "method": "GET",
+    "path": "/runtime/generated/validation.gen.mjs",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604571,
+    "method": "GET",
+    "path": "/runtime/provider-http-error.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604576,
+    "method": "GET",
+    "path": "/runtime/index.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604580,
+    "method": "GET",
+    "path": "/runtime/ui.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604581,
+    "method": "GET",
+    "path": "/favicon.ico",
+    "status": 404,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604582,
+    "method": "GET",
+    "path": "/runtime/openrouter-connect.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604582,
+    "method": "GET",
+    "path": "/runtime/byok.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604583,
+    "method": "GET",
+    "path": "/runtime/otari-connect.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604588,
+    "method": "GET",
+    "path": "/runtime/cruse-render.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604589,
+    "method": "GET",
+    "path": "/runtime/turn-status.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604589,
+    "method": "GET",
+    "path": "/runtime/enter-key.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604590,
+    "method": "GET",
+    "path": "/runtime/in-use-line.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604603,
+    "method": "GET",
+    "path": "/agent-manifest.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604607,
+    "method": "GET",
+    "path": "/trial_desk.network.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604611,
+    "method": "GET",
+    "path": "/links.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604617,
+    "method": "GET",
+    "path": "/site-actions.js",
+    "status": 200,
+    "origin": "http://127.0.0.1:8080",
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604677,
+    "method": "GET",
+    "path": "/diagnostics/invalid/agent-manifest.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604680,
+    "method": "GET",
+    "path": "/diagnostics/invalid/invalid.network.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604683,
+    "method": "GET",
+    "path": "/diagnostics/invalid/links.json",
+    "status": 404,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604798,
+    "method": "GET",
+    "path": "/diagnostics/cycle/agent-manifest.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604803,
+    "method": "GET",
+    "path": "/diagnostics/cycle/cycle.network.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604806,
+    "method": "GET",
+    "path": "/diagnostics/cycle/links.json",
+    "status": 404,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604921,
+    "method": "GET",
+    "path": "/diagnostics/agent-manifest.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604925,
+    "method": "GET",
+    "path": "/diagnostics/diagnostics.network.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131604927,
+    "method": "GET",
+    "path": "/diagnostics/links.json",
+    "status": 404,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131605045,
+    "method": "GET",
+    "path": "/diagnostics/agent-manifest.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131605048,
+    "method": "GET",
+    "path": "/diagnostics/diagnostics.network.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131605050,
+    "method": "GET",
+    "path": "/diagnostics/links.json",
+    "status": 404,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131605163,
+    "method": "GET",
+    "path": "/diagnostics/agent-manifest.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131605165,
+    "method": "GET",
+    "path": "/diagnostics/diagnostics.network.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131605168,
+    "method": "GET",
+    "path": "/diagnostics/links.json",
+    "status": 404,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131605279,
+    "method": "GET",
+    "path": "/diagnostics/agent-manifest.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131605282,
+    "method": "GET",
+    "path": "/diagnostics/diagnostics.network.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131605285,
+    "method": "GET",
+    "path": "/diagnostics/links.json",
+    "status": 404,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131605623,
+    "method": "GET",
+    "path": "/diagnostics/agent-manifest.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131605626,
+    "method": "GET",
+    "path": "/diagnostics/diagnostics.network.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131605628,
+    "method": "GET",
+    "path": "/diagnostics/links.json",
+    "status": 404,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131605733,
+    "method": "GET",
+    "path": "/diagnostics/agent-manifest.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131605736,
+    "method": "GET",
+    "path": "/diagnostics/diagnostics.network.json",
+    "status": 200,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  },
+  {
+    "time": 1797131605738,
+    "method": "GET",
+    "path": "/diagnostics/links.json",
+    "status": 404,
+    "origin": null,
+    "authorization": false,
+    "cookies": []
+  }
+]

@@ -1,0 +1,2 @@
+Matching Chrome processes: 0
+Loopback listeners on 8080 and 8081: 0

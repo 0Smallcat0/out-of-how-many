@@ -1,0 +1,54 @@
+desk: build_network.mjs --check passed
+shelf: build_network.mjs --check passed
+Built dist/desk for https://desk.example and dist/shelf for https://shelf.example
+
+Network: trial_desk
+Front agent: intake_clerk
+Agents: 2
+Toolbox agents for website actions: 7, 7 of them added by this build for names agents list
+  - intake_clerk: 2491 instruction chars (+1612 CRUSE context added by the runtime); tools: [website_list_loaded_trials, examiner]
+  - examiner: 2270 instruction chars (+1678 CRUSE context added by the runtime); tools: [website_check_trials, website_check_summary, website_best_of_n, website_explain_gate, website_run_noise_demo, website_commit_trial]
+  - website_list_loaded_trials: toolbox agent for the website action list_loaded_trials (added)
+  - website_check_trials: toolbox agent for the website action check_trials (added)
+  - website_check_summary: toolbox agent for the website action check_summary (added)
+  - website_best_of_n: toolbox agent for the website action best_of_n (added)
+  - website_explain_gate: toolbox agent for the website action explain_gate (added)
+  - website_run_noise_demo: toolbox agent for the website action run_noise_demo (added)
+  - website_commit_trial: toolbox agent for the website action commit_trial (added)
+Website tools: each agent gets only the toolbox agents in its tools. On this site's page, it gets those the page registers as local-only. Called from another site, it gets the ones bridge/bridge-actions.js shares with that site.
+Added to every agent by the runtime: render_cruse
+Bridge: bridge/action-bridge.html (shares the actions in bridge/bridge-actions.js with the callers they list)
+OK: these files are up to date:
+  - dist\desk\trial_desk.network.json
+  - dist\desk\agent-mcp.json
+  - dist\desk\.well-known\nsdeploy.json
+  - dist\desk\.well-known\nsdeploy-agent.json
+  - dist\desk\bridge\action-bridge.html
+  - dist\desk\bridge\agent-manifest.json
+
+Network: strategy_shelf
+Front agent: shelf_keeper
+Agents: 2
+Toolbox agents for website actions: 1, 1 of them added by this build for names agents list
+  - shelf_keeper: 645 instruction chars (+1612 CRUSE context added by the runtime); tools: [summary_clerk, website_read_desk_link]
+  - summary_clerk: 1519 instruction chars (+1678 CRUSE context added by the runtime); tools: [https://desk.example/trial_desk, website_read_desk_link]
+  - website_read_desk_link: toolbox agent for the website action read_desk_link (added)
+Website tools: each agent gets only the toolbox agents in its tools. On this site's page, it gets those the page registers as local-only. Called from another site, it gets none, because no bridge shares actions.
+Added to every agent by the runtime: render_cruse
+Bridge: bridge/action-bridge.html (shares no actions)
+Partner tools: trial_desk -> https://desk.example/trial_desk ("Trial desk")
+OK: these files are up to date:
+  - dist\shelf\strategy_shelf.network.json
+  - dist\shelf\agent-mcp.json
+  - dist\shelf\.well-known\nsdeploy.json
+  - dist\shelf\.well-known\nsdeploy-agent.json
+  - dist\shelf\bridge\action-bridge.html
+  - dist\shelf\bridge\agent-manifest.json
+
+Shelf HOCON and network peer: https://desk.example/trial_desk
+
+Shelf manifest allowed_peers: ["https://desk.example"]
+
+Desk CSP frame peer: https://shelf.example
+
+Shelf CSP frame peer: https://desk.example

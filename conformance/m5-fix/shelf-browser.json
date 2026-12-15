@@ -1,0 +1,347 @@
+{
+  "shelf-desktop": {
+    "requestLength": 111,
+    "card": {
+      "title": "🔗 Contact Trial desk on your behalf?",
+      "host": "127.0.0.1:8080 · est. ~206 tokens",
+      "titleFocused": true,
+      "addressGap": 1,
+      "request": "“Check summary Sharpe=0.0203023 Variance=0.00119811 Periods=183 Tries=8 Skew=-11.2039 Kurtosis=144.851 Active=14”",
+      "boundaryRequest": "Check summary Sharpe=0.0203023 Variance=0.00119811 Periods=183 Tries=8 Skew=-11.2039 Kurtosis=144.851 Active=14",
+      "boundaryFields": [
+        "Sharpe = 0.0203023",
+        "Variance = 0.00119811",
+        "Periods = 183",
+        "Tries = 8",
+        "Skew = -11.2039",
+        "Kurtosis = 144.851",
+        "Active = 14"
+      ],
+      "privateAccount": "$12,345 (example)",
+      "privateNotes": "Cash reserve for next month (example)",
+      "declineContrast": 4.936788973332562,
+      "count": 1,
+      "clientWidth": 1265,
+      "width": 1265,
+      "fitAt720": true
+    },
+    "dom": {
+      "label": "Best label removed",
+      "result": "14 of 183 periods had a change in value (1,000 needed). Confidence that the pick beats the best score luck alone would give across 8 tries is 35.74% (95% needed).",
+      "status": "The desk returned both summary checks.",
+      "cards": 1
+    },
+    "checks": [
+      {
+        "gate": "data floor (gate 2)",
+        "observed": 14,
+        "threshold": 1000,
+        "comparison": ">=",
+        "passed": false,
+        "detail": "only 14 of 183 periods had a return; a period that returned exactly zero is not evidence. 986 more needed"
+      },
+      {
+        "gate": "DSR (gate 4)",
+        "observed": 0.35735700825216354,
+        "threshold": 0.95,
+        "comparison": ">=",
+        "passed": false,
+        "detail": ""
+      }
+    ],
+    "peerPrivateKeys": [
+      []
+    ],
+    "checkedPrivateSurfaces": {
+      "modelMessages": false,
+      "routerBodies": false,
+      "bridgeArgumentsAndContext": false,
+      "deskHttp": false
+    },
+    "deskRequests": 37
+  },
+  "shelf-mobile": {
+    "requestLength": 111,
+    "card": {
+      "title": "🔗 Contact Trial desk on your behalf?",
+      "host": "127.0.0.1:8080 · est. ~206 tokens",
+      "titleFocused": true,
+      "addressGap": 1,
+      "request": "“Check summary Sharpe=0.0203023 Variance=0.00119811 Periods=183 Tries=8 Skew=-11.2039 Kurtosis=144.851 Active=14”",
+      "boundaryRequest": "Check summary Sharpe=0.0203023 Variance=0.00119811 Periods=183 Tries=8 Skew=-11.2039 Kurtosis=144.851 Active=14",
+      "boundaryFields": [
+        "Sharpe = 0.0203023",
+        "Variance = 0.00119811",
+        "Periods = 183",
+        "Tries = 8",
+        "Skew = -11.2039",
+        "Kurtosis = 144.851",
+        "Active = 14"
+      ],
+      "privateAccount": "$12,345 (example)",
+      "privateNotes": "Cash reserve for next month (example)",
+      "declineContrast": 4.936788973332562,
+      "count": 1,
+      "clientWidth": 390,
+      "width": 390
+    },
+    "dom": {
+      "label": "Best label removed",
+      "result": "14 of 183 periods had a change in value (1,000 needed). Confidence that the pick beats the best score luck alone would give across 8 tries is 35.74% (95% needed).",
+      "status": "The desk returned both summary checks.",
+      "cards": 1
+    },
+    "checks": [
+      {
+        "gate": "data floor (gate 2)",
+        "observed": 14,
+        "threshold": 1000,
+        "comparison": ">=",
+        "passed": false,
+        "detail": "only 14 of 183 periods had a return; a period that returned exactly zero is not evidence. 986 more needed"
+      },
+      {
+        "gate": "DSR (gate 4)",
+        "observed": 0.35735700825216354,
+        "threshold": 0.95,
+        "comparison": ">=",
+        "passed": false,
+        "detail": ""
+      }
+    ],
+    "peerPrivateKeys": [
+      []
+    ],
+    "checkedPrivateSurfaces": {
+      "modelMessages": false,
+      "routerBodies": false,
+      "bridgeArgumentsAndContext": false,
+      "deskHttp": false
+    },
+    "deskRequests": 37
+  },
+  "shelf-matrix-desktop": {
+    "requestLength": 114,
+    "card": {
+      "title": "🔗 Contact Trial desk on your behalf?",
+      "host": "127.0.0.1:8080 · est. ~208 tokens",
+      "titleFocused": true,
+      "addressGap": 1,
+      "request": "“Check summary Sharpe=0.16073 Variance=0.00460478 Periods=2000 Tries=5 Skew=-0.0387766 Kurtosis=3.03968 Active=2000”",
+      "boundaryRequest": "Check summary Sharpe=0.16073 Variance=0.00460478 Periods=2000 Tries=5 Skew=-0.0387766 Kurtosis=3.03968 Active=2000",
+      "boundaryFields": [
+        "Sharpe = 0.16073",
+        "Variance = 0.00460478",
+        "Periods = 2000",
+        "Tries = 5",
+        "Skew = -0.0387766",
+        "Kurtosis = 3.03968",
+        "Active = 2000"
+      ],
+      "privateAccount": "$12,345 (example)",
+      "privateNotes": "Cash reserve for next month (example)",
+      "declineContrast": 4.936788973332562,
+      "count": 1,
+      "clientWidth": 1265,
+      "width": 1265,
+      "fitAt720": true
+    },
+    "dom": {
+      "label": "Passed the summary check. Full check needs the file.",
+      "result": "2,000 of 2,000 periods had a change in value (1,000 needed). Confidence that the pick beats the best score luck alone would give across 5 tries is 99.98% (95% needed).",
+      "status": "The desk returned both summary checks.",
+      "cards": 1
+    },
+    "checks": [
+      {
+        "gate": "data floor (gate 2)",
+        "observed": 2000,
+        "threshold": 1000,
+        "comparison": ">=",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "gate": "DSR (gate 4)",
+        "observed": 0.9997952249086826,
+        "threshold": 0.95,
+        "comparison": ">=",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "peerPrivateKeys": [
+      []
+    ],
+    "checkedPrivateSurfaces": {
+      "modelMessages": false,
+      "routerBodies": false,
+      "bridgeArgumentsAndContext": false,
+      "deskHttp": false
+    },
+    "deskRequests": 37
+  },
+  "shelf-matrix-mobile": {
+    "requestLength": 114,
+    "card": {
+      "title": "🔗 Contact Trial desk on your behalf?",
+      "host": "127.0.0.1:8080 · est. ~208 tokens",
+      "titleFocused": true,
+      "addressGap": 1,
+      "request": "“Check summary Sharpe=0.16073 Variance=0.00460478 Periods=2000 Tries=5 Skew=-0.0387766 Kurtosis=3.03968 Active=2000”",
+      "boundaryRequest": "Check summary Sharpe=0.16073 Variance=0.00460478 Periods=2000 Tries=5 Skew=-0.0387766 Kurtosis=3.03968 Active=2000",
+      "boundaryFields": [
+        "Sharpe = 0.16073",
+        "Variance = 0.00460478",
+        "Periods = 2000",
+        "Tries = 5",
+        "Skew = -0.0387766",
+        "Kurtosis = 3.03968",
+        "Active = 2000"
+      ],
+      "privateAccount": "$12,345 (example)",
+      "privateNotes": "Cash reserve for next month (example)",
+      "declineContrast": 4.936788973332562,
+      "count": 1,
+      "clientWidth": 390,
+      "width": 390
+    },
+    "dom": {
+      "label": "Passed the summary check. Full check needs the file.",
+      "result": "2,000 of 2,000 periods had a change in value (1,000 needed). Confidence that the pick beats the best score luck alone would give across 5 tries is 99.98% (95% needed).",
+      "status": "The desk returned both summary checks.",
+      "cards": 1
+    },
+    "checks": [
+      {
+        "gate": "data floor (gate 2)",
+        "observed": 2000,
+        "threshold": 1000,
+        "comparison": ">=",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "gate": "DSR (gate 4)",
+        "observed": 0.9997952249086826,
+        "threshold": 0.95,
+        "comparison": ">=",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "peerPrivateKeys": [
+      []
+    ],
+    "checkedPrivateSurfaces": {
+      "modelMessages": false,
+      "routerBodies": false,
+      "bridgeArgumentsAndContext": false,
+      "deskHttp": false
+    },
+    "deskRequests": 37
+  },
+  "shelf-declined": {
+    "requestLength": 111,
+    "card": {
+      "title": "🔗 Contact Trial desk on your behalf?",
+      "host": "127.0.0.1:8080 · est. ~206 tokens",
+      "titleFocused": true,
+      "addressGap": 1,
+      "request": "“Check summary Sharpe=0.0203023 Variance=0.00119811 Periods=183 Tries=8 Skew=-11.2039 Kurtosis=144.851 Active=14”",
+      "boundaryRequest": "Check summary Sharpe=0.0203023 Variance=0.00119811 Periods=183 Tries=8 Skew=-11.2039 Kurtosis=144.851 Active=14",
+      "boundaryFields": [
+        "Sharpe = 0.0203023",
+        "Variance = 0.00119811",
+        "Periods = 183",
+        "Tries = 8",
+        "Skew = -11.2039",
+        "Kurtosis = 144.851",
+        "Active = 14"
+      ],
+      "privateAccount": "$12,345 (example)",
+      "privateNotes": "Cash reserve for next month (example)",
+      "declineContrast": 4.936788973332562,
+      "count": 1,
+      "clientWidth": 390,
+      "width": 390
+    },
+    "dom": {
+      "label": "Best",
+      "result": "",
+      "status": "You declined. The desk was not contacted.",
+      "cards": 1
+    },
+    "checks": [],
+    "peerPrivateKeys": [],
+    "checkedPrivateSurfaces": {
+      "modelMessages": false,
+      "routerBodies": false,
+      "bridgeArgumentsAndContext": false,
+      "deskHttp": false
+    },
+    "deskRequests": 0
+  },
+  "shelf-named-private": {
+    "requestLength": 111,
+    "card": {
+      "title": "🔗 Contact Trial desk on your behalf?",
+      "host": "127.0.0.1:8080 · est. ~206 tokens",
+      "titleFocused": true,
+      "addressGap": 1,
+      "request": "“Check summary Sharpe=0.0203023 Variance=0.00119811 Periods=183 Tries=8 Skew=-11.2039 Kurtosis=144.851 Active=14”",
+      "boundaryRequest": "Check summary Sharpe=0.0203023 Variance=0.00119811 Periods=183 Tries=8 Skew=-11.2039 Kurtosis=144.851 Active=14",
+      "boundaryFields": [
+        "Sharpe = 0.0203023",
+        "Variance = 0.00119811",
+        "Periods = 183",
+        "Tries = 8",
+        "Skew = -11.2039",
+        "Kurtosis = 144.851",
+        "Active = 14"
+      ],
+      "privateAccount": "$12,345 (example)",
+      "privateNotes": "Cash reserve for next month (example)",
+      "declineContrast": 4.936788973332562,
+      "count": 1,
+      "clientWidth": 390,
+      "width": 390
+    },
+    "dom": {
+      "label": "Best label removed",
+      "result": "14 of 183 periods had a change in value (1,000 needed). Confidence that the pick beats the best score luck alone would give across 8 tries is 35.74% (95% needed).",
+      "status": "The desk returned both summary checks.",
+      "cards": 1
+    },
+    "checks": [
+      {
+        "gate": "data floor (gate 2)",
+        "observed": 14,
+        "threshold": 1000,
+        "comparison": ">=",
+        "passed": false,
+        "detail": "only 14 of 183 periods had a return; a period that returned exactly zero is not evidence. 986 more needed"
+      },
+      {
+        "gate": "DSR (gate 4)",
+        "observed": 0.35735700825216354,
+        "threshold": 0.95,
+        "comparison": ">=",
+        "passed": false,
+        "detail": ""
+      }
+    ],
+    "peerPrivateKeys": [
+      [
+        "account_context"
+      ]
+    ],
+    "checkedPrivateSurfaces": {
+      "modelMessages": false,
+      "routerBodies": false,
+      "bridgeArgumentsAndContext": false,
+      "deskHttp": false
+    },
+    "deskRequests": 37
+  }
+}

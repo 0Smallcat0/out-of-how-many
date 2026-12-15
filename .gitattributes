@@ -1,0 +1,12 @@
+* text=auto eol=lf
+/*-report.md export-ignore
+/tools/m2-browser.mjs export-ignore
+/tools/m3-live.mjs export-ignore
+/tools/m4-browser.mjs export-ignore
+/tools/m5-browser.mjs export-ignore
+/tools/make_vectors.py export-ignore
+/conformance/m4/mutation-results.txt export-ignore
+/conformance/m5/mutations.txt export-ignore
+/conformance/m5-fix/mutations.txt export-ignore
+# Full API identifiers in the local traces conflict with the public name filter.
+/conformance/m3b/haiku/byok-*.json export-ignore

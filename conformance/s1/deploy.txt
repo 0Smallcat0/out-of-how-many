@@ -1,0 +1,11 @@
+
+ ⛅️ wrangler 4.154.0 (update available 4.173.1)
+───────────────────────────────────────────────
+Uploading... (56/58)
+Uploading... (57/58)
+Uploading... (58/58)
+✨ Success! Uploaded 2 files (56 already uploaded) (1.20 sec)
+
+✨ Uploading _headers
+🌎 Deploying...
+✨ Deployment complete! Take a peek over at https://8903d02f.strategy-shelf.pages.dev

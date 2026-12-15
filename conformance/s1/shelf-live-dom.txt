@@ -1,0 +1,21 @@
+shelf-live https://strategy-shelf.pages.dev/ stand-in setup applied: true
+{
+  width: 1280,
+  overflow: 0,
+  inputBar: 'flex',
+  widthPx: 987.125,
+  heightPx: 44,
+  hit: true,
+  typed: true,
+  boundaryHidden: true
+}
+{
+  width: 390,
+  overflow: 0,
+  inputBar: 'flex',
+  widthPx: 257.125,
+  heightPx: 44,
+  hit: true,
+  typed: true,
+  boundaryHidden: true
+}

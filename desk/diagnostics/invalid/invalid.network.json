@@ -1,0 +1,3 @@
+{
+  "tools": [{ "name": "front", "instructions": "A tool reference is broken.", "tools": ["missing_worker"] }]
+}

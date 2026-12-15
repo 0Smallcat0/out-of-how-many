@@ -1,0 +1,61 @@
+{
+  "brand": "Strategy shelf",
+  "networks": [
+    {
+      "name": "strategy_shelf",
+      "front_man": "shelf_keeper",
+      "hocon": "./strategy_shelf.network.json",
+      "description": "Ask the trial desk to check a candidate before keeping a best label.",
+      "sample_queries": [
+        "Check the summary for the sample I selected."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "http://127.0.0.1:8080"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "The strategy shelf calls the trial desk after the visitor agrees."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "strategy_shelf",
+    "front_man": "shelf_keeper",
+    "available": false,
+    "reason": "Static site without a public MCP facade."
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "strategy_shelf",
+        "front_man": "shelf_keeper",
+        "aliases": [
+          "strategy_shelf",
+          "shelf_keeper"
+        ],
+        "url": "strategy_shelf"
+      }
+    ],
+    "imports": []
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "read_desk_link"
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "390": {
+    "first": {
+      "fits": true,
+      "title": "Out of How Many?",
+      "name": "Out of How Many?",
+      "marks": 1,
+      "caption": "The pick ended at +25.0%.",
+      "keyConfigured": false,
+      "reducedMotion": true,
+      "contrast": [
+        14.0522302898315,
+        6.869569394597346,
+        6.83587935245312,
+        7.331173037852049,
+        8.161527618964762,
+        7.707523993538663,
+        10.088785357949764,
+        12.486883303732897,
+        10.415542608160118,
+        7.367304092231062,
+        7.551772819423551
+      ]
+    },
+    "twenty": "20 tries were counted.",
+    "noise": {
+      "frames": 23,
+      "timerTicks": 23,
+      "longTasks": [],
+      "start": 1287.9000000059605,
+      "milliseconds": 385.40000000596046
+    },
+    "errors": {
+      "empty-file": "Trial file. The file is empty. Choose a file with returns for at least two tries. File: empty.csv. Still using optimizer-epochs.json.",
+      "one-try": "Returns. Include at least two tries, one per column. File: single.csv. Still using optimizer-epochs.json.",
+      "declared-count": "Declared count. Set the declared count to 2, the number of columns with returns. File: mismatch.json. Still using optimizer-epochs.json.",
+      "non-number": "Returns. Replace blank values, text and infinite values with finite numbers. File: text.csv. Still using optimizer-epochs.json.",
+      "oversized": "Trial file. Choose a file up to 12 MiB. File: too-big.csv. Still using optimizer-epochs.json."
+    },
+    "review": {
+      "outside": {
+        "blank": "Incomplete evidence",
+        "zero": "Qualified",
+        "inherited": 35,
+        "refused": [
+          0,
+          29
+        ],
+        "augmented": 36
+      },
+      "registry": {
+        "count": "8 tries were counted.",
+        "renamed": "This browser also has 3 tries for planted-edge.csv. If any are the same strategy, set Strategy name to the name those tries were saved under."
+      },
+      "costOwner": [
+        "Unavailable, with at least 95% needed. Choose which try the costs in this file belong to.",
+        "Unavailable, with at least 95% needed. This file's costs belong to trial_2. Check that try or choose a file with costs for the pick."
+      ]
+    }
+  },
+  "1280": {
+    "first": {
+      "fits": true,
+      "title": "Out of How Many?",
+      "name": "Out of How Many?",
+      "marks": 1,
+      "caption": "The pick ended at +25.0%.",
+      "keyConfigured": false,
+      "reducedMotion": true,
+      "contrast": [
+        14.0522302898315,
+        6.869569394597346,
+        6.83587935245312,
+        7.331173037852049,
+        8.161527618964762,
+        7.707523993538663,
+        10.088785357949764,
+        12.486883303732897,
+        10.415542608160118,
+        7.367304092231062,
+        7.551772819423551
+      ]
+    },
+    "twenty": "20 tries were counted.",
+    "noise": {
+      "frames": 24,
+      "timerTicks": 24,
+      "longTasks": [],
+      "start": 1320.5,
+      "milliseconds": 408.3999999910593
+    },
+    "errors": {
+      "empty-file": "Trial file. The file is empty. Choose a file with returns for at least two tries. File: empty.csv. Still using optimizer-epochs.json.",
+      "one-try": "Returns. Include at least two tries, one per column. File: single.csv. Still using optimizer-epochs.json.",
+      "declared-count": "Declared count. Set the declared count to 2, the number of columns with returns. File: mismatch.json. Still using optimizer-epochs.json.",
+      "non-number": "Returns. Replace blank values, text and infinite values with finite numbers. File: text.csv. Still using optimizer-epochs.json.",
+      "oversized": "Trial file. Choose a file up to 12 MiB. File: too-big.csv. Still using optimizer-epochs.json."
+    },
+    "review": {
+      "outside": {
+        "blank": "Incomplete evidence",
+        "zero": "Qualified",
+        "inherited": 35,
+        "refused": [
+          0,
+          29
+        ],
+        "augmented": 36
+      },
+      "registry": {
+        "count": "8 tries were counted.",
+        "renamed": "This browser also has 3 tries for planted-edge.csv. If any are the same strategy, set Strategy name to the name those tries were saved under."
+      },
+      "costOwner": [
+        "Unavailable, with at least 95% needed. Choose which try the costs in this file belong to.",
+        "Unavailable, with at least 95% needed. This file's costs belong to trial_2. Check that try or choose a file with costs for the pick."
+      ]
+    }
+  }
+}
