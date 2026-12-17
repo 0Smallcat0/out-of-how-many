@@ -4,6 +4,7 @@ import { drawReturns } from "./returns-picture.js";
 import { renderVerdict } from "./verdict.js";
 import { strategyKey } from "./registry.js";
 import { summaryReads } from "./summary-reads.js";
+import { clearSelection, readFile, saveFile, tabFields } from "./tab-selection.js";
 
 const get = id => document.getElementById(id);
 export const page = new TrialDesk(undefined, typeof Worker === "undefined" ? undefined : backgroundExam());
@@ -58,7 +59,7 @@ function inputError({ field, reason }) {
   return `${fieldNames[field] ?? field}. ${message}`;
 }
 
-function mountDesk() {
+async function mountDesk() {
   const dropZone = get("drop-zone");
   const fileInput = get("trial-file");
   const choose = get("choose-file");
@@ -75,6 +76,10 @@ function mountDesk() {
   const costBps = get("cost-bps");
   const costOwner = get("cost-owner");
   const verdict = get("verdict");
+  const remove = get("remove-file");
+  const fields = [strategy, candidate, periodsPerYear, costBps, costOwner, otherTries, outsideSource];
+  const form = tabFields(fields);
+  const storageWarning = () => showError("This tab could not save the selection. Reloading may clear it.", error);
   const sampleButtons = [...document.querySelectorAll("[data-case]")];
   let selectedSample;
   let pendingNoise = false;
@@ -94,6 +99,8 @@ function mountDesk() {
     const meta = page.metadata();
     fieldset.disabled = busy || (!meta.loaded && !pendingNoise);
     choose.disabled = busy;
+    remove.disabled = busy;
+    remove.hidden = !meta.loaded && !pendingNoise;
     get("selection-fields").hidden = pendingNoise;
     get("csv-cost-fields").hidden = !meta.needs_cost_declaration && !meta.needs_cost_owner;
     get("cost-declaration").hidden = !meta.needs_cost_declaration;
@@ -143,23 +150,28 @@ function mountDesk() {
     throw new Error("Sample. This sample could not load. Try again or choose a file.");
   }
 
-  async function loadFile(name, readText, sample, trigger = choose) {
+  async function loadFile(name, readText, sample, trigger = choose, restoring = false) {
     setBusy("Reading the file.");
     try {
-      const loaded = await page.loadInBackground(name, await readText(), sample);
+      const text = await readText();
+      const loaded = await page.loadInBackground(name, text, sample);
       if (!loaded.ok) {
         showFileError(`${inputError(loaded)} File: ${name}.`);
         return;
       }
       loadSelection(loaded, sample);
       resetOutside(sample);
+      try {
+        if (restoring) form.restore();
+        else await saveFile(name, text, sample);
+      } catch { storageWarning(); }
       updateSelection();
     } catch (failure) {
       showFileError(`${failure.message} File: ${name}.`);
     } finally {
       busy = false;
       restoreControls();
-      if (document.activeElement === document.body) trigger.focus({ preventScroll: true });
+      if (!restoring && document.activeElement === document.body) trigger.focus({ preventScroll: true });
     }
   }
 
@@ -189,6 +201,19 @@ function mountDesk() {
   }
 
   choose.addEventListener("click", () => fileInput.click());
+  remove.addEventListener("click", async () => {
+    page.clear();
+    selectedSample = undefined;
+    pendingNoise = false;
+    verdict.hidden = true;
+    for (const field of fields) field.value = "";
+    candidate.replaceChildren();
+    costOwner.replaceChildren();
+    showError();
+    try { await clearSelection(); } catch { storageWarning(); }
+    restoreControls();
+    choose.focus();
+  });
   fileInput.addEventListener("change", () => {
     chooseFiles(fileInput.files);
     fileInput.value = "";
@@ -203,7 +228,7 @@ function mountDesk() {
     dropZone.removeAttribute("data-dragging");
     chooseFiles(event.dataTransfer.files);
   });
-  for (const button of sampleButtons) button.addEventListener("click", () => {
+  for (const button of sampleButtons) button.addEventListener("click", async () => {
     const sample = button.dataset.case;
     if (sample !== "noise") {
       void loadFile(samples[sample], () => readSample(sample), sample, button);
@@ -215,6 +240,7 @@ function mountDesk() {
     verdict.hidden = true;
     showError();
     resetOutside(sample);
+    try { await saveFile(samples.noise, "", sample, true); } catch { storageWarning(); }
     restoreControls();
   });
 
@@ -231,10 +257,11 @@ function mountDesk() {
     return selected;
   }
 
-  for (const control of [strategy, candidate, periodsPerYear, costBps, costOwner, otherTries, outsideSource]) {
+  for (const control of fields) {
     control.addEventListener("input", () => {
       verdict.hidden = true;
       updateSelection();
+      try { form.save(); } catch { storageWarning(); }
     });
   }
   for (const control of [strategy, candidate, periodsPerYear]) control.addEventListener("change", () => updateSelection(true));
@@ -273,12 +300,14 @@ function mountDesk() {
     try {
       if (pendingNoise) {
         const name = samples.noise;
-        const loaded = await page.loadInBackground(name, await readSample("noise"), "noise");
+        const text = await readSample("noise");
+        const loaded = await page.loadInBackground(name, text, "noise");
         if (!loaded.ok) {
           showError(inputError(loaded));
           return;
         }
         loadSelection(loaded, "noise");
+        try { await saveFile(name, text, "noise"); form.save(); } catch { storageWarning(); }
         status.textContent = fileDescription(loaded);
         get("chosen-file").textContent = name;
         progress.textContent = checking;
@@ -310,11 +339,29 @@ function mountDesk() {
       verdict.hidden = true;
     }
   };
+  try {
+    const saved = await readFile();
+    if (saved?.pending) {
+      pendingNoise = true;
+      selectedSample = "noise";
+      resetOutside("noise");
+      form.restore();
+    } else if (saved) {
+      await loadFile(saved.name, () => saved.text, saved.sample, choose, true);
+    }
+  } catch {
+    showError("Could not restore this tab's file. Choose it again.", error);
+  }
   restoreControls();
 }
 
 function mountBestScore() {
   const form = get("score-form");
+  const fields = tabFields([...form.querySelectorAll("input")], true);
+  try { fields.restore(); } catch { /* Storage is optional for local checks. */ }
+  form.addEventListener("input", () => {
+    try { fields.save(); } catch { /* The calculation still works without storage. */ }
+  });
   const output = get("score-result");
   const error = get("score-error");
   const format = new Intl.NumberFormat("en-US", { maximumFractionDigits: 2 });
@@ -348,6 +395,8 @@ async function mountAssistant() {
     const { boot } = await import("../runtime/index.js");
     const { emptyAnswer, mountFailureDrawer } = await import("./failure-drawer.js");
     const { engine } = await boot("#agent-app");
+    const { deskIntake } = await import("./intake.js");
+    engine.agentRunner = deskIntake(page);
     const assistantError = get("assistant-error");
     const runTurn = engine.runTurn.bind(engine);
     engine.runTurn = async (...args) => {
@@ -376,8 +425,7 @@ async function mountAssistant() {
 }
 
 if (typeof document !== "undefined" && get("trial-form")) {
-  mountDesk();
+  void mountDesk().then(mountAssistant);
   mountBestScore();
   void mountPicture();
-  void mountAssistant();
 }

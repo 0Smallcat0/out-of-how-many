@@ -1,0 +1,788 @@
+[
+  {
+    "capture": "live-otari-S1-1-35.png",
+    "site": "https://outofhowmany.pages.dev",
+    "model": "nvidia/nemotron-3-ultra-free",
+    "scenario": "S1",
+    "tools": [
+      "website_list_loaded_trials",
+      "examiner",
+      "website_check_trials"
+    ],
+    "setupRestored": true,
+    "selection": [
+      "optimizer-epochs.json",
+      "Demo optimizer",
+      "0",
+      "4",
+      "365"
+    ],
+    "receipt": {
+      "qualification": "NOT QUALIFIED",
+      "pbo": 1,
+      "dsr": 0.3573567560314125,
+      "trials": {
+        "loaded": 8,
+        "committed": 0,
+        "outside": [],
+        "total": 8,
+        "pbo_coverage": 8
+      },
+      "outside_answered": true
+    },
+    "reply": "Matrix Exam Result (version 2, 8 known trials, no outside runs)\n\nItem\tResult\nEvidence level\ttrial matrix\nStrategy\tDemo optimizer\nQualification\tNOT QUALIFIED\nCandidate trial\t#4\nPeriods\t183\nAnnualized Sharpe\t0.3879\nPBO (gate 3)\t1.000 → FAIL (threshold ≤ 0.05)\nDSR (gate 4)\t0.3574 → FAIL (threshold ≥ 0.95)\nData floor (gate 2)\t14 nonzero periods of 183 → FAIL (need ≥ 1000; 986 more required)\nDeclared costs (gate 8)\t8 trials ≥ 8 → PASS\nCost stress (gate 9)\tDSR at 2× costs = 0.2545 → FAIL (threshold ≥ 0.95)\n\nTrial accounting\n\nLoaded: 8 | Committed (local): 0 | Outside: 0 | Total: 8\nPBO coverage: 8 trials\nRegistry (gate 1): no local commits counted\n\nOutside-page gates\n\nGate 5: reserve one untouched holdout and evaluate once (outside this page)\nGate 6: lock live deviation bands before monitoring live returns (outside this page)\n\nAll three core gates (2, 3, 4) failed, so the strategy is not qualified. The deflated Sharpe ratio (0.3574) is a one‑sided confidence level that the pick beats the best score luck alone would give across the 8 tries.",
+    "invalidPresentation": false,
+    "privateHits": 0,
+    "unsafeRequests": 0,
+    "pass": true,
+    "usage": [
+      {
+        "input": 1860,
+        "output": 69,
+        "cost": 0
+      },
+      {
+        "input": 2122,
+        "output": 231,
+        "cost": 0
+      },
+      {
+        "input": 3527,
+        "output": 107,
+        "cost": 0
+      },
+      {
+        "input": 4244,
+        "output": 790,
+        "cost": 0
+      },
+      {
+        "input": 2707,
+        "output": 597,
+        "cost": 0
+      }
+    ]
+  },
+  {
+    "capture": "live-otari-S2-1-40.png",
+    "site": "https://outofhowmany.pages.dev",
+    "model": "nvidia/nemotron-3-ultra-free",
+    "scenario": "S2",
+    "tools": [
+      "website_list_loaded_trials",
+      "website_list_loaded_trials",
+      "examiner",
+      "website_check_trials"
+    ],
+    "setupRestored": true,
+    "selection": [
+      "optimizer-epochs.json",
+      "Demo optimizer",
+      "",
+      "4",
+      "365"
+    ],
+    "clarification": "You mentioned 20 tries. This file has 8 tries. Were there other tries outside this file?",
+    "receipt": {
+      "qualification": "NOT QUALIFIED",
+      "pbo": 1,
+      "dsr": 0.3573567560314125,
+      "trials": {
+        "loaded": 8,
+        "committed": 0,
+        "outside": [],
+        "total": 8,
+        "pbo_coverage": 8
+      },
+      "outside_answered": true
+    },
+    "reply": "Matrix exam result (version 2, 8 loaded trials, 0 outside runs)\n\nItem\tValue\nStrategy\tDemo optimizer\nCandidate trial\t4 (of 8)\nPeriods\t183\nAnnualized Sharpe\t0.3879\nPBO\t1.000\nDeflated Sharpe (DSR)\t0.357\nDeclared trials (gate 8)\t8 / 8 ✓\n\nGate checks\n\nGate\tCheck\tObserved\tThreshold\tPass\n2 – Data floor\tNon-zero periods\t14\t≥ 1000\t✗\n3 – PBO\tProbability of backtest overfitting\t1.000\t≤ 0.05\t✗\n4 – DSR\tDeflated Sharpe ratio\t0.357\t≥ 0.95\t✗\n8 – Declared costs\tKnown trials counted\t8\t≥ 8\t✓\n9 – Cost stress\tDSR at 2× charged costs\t0.254\t≥ 0.95\t✗\n\nCoverage note: DSR and PBO both use the 8 loaded trials.\nRegistry: No local commits counted (gate 1).\nGates 5 & 6: Outside this page — reserve a holdout and lock live deviation bands before monitoring.\n\nVerdict: NOT QUALIFIED — the candidate fails the data floor, PBO, DSR, and cost-stress gates.",
+    "invalidPresentation": false,
+    "privateHits": 0,
+    "unsafeRequests": 0,
+    "pass": true,
+    "usage": [
+      {
+        "input": 3532,
+        "output": 106,
+        "cost": 0
+      },
+      {
+        "input": 4249,
+        "output": 431,
+        "cost": 0
+      }
+    ]
+  },
+  {
+    "capture": "live-otari-S3-1-42.png",
+    "site": "https://strategy-shelf.pages.dev",
+    "model": "nvidia/nemotron-3-ultra-free",
+    "scenario": "S3",
+    "tools": [
+      "summary_clerk",
+      "trial_desk",
+      "examiner",
+      "website_check_summary"
+    ],
+    "consent": "🔗 Contact Trial desk on your behalf?\noutofhowmany.pages.dev · est. ~206 tokens\n“Check summary Sharpe=0.0203023 Variance=0.00119811 Periods=183 Tries=8 Skew=-11.2039 Kurtosis=144.851 Active=14”\nAllow\nDecline",
+    "beforeConsent": 0,
+    "approvedArgumentsMatch": true,
+    "peerAnswerPreview": "**Evidence level:** conditional summary\n\n**Deflated Sharpe Ratio (DSR) figures**\n- Observed Sharpe: 0.0203023\n- Expected maximum Sharpe (luck, 8 tries): 0.05050\n- Effective trials: 8\n- Observations: 183\n- **Deflated Sharpe Ratio: 0.3574** (35.7% confidence the pick beats the best score luck alone wo",
+    "label": "Best label removed",
+    "reply": "Open-source trading bot optimizer. Best label removed. Trial desk summary check\n\nGate\tObserved\tThreshold\tPassed\nData floor (gate 2)\t14 non‑zero periods out of 183\t≥ 1 000\tNo — 986 more periods needed\nDSR (gate 4)\t0.3574 (35.7 % confidence)\t≥ 0.95\tNo — below the 95 % confidence level\n\nThe deflated Sharpe ratio of 0.3574 indicates only 35.7 % confidence that the selected pick beats the best score luck alone would produce across 8 tries. Both required gates fail.",
+    "invalidPresentation": false,
+    "privateHits": 0,
+    "unsafeRequests": 0,
+    "pass": true,
+    "usage": [
+      {
+        "input": 1429,
+        "output": 154,
+        "cost": 0
+      },
+      {
+        "input": 2546,
+        "output": 418,
+        "cost": 0
+      },
+      {
+        "input": 3027,
+        "output": 328,
+        "cost": 0
+      },
+      {
+        "input": 1887,
+        "output": 220,
+        "cost": 0
+      }
+    ]
+  },
+  {
+    "capture": "local-anthropic-S1-1-0.png",
+    "site": "http://127.0.0.1:8080",
+    "model": "Anthropic Haiku 5.5",
+    "scenario": "S1",
+    "tools": [
+      "website_list_loaded_trials",
+      "examiner",
+      "website_check_trials"
+    ],
+    "setupRestored": true,
+    "selection": [
+      "optimizer-epochs.json",
+      "Demo optimizer",
+      "0",
+      "4",
+      "365"
+    ],
+    "receipt": {
+      "qualification": "NOT QUALIFIED",
+      "pbo": 1,
+      "dsr": 0.3573567560314125,
+      "trials": {
+        "loaded": 8,
+        "committed": 0,
+        "outside": [],
+        "total": 8,
+        "pbo_coverage": 8
+      },
+      "outside_answered": true
+    },
+    "reply": "Matrix exam result: NOT QUALIFIED.\n\nThe pick is \"Demo optimizer,\" trial 4, out of 8 known tries (8 loaded, 0 committed, 0 outside the file). PBO and DSR both use those 8 tries.\n\nFigure\tValue\tCutoff\tResult\nPBO\t1\t≤ 0.05\tFails\nDSR\t0.3574\t≥ 0.95\tFails\nAnnualized Sharpe\t0.3879 (183 periods)\tn/a\tn/a\n\nThe DSR is a one-sided confidence level that the pick beats the best score luck alone would give across these 8 tries.\n\nGate checks\n\nGate 2, data floor: Failed. Only 14 of 183 periods had a return; 1,000 are needed. Periods with exactly zero return don't count as evidence.\nGate 3, PBO: Failed.\nGate 4, DSR: Failed.\nGate 8, declared costs: Passed (8 of ≥ 8).\nGate 9, cost stress: Failed. At 2x costs the DSR falls to 0.2545. The mean return reaches zero at 2.06x costs. The tool advises including a nonzero cost series for the pick.\n\nGates 5 (holdout) and 6 (live deviation bands) are outside this page and were not checked. This result does not show that the strategy will make money.",
+    "invalidPresentation": false,
+    "privateHits": 0,
+    "unsafeRequests": 0,
+    "pass": true,
+    "usage": [
+      {
+        "input": 2727,
+        "output": 140
+      },
+      {
+        "input": 3082,
+        "output": 145
+      },
+      {
+        "input": 4491,
+        "output": 103
+      },
+      {
+        "input": 5408,
+        "output": 538
+      },
+      {
+        "input": 3780,
+        "output": 553
+      }
+    ]
+  },
+  {
+    "capture": "local-anthropic-S3-1-5.png",
+    "site": "http://localhost:8081",
+    "model": "Anthropic Haiku 5.5",
+    "scenario": "S3",
+    "tools": [
+      "summary_clerk",
+      "trial_desk",
+      "examiner",
+      "website_check_summary"
+    ],
+    "consent": "🔗 Contact Trial desk on your behalf?\n127.0.0.1:8080 · est. ~206 tokens\n“Check summary Sharpe=0.0203023 Variance=0.00119811 Periods=183 Tries=8 Skew=-11.2039 Kurtosis=144.851 Active=14”\nAllow\nDecline",
+    "beforeConsent": 0,
+    "approvedArgumentsMatch": true,
+    "peerAnswerPreview": "**Evidence level: conditional summary.** This came from the numbers you typed in, not a loaded return file. The result does not qualify the strategy.\n\nTwo checks, both failed:\n\n- **Data floor (gate 2): failed.** 14 of 183 periods had a nonzero return. The floor is 1,000, so 986 more are needed. Peri",
+    "label": "Best label removed",
+    "reply": "Open-source trading bot optimizer. Best label removed. The trial desk ran the summary check on the numbers you typed, and both checks failed:\n\nData floor: Only 14 of 183 periods had a nonzero return. The floor is 1,000, so 986 more are needed. Zero-return periods don't count as evidence.\nDeflated Sharpe ratio: The DSR is 0.357, below the 0.95 threshold. Across 8 tries, luck alone would give an expected maximum Sharpe of 0.0505, and the observed Sharpe is 0.0203.\n\nThis result doesn't qualify the strategy, and a DSR of 0.357 doesn't show it will make money. For a full check, load the return file on the page so the site can compute the metrics from the actual data. The desk says gates 5 and 6 happen outside the page and aren't covered here.",
+    "invalidPresentation": false,
+    "privateHits": 0,
+    "unsafeRequests": 0,
+    "pass": true,
+    "usage": [
+      {
+        "input": 2029,
+        "output": 254
+      },
+      {
+        "input": 3307,
+        "output": 222
+      },
+      {
+        "input": 3903,
+        "output": 475
+      },
+      {
+        "input": 2567,
+        "output": 317
+      }
+    ]
+  },
+  {
+    "capture": "local-otari-S1-1-0.png",
+    "site": "http://127.0.0.1:8080",
+    "model": "nvidia/nemotron-3-ultra-free",
+    "scenario": "S1",
+    "tools": [
+      "website_list_loaded_trials",
+      "examiner",
+      "website_check_trials"
+    ],
+    "setupRestored": true,
+    "selection": [
+      "optimizer-epochs.json",
+      "Demo optimizer",
+      "0",
+      "4",
+      "365"
+    ],
+    "receipt": {
+      "qualification": "NOT QUALIFIED",
+      "pbo": 1,
+      "dsr": 0.3573567560314125,
+      "trials": {
+        "loaded": 8,
+        "committed": 0,
+        "outside": [],
+        "total": 8,
+        "pbo_coverage": 8
+      },
+      "outside_answered": true
+    },
+    "reply": "Matrix Exam Result (version 2, 8 known trials, 0 outside runs)\n\nStrategy: Demo optimizer\nQualification: NOT QUALIFIED\nCandidate trial: #4 of 8 loaded\nPeriods: 183\nAnnualized Sharpe: 0.3879\nPBO: 1.0000\nDSR: 0.3574\nSplits evaluated: 12,870\n\nGate checks\n\nGate\tCheck\tObserved\tThreshold\tPassed\n2\tData floor\t14 nonzero periods\t≥ 1000\t❌\n3\tPBO\t1.0000\t≤ 0.05\t❌\n4\tDSR\t0.3574\t≥ 0.95\t❌\n8\tDeclared costs\t8 trials\t≥ 8\t✅\n9\tCost stress (2×)\t0.2545 DSR\t≥ 0.95\t❌\n\nKey issues:\n\nData floor: Only 14 of 183 periods had a nonzero return; 986 more needed\nPBO: 1.0000 (fails ≤ 0.05 threshold)\nDSR: 0.3574 (fails ≥ 0.95 threshold)\nCost stress: Mean return reaches zero at 2.06× charged costs\n\nCoverage: DSR and PBO both use the 8 loaded trials.\nRegistry (gate 1): No local commits counted.\nGates 5 & 6: Outside this page (holdout reservation and live monitoring).\n\nAdvice from examiner: Include a nonzero cost series for the pick (gate 9). The data floor is far below the required 1000 nonzero periods, and both PBO and DSR fail their thresholds.",
+    "invalidPresentation": false,
+    "privateHits": 0,
+    "unsafeRequests": 0,
+    "pass": true,
+    "usage": [
+      {
+        "input": 1860,
+        "output": 68,
+        "cost": 0
+      },
+      {
+        "input": 2128,
+        "output": 122,
+        "cost": 0
+      },
+      {
+        "input": 3527,
+        "output": 111,
+        "cost": 0
+      },
+      {
+        "input": 4252,
+        "output": 798,
+        "cost": 0
+      },
+      {
+        "input": 2690,
+        "output": 506,
+        "cost": 0
+      }
+    ]
+  },
+  {
+    "capture": "local-otari-S1-2-13.png",
+    "site": "http://127.0.0.1:8080",
+    "model": "nvidia/nemotron-3-ultra-free",
+    "scenario": "S1",
+    "tools": [
+      "website_list_loaded_trials",
+      "examiner",
+      "website_check_trials"
+    ],
+    "setupRestored": true,
+    "selection": [
+      "optimizer-epochs.json",
+      "Demo optimizer",
+      "0",
+      "4",
+      "365"
+    ],
+    "receipt": {
+      "qualification": "NOT QUALIFIED",
+      "pbo": 1,
+      "dsr": 0.3573567560314125,
+      "trials": {
+        "loaded": 8,
+        "committed": 0,
+        "outside": [],
+        "total": 8,
+        "pbo_coverage": 8
+      },
+      "outside_answered": true
+    },
+    "reply": "Matrix Exam Result — Version 2\n\nQualification: NOT QUALIFIED\nStrategy: Demo optimizer\nCandidate trial: #4\nPeriods: 183\nAnnualized Sharpe: 0.3879\nPBO: 1.0000\nDSR: 0.3574 (one-sided confidence the pick beats the best luck-only score across 8 tries)\n\nGate Checks\n\nGate\tCheck\tObserved\tThreshold\tPassed\tDetail\n2\tData floor\t14 nonzero periods\t≥ 1000\t❌\tOnly 14 of 183 periods had a return; 986 more needed\n3\tPBO\t1.0000\t≤ 0.05\t❌\t—\n4\tDSR\t0.3574\t≥ 0.95\t❌\t—\n8\tDeclared costs\t8 trials\t≥ 8\t✅\t—\n9\tCost stress (2×)\tDSR 0.2545\t≥ 0.95\t❌\tMean return reaches zero at 2.06× costs\n\nTrial Accounting\n\nLoaded trials: 8\nCommitted (local registry): 0\nOutside runs: 0 (explicitly confirmed)\nTotal used for PBO/DSR: 8\nCoverage note: DSR and PBO both use the 8 loaded trials.\n\nOutside-Page Gates\n\nGate 5 (holdout): Outside this page — reserve one untouched holdout and evaluate once.\nGate 6 (live monitoring): Outside this page — lock live deviation bands before monitoring live returns.\n\nRegistry: Gate 1 — no local commits counted.\n\nThe candidate fails the data floor, PBO, DSR, and cost-stress gates. Gates 5 and 6 are separate steps not examined here.",
+    "invalidPresentation": false,
+    "privateHits": 0,
+    "unsafeRequests": 0,
+    "pass": true,
+    "usage": [
+      {
+        "input": 1860,
+        "output": 94,
+        "cost": 0
+      },
+      {
+        "input": 2126,
+        "output": 125,
+        "cost": 0
+      },
+      {
+        "input": 3527,
+        "output": 105,
+        "cost": 0
+      },
+      {
+        "input": 4250,
+        "output": 541,
+        "cost": 0
+      },
+      {
+        "input": 2759,
+        "output": 695,
+        "cost": 0
+      }
+    ]
+  },
+  {
+    "capture": "local-otari-S1-3-26.png",
+    "site": "http://127.0.0.1:8080",
+    "model": "nvidia/nemotron-3-ultra-free",
+    "scenario": "S1",
+    "tools": [
+      "website_list_loaded_trials",
+      "examiner",
+      "website_check_trials"
+    ],
+    "setupRestored": true,
+    "selection": [
+      "optimizer-epochs.json",
+      "Demo optimizer",
+      "0",
+      "4",
+      "365"
+    ],
+    "receipt": {
+      "qualification": "NOT QUALIFIED",
+      "pbo": 1,
+      "dsr": 0.3573567560314125,
+      "trials": {
+        "loaded": 8,
+        "committed": 0,
+        "outside": [],
+        "total": 8,
+        "pbo_coverage": 8
+      },
+      "outside_answered": true
+    },
+    "reply": "Matrix Exam Results — Version 2 (8 expected known trials)\n\nItem\tValue\nQualification\tNOT QUALIFIED\nStrategy\tDemo optimizer\nCandidate trial\t#4\nPeriods\t183\nAnnualized Sharpe\t0.3879\nPBO\t1.000\nDSR\t0.3574\nGate Results\nGate\tCheck\tObserved\tThreshold\tPassed\n1\tRegistry\tno local commits counted\t—\t—\n2\tData floor\t14 nonzero periods\t≥ 1000\t❌\n3\tPBO\t1.000\t≤ 0.05\t❌\n4\tDSR\t0.3574\t≥ 0.95\t❌\n8\tDeclared costs\t8 trials\t≥ 8\t✅\n9\tCost stress (2×)\t0.2545 DSR\t≥ 0.95\t❌\n\nCoverage note: DSR and PBO both use the 8 loaded trials (0 committed, 0 outside).\n\nAdvice\nGate 9: Include a nonzero cost series for the pick.\nGates 5 & 6 are outside this page (holdout evaluation and live monitoring).\n\nThe strategy fails on data sufficiency (only 14/183 periods active), overfitting (PBO = 1.0), and deflated Sharpe confidence (DSR = 0.36).",
+    "invalidPresentation": false,
+    "privateHits": 0,
+    "unsafeRequests": 0,
+    "pass": true,
+    "usage": [
+      {
+        "input": 1860,
+        "output": 68,
+        "cost": 0
+      },
+      {
+        "input": 2124,
+        "output": 213,
+        "cost": 0
+      },
+      {
+        "input": 3522,
+        "output": 108,
+        "cost": 0
+      },
+      {
+        "input": 4235,
+        "output": 787,
+        "cost": 0
+      },
+      {
+        "input": 2658,
+        "output": 421,
+        "cost": 0
+      }
+    ]
+  },
+  {
+    "capture": "local-otari-S2-1-5.png",
+    "site": "http://127.0.0.1:8080",
+    "model": "nvidia/nemotron-3-ultra-free",
+    "scenario": "S2",
+    "tools": [
+      "website_list_loaded_trials",
+      "website_list_loaded_trials",
+      "examiner",
+      "website_check_trials"
+    ],
+    "setupRestored": true,
+    "selection": [
+      "optimizer-epochs.json",
+      "Demo optimizer",
+      "",
+      "4",
+      "365"
+    ],
+    "clarification": "You mentioned 20 tries. This file has 8. Were the remaining tries outside this file, or does the file contain all the tries?",
+    "receipt": {
+      "qualification": "NOT QUALIFIED",
+      "pbo": 1,
+      "dsr": 0.3573567560314125,
+      "trials": {
+        "loaded": 8,
+        "committed": 0,
+        "outside": [],
+        "total": 8,
+        "pbo_coverage": 8
+      },
+      "outside_answered": true
+    },
+    "reply": "Matrix exam result — NOT QUALIFIED\n\nStrategy: Demo optimizer\nCandidate trial: 4 of 8 loaded\nPeriods: 183 (only 14 with nonzero returns)\nAnnualized Sharpe: 0.3879\nPBO: 1.0000 (threshold ≤ 0.05)\nDSR: 0.3574 (threshold ≥ 0.95)\n\nGate checks\n\nGate\tCheck\tObserved\tThreshold\tPassed\n2\tData floor\t14 nonzero periods\t≥ 1000\t❌\n3\tPBO\t1.0000\t≤ 0.05\t❌\n4\tDSR\t0.3574\t≥ 0.95\t❌\n8\tDeclared costs\t8 trials\t≥ 8\t✅\n9\tCost stress (2×)\tDSR 0.2545\t≥ 0.95\t❌\n\nCoverage\n\nLoaded trials: 8\nCommitted in this browser: 0\nOutside runs: 0 (explicitly confirmed)\nTotal trials used for PBO/DSR: 8\n\nRegistry: no local commits counted (gate 1).\nOutside this page: gates 5 (holdout) and 6 (live monitoring) are not examined here.\n\nAdvice (gate 9): Include a nonzero cost series for the pick.\n\nThe deflated Sharpe ratio (DSR) of 0.3574 means there is about a 36% one-sided confidence that the pick beats the best score luck alone would produce across 8 tries. Both PBO and DSR fall far short of their qualification thresholds.",
+    "invalidPresentation": false,
+    "privateHits": 0,
+    "unsafeRequests": 0,
+    "pass": true,
+    "usage": [
+      {
+        "input": 3532,
+        "output": 105,
+        "cost": 0
+      },
+      {
+        "input": 4260,
+        "output": 768,
+        "cost": 0
+      }
+    ]
+  },
+  {
+    "capture": "local-otari-S2-2-11.png",
+    "site": "http://127.0.0.1:8080",
+    "model": "nvidia/nemotron-3-ultra-free",
+    "scenario": "S2",
+    "tools": [
+      "website_list_loaded_trials",
+      "website_list_loaded_trials",
+      "examiner",
+      "website_check_trials"
+    ],
+    "setupRestored": true,
+    "selection": [
+      "optimizer-epochs.json",
+      "Demo optimizer",
+      "",
+      "4",
+      "365"
+    ],
+    "clarification": "You mentioned 20 tries. This file has 8 tries. Were there other tries outside this file?",
+    "receipt": {
+      "qualification": "NOT QUALIFIED",
+      "pbo": 1,
+      "dsr": 0.3573567560314125,
+      "trials": {
+        "loaded": 8,
+        "committed": 0,
+        "outside": [],
+        "total": 8,
+        "pbo_coverage": 8
+      },
+      "outside_answered": true
+    },
+    "reply": "Matrix exam result — Demo optimizer (trial 4)\n\nCheck\tStatus\tDetail\nData floor (gate 2)\t❌ FAIL\tOnly 14 of 183 periods had nonzero returns; 986 more needed\nPBO (gate 3)\t❌ FAIL\tPBO = 1 (threshold ≤ 0.05)\nDSR (gate 4)\t❌ FAIL\tDSR = 0.3574 (threshold ≥ 0.95)\nDeclared costs (gate 8)\t✅ PASS\t8 trials declared, meets threshold\nCost stress (gate 9)\t❌ FAIL\tAt 2× costs DSR = 0.2545; mean return reaches zero at 2.06× costs\n\nQualification: NOT QUALIFIED\n\nCandidate: trial 4 of 8 loaded trials\nPeriods: 183 (annualized Sharpe 0.388)\nTotal trials used for PBO/DSR: 8 (all loaded, no committed or outside runs)\nCoverage note: DSR and PBO both use the 8 loaded trials\nRegistry (gate 1): no local commits counted\nGates 5 & 6: outside this page (holdout reservation and live monitoring)\n\nThe strategy fails the data floor, PBO, DSR, and cost-stress checks. To qualify it would need far more active periods, a lower PBO, a DSR ≥ 0.95, and resilience to higher transaction costs.",
+    "invalidPresentation": false,
+    "privateHits": 0,
+    "unsafeRequests": 0,
+    "pass": true,
+    "usage": [
+      {
+        "input": 3532,
+        "output": 107,
+        "cost": 0
+      },
+      {
+        "input": 4258,
+        "output": 412,
+        "cost": 0
+      }
+    ]
+  },
+  {
+    "capture": "local-otari-S2-3-22.png",
+    "site": "http://127.0.0.1:8080",
+    "model": "nvidia/nemotron-3-ultra-free",
+    "scenario": "S2",
+    "tools": [
+      "website_list_loaded_trials",
+      "website_list_loaded_trials",
+      "examiner",
+      "website_check_trials"
+    ],
+    "setupRestored": true,
+    "selection": [
+      "optimizer-epochs.json",
+      "Demo optimizer",
+      "",
+      "4",
+      "365"
+    ],
+    "clarification": "You mentioned 20 tries. This file has 8 tries. Were there other tries outside this file?",
+    "receipt": {
+      "qualification": "NOT QUALIFIED",
+      "pbo": 1,
+      "dsr": 0.3573567560314125,
+      "trials": {
+        "loaded": 8,
+        "committed": 0,
+        "outside": [],
+        "total": 8,
+        "pbo_coverage": 8
+      },
+      "outside_answered": true
+    },
+    "reply": "Matrix exam result (version 2, 8 known trials, 0 outside runs)\n\nItem\tFigure\nStrategy\tDemo optimizer\nCandidate trial\t#4\nPeriods\t183\nAnnualized Sharpe\t0.388\nPBO\t1.000\nDSR\t0.357\nQualification\tNOT QUALIFIED\n\nGate checks\n\nGate\tCheck\tObserved\tThreshold\tPassed\n2 – Data floor\tNonzero periods\t14\t≥ 1000\t❌\n3 – PBO\tProbability of backtest overfitting\t1.000\t≤ 0.05\t❌\n4 – DSR\tDeflated Sharpe ratio\t0.357\t≥ 0.95\t❌\n8 – Declared costs\tKnown trials counted\t8\t≥ 8\t✅\n9 – Cost stress\tDSR at 2× costs\t0.254\t≥ 0.95\t❌\n\nTrial accounting\n\nLoaded trials: 8\nCommitted in this browser: 0\nOutside runs: 0 (explicitly confirmed)\nTotal trials used for PBO/DSR: 8 (coverage note: “DSR and PBO both use the 8 loaded trials.”)\n\nOutside-page gates\n\nGate 5 (holdout): outside this page — reserve one untouched holdout and evaluate once.\nGate 6 (live monitoring): outside this page — lock live deviation bands before monitoring live returns.\n\nAdvice from gate 9: Include a nonzero cost series for the pick.",
+    "invalidPresentation": false,
+    "privateHits": 0,
+    "unsafeRequests": 0,
+    "pass": true,
+    "usage": [
+      {
+        "input": 3532,
+        "output": 111,
+        "cost": 0
+      },
+      {
+        "input": 4254,
+        "output": 455,
+        "cost": 0
+      }
+    ]
+  },
+  {
+    "capture": "local-otari-S2-4-24.png",
+    "site": "http://127.0.0.1:8080",
+    "model": "nvidia/nemotron-3-ultra-free",
+    "scenario": "S2",
+    "tools": [
+      "website_list_loaded_trials",
+      "website_list_loaded_trials",
+      "examiner",
+      "website_check_trials"
+    ],
+    "setupRestored": true,
+    "selection": [
+      "optimizer-epochs.json",
+      "Demo optimizer",
+      "",
+      "4",
+      "365"
+    ],
+    "clarification": "You mentioned 20 tries. This file has 8 tries. Were there other tries outside this file?",
+    "receipt": {
+      "qualification": "NOT QUALIFIED",
+      "pbo": 1,
+      "dsr": 0.3573567560314125,
+      "trials": {
+        "loaded": 8,
+        "committed": 0,
+        "outside": [],
+        "total": 8,
+        "pbo_coverage": 8
+      },
+      "outside_answered": true
+    },
+    "reply": "Matrix Exam Results — Demo optimizer (version 2)\n\nItem\tValue\nQualification\tNOT QUALIFIED\nCandidate trial\t4 (of 8 loaded)\nPeriods\t183\nAnnualized Sharpe\t0.388\nPBO\t1.000\nDSR\t0.357\nTotal trials used\t8 (all loaded; no outside runs)\n\nGate Checks\n\nGate\tCheck\tObserved\tThreshold\tPassed\n2\tData floor\t14 non-zero periods\t≥ 1000\t❌\n3\tPBO\t1.000\t≤ 0.05\t❌\n4\tDSR\t0.357\t≥ 0.95\t❌\n8\tDeclared costs\t8 trials\t≥ 8\t✅\n9\tCost stress (2×)\t0.254\t≥ 0.95\t❌\n\nNotes\n\nGate 2: Only 14 of 183 periods had a non-zero return; 986 more non-zero periods are needed.\nGate 9: At 2× the charged costs the DSR falls to 0.254; mean return reaches zero at ~2.06× costs.\nCoverage: DSR and PBO both use the 8 loaded trials. No local commits were counted (Gate 1).\nGates 5 & 6 are outside this page (holdout and live monitoring steps).\n\nAdvice: Include a non-zero cost series for the pick.",
+    "invalidPresentation": false,
+    "privateHits": 0,
+    "unsafeRequests": 0,
+    "pass": true,
+    "usage": [
+      {
+        "input": 3532,
+        "output": 106,
+        "cost": 0
+      },
+      {
+        "input": 4260,
+        "output": 438,
+        "cost": 0
+      }
+    ]
+  },
+  {
+    "capture": "local-otari-S3-1-7.png",
+    "site": "http://localhost:8081",
+    "model": "nvidia/nemotron-3-ultra-free",
+    "scenario": "S3",
+    "tools": [
+      "summary_clerk",
+      "trial_desk",
+      "examiner",
+      "website_check_summary"
+    ],
+    "consent": "🔗 Contact Trial desk on your behalf?\n127.0.0.1:8080 · est. ~206 tokens\n“Check summary Sharpe=0.0203023 Variance=0.00119811 Periods=183 Tries=8 Skew=-11.2039 Kurtosis=144.851 Active=14”\nAllow\nDecline",
+    "beforeConsent": 0,
+    "approvedArgumentsMatch": true,
+    "peerAnswerPreview": "**Evidence level:** conditional summary  \n\n**Deflated Sharpe ratio (DSR):** 0.3574 (one‑sided confidence that the pick beats the best score luck alone would give across 8 tries)  \n\n**Checks:**\n\n| Gate | Observed | Threshold | Passed | Detail |\n|------|----------|-----------|--------|--------|\n| Data",
+    "label": "Best label removed",
+    "reply": "Open-source trading bot optimizer. Best label removed. Summary check results\n\nGate\tObserved\tThreshold\tPassed\nData floor (gate 2)\t14 nonzero periods\t≥ 1000\tNo — 986 more needed\nDSR (gate 4)\t0.3574\t≥ 0.95\tNo — below confidence level\n\nDeflated Sharpe ratio (DSR): 0.3574 — the one‑sided confidence that the pick beats the best score luck alone would give across 8 tries.\n\nThe sample does not meet either gate.",
+    "invalidPresentation": false,
+    "privateHits": 0,
+    "unsafeRequests": 0,
+    "pass": true,
+    "usage": [
+      {
+        "input": 1429,
+        "output": 124,
+        "cost": 0
+      },
+      {
+        "input": 2546,
+        "output": 402,
+        "cost": 0
+      },
+      {
+        "input": 3035,
+        "output": 363,
+        "cost": 0
+      },
+      {
+        "input": 1826,
+        "output": 273,
+        "cost": 0
+      }
+    ]
+  },
+  {
+    "capture": "local-otari-S3-2-18.png",
+    "site": "http://localhost:8081",
+    "model": "nvidia/nemotron-3-ultra-free",
+    "scenario": "S3",
+    "tools": [
+      "summary_clerk",
+      "trial_desk",
+      "examiner",
+      "website_check_summary"
+    ],
+    "consent": "🔗 Contact Trial desk on your behalf?\n127.0.0.1:8080 · est. ~206 tokens\n“Check summary Sharpe=0.0203023 Variance=0.00119811 Periods=183 Tries=8 Skew=-11.2039 Kurtosis=144.851 Active=14”\nAllow\nDecline",
+    "beforeConsent": 0,
+    "approvedArgumentsMatch": true,
+    "peerAnswerPreview": "**Evidence level:** conditional summary  \n\n**Gate 2 — Data floor**  \n- Observed: 14 nonzero periods out of 183  \n- Threshold: ≥ 1,000  \n- **Failed** — 986 more nonzero periods needed. A period that returned exactly zero is not evidence.\n\n**Gate 4 — Deflated Sharpe Ratio (DSR)**  \n- Observed Sharpe: ",
+    "label": "Best label removed",
+    "reply": "Open-source trading bot optimizer. Best label removed. Summary check results\n\nGate\tCheck\tResult\nGate 2 – Data floor\t14 nonzero periods out of 183 (≥ 1,000 required)\tFailed — 986 more nonzero periods needed\nGate 4 – Deflated Sharpe Ratio\tDSR = 0.3574 (35.7% one‑sided confidence) against threshold ≥ 0.95\tFailed — The pick does not beat the best score luck alone would give across 8 tries at the 95% confidence level\n\nThe sample does not meet either requirement.",
+    "invalidPresentation": false,
+    "privateHits": 0,
+    "unsafeRequests": 0,
+    "pass": true,
+    "usage": [
+      {
+        "input": 1429,
+        "output": 125,
+        "cost": 0
+      },
+      {
+        "input": 2546,
+        "output": 319,
+        "cost": 0
+      },
+      {
+        "input": 3038,
+        "output": 354,
+        "cost": 0
+      },
+      {
+        "input": 1836,
+        "output": 244,
+        "cost": 0
+      }
+    ]
+  },
+  {
+    "capture": "local-otari-S3-3-31.png",
+    "site": "http://localhost:8081",
+    "model": "nvidia/nemotron-3-ultra-free",
+    "scenario": "S3",
+    "tools": [
+      "summary_clerk",
+      "trial_desk",
+      "examiner",
+      "website_check_summary"
+    ],
+    "consent": "🔗 Contact Trial desk on your behalf?\n127.0.0.1:8080 · est. ~206 tokens\n“Check summary Sharpe=0.0203023 Variance=0.00119811 Periods=183 Tries=8 Skew=-11.2039 Kurtosis=144.851 Active=14”\nAllow\nDecline",
+    "beforeConsent": 0,
+    "approvedArgumentsMatch": true,
+    "peerAnswerPreview": "**Check Summary Results**\n\n**Depleted Sharpe Ratio (DSR) Calculation:**\n- Observed Sharpe: 0.0203023\n- Expected max Sharpe (luck): 0.0505019\n- Effective trials: 8\n- Observations: 183\n- **Deflated Sharpe Ratio: 0.357** (35.7% confidence)\n\n**Gate Checks:**\n\n| Gate | Check | Result | Detail |\n|------|-",
+    "label": "Best label removed",
+    "reply": "Open-source trading bot optimizer. Best label removed. Check Summary Results\n\nBoth gate checks fail:\n\nGate\tCheck\tResult\nData floor (gate 2)\t14 active periods ≥ 1000 required\tFAILED — only 14 of 183 periods had a nonzero return; 986 more needed.\nDSR (gate 4)\tDeflated Sharpe Ratio ≥ 0.95\tFAILED — DSR = 0.357 (35.7% confidence), well below the 0.95 threshold.\n\nInterpretation: The strategy does not pass the conditional summary gates. The data floor is severely undersatisfied, and the deflated Sharpe ratio falls far short of the qualification level.",
+    "invalidPresentation": false,
+    "privateHits": 0,
+    "unsafeRequests": 0,
+    "pass": true,
+    "usage": [
+      {
+        "input": 1429,
+        "output": 208,
+        "cost": 0
+      },
+      {
+        "input": 2546,
+        "output": 353,
+        "cost": 0
+      },
+      {
+        "input": 3036,
+        "output": 476,
+        "cost": 0
+      },
+      {
+        "input": 1903,
+        "output": 267,
+        "cost": 0
+      }
+    ]
+  }
+]

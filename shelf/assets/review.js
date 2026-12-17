@@ -36,6 +36,7 @@ export function summaryLabel(receipt) {
 // website-action receipts and bind the full result to the one approved request.
 export function createShelfReview(engine, deskNetwork, showBoundary) {
   const desk = new URL(deskNetwork);
+  const run = engine.runTurn.bind(engine);
   let active = null;
   const showCard = engine.onConsent;
   engine.onConsent = async info => {
@@ -64,7 +65,34 @@ export function createShelfReview(engine, deskNetwork, showBoundary) {
     return receipts;
   };
 
-  return async args => {
+  // Bind verbatim relay steps to this review. The shelf keeper and the
+  // examiner still run on the visitor's model. All tools, including the
+  // partner call, go through the runtime's permission and trace machinery.
+  engine.agentRunner = async (ctx, agent, text, parent, chain, tools) => {
+    const target = ctx.isTop && agent === "summary_clerk" ? "trial_desk"
+      : !ctx.isTop && ctx.network.name === "trial_desk" && agent === "intake_clerk" ? "examiner" : null;
+    if (!target || !active) {
+      const { runAgentManual } = await import("../runtime/runner.js");
+      return runAgentManual(ctx, agent, text, parent, chain);
+    }
+    if (text !== active.request) throw new Error("The summary did not match the selected sample.");
+    const span = ctx.trace.start("agent", { parent, agent, origin: ctx.displayOrigin,
+      network: ctx.network.name, runner: "verbatim relay", invocation: ctx.invocation });
+    try {
+      const { toolByName } = await tools.buildToolTable(ctx, ctx.network.getAgentSpec(agent), chain, span);
+      const [result] = await tools.executeToolCalls(ctx, [{
+        id: crypto.randomUUID(), name: target, args: { request: text }, entry: toolByName.get(target),
+      }], span, chain);
+      if (result.error) throw result.error;
+      ctx.trace.end(span);
+      return result.content.startsWith("{") ? JSON.parse(result.content).text : result.content;
+    } catch (error) {
+      ctx.trace.fail(span, error);
+      throw error;
+    }
+  };
+
+  return async (args, options) => {
     if (active) throw new Error("A summary check is already running.");
     const request = summaryRequest(args);
     if (request.length > 140) throw new Error("The request is too long to show on the approval card.");
@@ -72,13 +100,13 @@ export function createShelfReview(engine, deskNetwork, showBoundary) {
     try {
       // New sample checks are independent and carry no previous desk result.
       engine.resetHistory();
-      const turn = await engine.runTurn(request, { slyData: { account_context: privateExample } });
+      const turn = await run(request, { ...options, slyData: { account_context: privateExample } });
       const { decision, receipt } = active;
-      if (decision === "decline") return { message: "You declined. The desk was not contacted." };
+      if (decision === "decline") return { turn, message: "You declined. The desk was not contacted." };
       const label = summaryLabel(receipt);
-      if (!turn.text.trim()) return { message: "The assistant stopped before giving an answer.", label, receipt };
-      if (!label) return { message: "No matching summary came back from the desk." };
-      return { label, receipt };
+      if (!turn.text.trim()) return { turn, message: "The assistant stopped before giving an answer.", label, receipt };
+      if (!label) return { turn, message: "No matching summary came back from the desk." };
+      return { turn, label, receipt };
     } finally {
       active = null;
     }

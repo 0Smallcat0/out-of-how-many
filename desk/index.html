@@ -48,6 +48,7 @@
           <div>
             <button id="choose-file" type="button" aria-describedby="file-help chosen-file" disabled>Choose file</button>
             <span id="chosen-file">No file chosen</span>
+            <button id="remove-file" type="button" hidden>Remove file</button>
           </div>
           <input id="trial-file" type="file" accept=".csv,.json,text/csv,application/json" hidden>
           <p id="file-help" class="muted">You can also drop a file here. Use a CSV with one row per period, or an optimizer JSON file. An optional CSV column named <code>candidate_period_cost</code> lists one try’s cost in each period, in the same units as returns.</p>
@@ -149,6 +150,7 @@
 
       <section id="assistant" class="page-section" aria-labelledby="assistant-heading">
         <h2 id="assistant-heading">Ask the assistant</h2>
+        <p class="muted">If Otari refuses a request, add your own provider key in Otari and set Model in ⚙ AI model settings to a free model such as nvidia/nemotron-3-ultra-free. You can also use Connect with OpenRouter.</p>
         <p class="lede">Talk through what you tried and ask what the results mean. This part needs a model key.</p>
         <p>Your chat, file details and computed results can go to your chosen model provider. Raw returns stay in this browser.</p>
         <p id="assistant-status" role="status">The assistant needs JavaScript.</p>

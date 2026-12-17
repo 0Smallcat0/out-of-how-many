@@ -22,7 +22,8 @@ const template = parseHocon(await read(new URL("templates/network.hocon", skill)
 const rules = template.commondefs.replacement_strings.partner_rules
   .replace("website_<read_action>", "website_read_desk_link");
 const source = await read(fromRoot("tools/strategy_shelf.hocon.in"));
-await output("shelf/strategy_shelf.hocon", source.replaceAll("@DESK_NETWORK@", deskNetwork).replace("@PARTNER_RULES@", rules));
+await output("shelf/strategy_shelf.hocon", source.replaceAll("@DESK_NETWORK@", deskNetwork)
+  .replace("@CRUSE_RULES@", template.commondefs.replacement_strings.cruse_rules).replace("@PARTNER_RULES@", rules));
 
 const manifest = JSON.parse(await read(fromRoot("shelf/agent-manifest.json")));
 manifest.allowed_peers = [deskOrigin];

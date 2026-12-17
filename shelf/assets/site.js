@@ -40,6 +40,47 @@ async function mount() {
     });
   });
 
+  let selected;
+  const run = engine.runTurn.bind(engine);
+  engine.runTurn = (text, options) => {
+    if (!/\b(best|top|selected|ranked|label|sample|strateg(?:y|ies)|summary)\b/i.test(text)) return run(text, options);
+    return check(selected ?? buttons[0], options);
+  };
+
+  async function check(button, options) {
+    const name = button.closest("article").querySelector("h3").textContent;
+    selected = button;
+    inputBar.hidden = !options;
+    for (const control of buttons) control.disabled = true;
+    document.querySelectorAll(".ns-consent").forEach(card => card.remove());
+    get("boundary").hidden = true;
+    status.textContent = "Checking the public figures.";
+    const label = get(`label-${button.dataset.sample}`);
+    const resultText = get(`result-${button.dataset.sample}`);
+    try {
+      const { turn, label: next, receipt, message } = await review(samples[button.dataset.sample], options);
+      if (next) {
+        label.textContent = next;
+        label.classList.remove("best");
+        label.hidden = false;
+        const [floor, score] = receipt.result.checks;
+        const periodReason = `${number.format(floor.observed)} of ${number.format(receipt.result.dsr.observations)} periods had a change in value (${number.format(floor.threshold)} needed).`;
+        const confidence = score.observed == null ? "unavailable" : percent.format(score.observed);
+        const luckReason = `Confidence that the pick beats the best score luck alone would give across ${number.format(samples[button.dataset.sample].effective_trials)} tries is ${confidence} (${percent.format(score.threshold)} needed).`;
+        resultText.textContent = `${periodReason} ${luckReason}`;
+        resultText.parentElement.hidden = false;
+      }
+      status.textContent = name + ". " + (message || "The desk returned both summary checks.");
+      return { ...turn, text: name + ". " + (message || next + ". " + turn.text) };
+    } catch (error) {
+      status.textContent = error.message;
+      throw error;
+    } finally {
+      inputBar.hidden = !engine.byokKey;
+      for (const control of buttons) control.disabled = false;
+    }
+  }
+
   for (const button of buttons) {
     button.disabled = false;
     button.addEventListener("click", async () => {
@@ -47,34 +88,8 @@ async function mount() {
         status.textContent = "Wait for the assistant to finish, then choose a sample.";
         return;
       }
-      inputBar.hidden = true;
-      for (const control of buttons) control.disabled = true;
-      document.querySelectorAll(".ns-consent").forEach(card => card.remove());
-      get("boundary").hidden = true;
-      status.textContent = "Checking the public figures.";
-      const label = get(`label-${button.dataset.sample}`);
-      const resultText = get(`result-${button.dataset.sample}`);
-      try {
-        const { label: next, receipt, message } = await review(samples[button.dataset.sample]);
-        if (next) {
-          label.textContent = next;
-          label.classList.remove("best");
-          label.hidden = false;
-          const [floor, score] = receipt.result.checks;
-          const periodReason = `${number.format(floor.observed)} of ${number.format(receipt.result.dsr.observations)} periods had a change in value (${number.format(floor.threshold)} needed).`;
-          const confidence = score.observed == null ? "unavailable" : percent.format(score.observed);
-          const luckReason = `Confidence that the pick beats the best score luck alone would give across ${number.format(samples[button.dataset.sample].effective_trials)} tries is ${confidence} (${percent.format(score.threshold)} needed).`;
-          resultText.textContent = `${periodReason} ${luckReason}`;
-          resultText.parentElement.hidden = false;
-        }
-        status.textContent = message || "The desk returned both summary checks.";
-      } catch (error) {
-        status.textContent = error.message;
-      } finally {
-        inputBar.hidden = !engine.byokKey;
-        for (const control of buttons) control.disabled = false;
-        button.focus();
-      }
+      try { await check(button); } catch { /* check shows the failure in the status region. */ }
+      button.focus();
     });
   }
   status.textContent = engine.byokKey ? "" : "Asking the desk requires a model key. Set yours in model settings below.";

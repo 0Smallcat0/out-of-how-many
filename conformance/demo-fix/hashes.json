@@ -1,0 +1,56 @@
+[
+  {
+    "url": "https://outofhowmany.pages.dev/",
+    "status": 200,
+    "local": "831b3a0d2456abb7cbe9b3ea0e9702b9eee4c447e8aa4d89e9762ea2474ae5d4",
+    "live": "831b3a0d2456abb7cbe9b3ea0e9702b9eee4c447e8aa4d89e9762ea2474ae5d4"
+  },
+  {
+    "url": "https://outofhowmany.pages.dev/trial_desk.network.json",
+    "status": 200,
+    "local": "c6c51f18925a9731843199f0e3a8b62088070144b1ec4fd8d428b4576ddb7d29",
+    "live": "c6c51f18925a9731843199f0e3a8b62088070144b1ec4fd8d428b4576ddb7d29"
+  },
+  {
+    "url": "https://outofhowmany.pages.dev/assets/site.js",
+    "status": 200,
+    "local": "d6932e8114ff0523e3d9d140f1388f081e996a17062db473a2ec73bd74652cb9",
+    "live": "d6932e8114ff0523e3d9d140f1388f081e996a17062db473a2ec73bd74652cb9"
+  },
+  {
+    "url": "https://outofhowmany.pages.dev/assets/intake.js",
+    "status": 200,
+    "local": "d3aabecbed1b4de83cfa92fee1b9bb25c7946ace60ec06862669f59f18335c53",
+    "live": "d3aabecbed1b4de83cfa92fee1b9bb25c7946ace60ec06862669f59f18335c53"
+  },
+  {
+    "url": "https://outofhowmany.pages.dev/assets/tab-selection.js",
+    "status": 200,
+    "local": "440307a9e46a2b57bc7125f0d69ddc2bf09f06dc9321bdf84d960416a8483af6",
+    "live": "440307a9e46a2b57bc7125f0d69ddc2bf09f06dc9321bdf84d960416a8483af6"
+  },
+  {
+    "url": "https://strategy-shelf.pages.dev/",
+    "status": 200,
+    "local": "78707e6decdff66f531a288260b32a10d04513fcb4563f5854258603e6896fc9",
+    "live": "78707e6decdff66f531a288260b32a10d04513fcb4563f5854258603e6896fc9"
+  },
+  {
+    "url": "https://strategy-shelf.pages.dev/strategy_shelf.network.json",
+    "status": 200,
+    "local": "e3c7c5f26a9aaabfe96ac3cc36ca1226f3aaae4f79f98a821af51d2b63e4b524",
+    "live": "e3c7c5f26a9aaabfe96ac3cc36ca1226f3aaae4f79f98a821af51d2b63e4b524"
+  },
+  {
+    "url": "https://strategy-shelf.pages.dev/assets/site.js",
+    "status": 200,
+    "local": "963d53181f9101b1f943971b6f683d764c809aad3da006d6edd717118965281e",
+    "live": "963d53181f9101b1f943971b6f683d764c809aad3da006d6edd717118965281e"
+  },
+  {
+    "url": "https://strategy-shelf.pages.dev/assets/review.js",
+    "status": 200,
+    "local": "e1b987a504cfee285c554547a6d7586c8802b8a11a3f808dae8647d5c225653b",
+    "live": "e1b987a504cfee285c554547a6d7586c8802b8a11a3f808dae8647d5c225653b"
+  }
+]
