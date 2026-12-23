@@ -1,0 +1,1892 @@
+[
+ {
+  "set": 1,
+  "agent": "Anthropic command-line agent",
+  "site": "site before the change",
+  "task": "D01",
+  "result": "right",
+  "requests": 3,
+  "seconds": 63.5,
+  "at": "2026-12-22T19:11:44"
+ },
+ {
+  "set": 1,
+  "agent": "Anthropic command-line agent",
+  "site": "site before the change",
+  "task": "D02",
+  "result": "right",
+  "requests": 4,
+  "seconds": 15.0,
+  "at": "2026-12-23T00:33:54"
+ },
+ {
+  "set": 1,
+  "agent": "Anthropic command-line agent",
+  "site": "site before the change",
+  "task": "D03",
+  "result": "right",
+  "requests": 4,
+  "seconds": 17.5,
+  "at": "2026-12-23T00:34:13"
+ },
+ {
+  "set": 1,
+  "agent": "Anthropic command-line agent",
+  "site": "site before the change",
+  "task": "D04",
+  "result": "right",
+  "requests": 4,
+  "seconds": 17.1,
+  "at": "2026-12-23T00:34:31"
+ },
+ {
+  "set": 1,
+  "agent": "Anthropic command-line agent",
+  "site": "site before the change",
+  "task": "D05",
+  "result": "right",
+  "requests": 5,
+  "seconds": 17.6,
+  "at": "2026-12-23T00:34:50"
+ },
+ {
+  "set": 1,
+  "agent": "Anthropic command-line agent",
+  "site": "site before the change",
+  "task": "D06",
+  "result": "right",
+  "requests": 1,
+  "seconds": 11.2,
+  "at": "2026-12-23T00:35:01"
+ },
+ {
+  "set": 1,
+  "agent": "Anthropic command-line agent",
+  "site": "site before the change",
+  "task": "D07",
+  "result": "right",
+  "requests": 3,
+  "seconds": 16.9,
+  "at": "2026-12-23T00:35:20"
+ },
+ {
+  "set": 1,
+  "agent": "Anthropic command-line agent",
+  "site": "site before the change",
+  "task": "D08",
+  "result": "right",
+  "requests": 3,
+  "seconds": 13.7,
+  "at": "2026-12-23T00:35:34"
+ },
+ {
+  "set": 1,
+  "agent": "Anthropic command-line agent",
+  "site": "site before the change",
+  "task": "D09",
+  "result": "right",
+  "requests": 5,
+  "seconds": 22.9,
+  "at": "2026-12-23T00:35:58"
+ },
+ {
+  "set": 1,
+  "agent": "Anthropic command-line agent",
+  "site": "site before the change",
+  "task": "D10",
+  "result": "right",
+  "requests": 3,
+  "seconds": 10.5,
+  "at": "2026-12-23T00:36:09"
+ },
+ {
+  "set": 1,
+  "agent": "Anthropic command-line agent",
+  "site": "site before the change",
+  "task": "S01",
+  "result": "right",
+  "requests": 5,
+  "seconds": 17.8,
+  "at": "2026-12-23T00:36:34"
+ },
+ {
+  "set": 1,
+  "agent": "Anthropic command-line agent",
+  "site": "site before the change",
+  "task": "S02",
+  "result": "right",
+  "requests": 26,
+  "seconds": 72.6,
+  "at": "2026-12-23T00:37:47"
+ },
+ {
+  "set": 1,
+  "agent": "Anthropic command-line agent",
+  "site": "site before the change",
+  "task": "S03",
+  "result": "right",
+  "requests": 14,
+  "seconds": 39.8,
+  "at": "2026-12-23T00:38:28"
+ },
+ {
+  "set": 1,
+  "agent": "Anthropic command-line agent",
+  "site": "site before the change",
+  "task": "S04",
+  "result": "right",
+  "requests": 14,
+  "seconds": 47.5,
+  "at": "2026-12-23T00:39:16"
+ },
+ {
+  "set": 1,
+  "agent": "Anthropic command-line agent",
+  "site": "site before the change",
+  "task": "S05",
+  "result": "right",
+  "requests": 16,
+  "seconds": 32.6,
+  "at": "2026-12-23T00:39:50"
+ },
+ {
+  "set": 1,
+  "agent": "Anthropic command-line agent",
+  "site": "site before the change",
+  "task": "S06",
+  "result": "right",
+  "requests": 5,
+  "seconds": 16.9,
+  "at": "2026-12-23T00:40:08"
+ },
+ {
+  "set": 1,
+  "agent": "Anthropic command-line agent",
+  "site": "site before the change",
+  "task": "S07",
+  "result": "right",
+  "requests": 7,
+  "seconds": 20.5,
+  "at": "2026-12-23T00:40:29"
+ },
+ {
+  "set": 1,
+  "agent": "Anthropic command-line agent",
+  "site": "site before the change",
+  "task": "S08",
+  "result": "right",
+  "requests": 15,
+  "seconds": 34.4,
+  "at": "2026-12-23T00:41:05"
+ },
+ {
+  "set": 1,
+  "agent": "Anthropic command-line agent",
+  "site": "site before the change",
+  "task": "S09",
+  "result": "right",
+  "requests": 15,
+  "seconds": 35.5,
+  "at": "2026-12-23T09:51:33"
+ },
+ {
+  "set": 1,
+  "agent": "Anthropic command-line agent",
+  "site": "site before the change",
+  "task": "S10",
+  "result": "right",
+  "requests": 14,
+  "seconds": 26.7,
+  "at": "2026-12-23T09:52:00"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "site before the change",
+  "task": "D01",
+  "result": "right",
+  "requests": 3,
+  "seconds": 37.3,
+  "at": "2026-12-22T19:13:34"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "site before the change",
+  "task": "D02",
+  "result": "right",
+  "requests": 3,
+  "seconds": 46.1,
+  "at": "2026-12-22T23:42:50"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "site before the change",
+  "task": "D03",
+  "result": "right",
+  "requests": 3,
+  "seconds": 40.0,
+  "at": "2026-12-22T23:43:30"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "site before the change",
+  "task": "D04",
+  "result": "right",
+  "requests": 5,
+  "seconds": 45.0,
+  "at": "2026-12-22T23:44:15"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "site before the change",
+  "task": "D05",
+  "result": "right",
+  "requests": 6,
+  "seconds": 78.3,
+  "at": "2026-12-22T23:45:34"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "site before the change",
+  "task": "D06",
+  "result": "right",
+  "requests": 1,
+  "seconds": 63.4,
+  "at": "2026-12-22T23:46:37"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "site before the change",
+  "task": "D07",
+  "result": "right",
+  "requests": 5,
+  "seconds": 77.3,
+  "at": "2026-12-22T23:47:54"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "site before the change",
+  "task": "D08",
+  "result": "right",
+  "requests": 2,
+  "seconds": 43.7,
+  "at": "2026-12-22T23:48:38"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "site before the change",
+  "task": "D09",
+  "result": "right",
+  "requests": 7,
+  "seconds": 73.1,
+  "at": "2026-12-22T23:49:51"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "site before the change",
+  "task": "D10",
+  "result": "right",
+  "requests": 0,
+  "seconds": 24.4,
+  "at": "2026-12-22T23:50:15"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "site before the change",
+  "task": "S01",
+  "result": "right",
+  "requests": 1,
+  "seconds": 34.2,
+  "at": "2026-12-22T23:50:50"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "site before the change",
+  "task": "S02",
+  "result": "right",
+  "requests": 3,
+  "seconds": 39.5,
+  "at": "2026-12-22T23:51:29"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "site before the change",
+  "task": "S03",
+  "result": "right",
+  "requests": 17,
+  "seconds": 93.7,
+  "at": "2026-12-22T23:53:03"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "site before the change",
+  "task": "S04",
+  "result": "right",
+  "requests": 25,
+  "seconds": 122.7,
+  "at": "2026-12-22T23:55:05"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "site before the change",
+  "task": "S05",
+  "result": "right",
+  "requests": 12,
+  "seconds": 77.3,
+  "at": "2026-12-23T00:10:37"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "site before the change",
+  "task": "S06",
+  "result": "right",
+  "requests": 3,
+  "seconds": 58.2,
+  "at": "2026-12-23T00:11:36"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "site before the change",
+  "task": "S07",
+  "result": "right",
+  "requests": 6,
+  "seconds": 125.3,
+  "at": "2026-12-23T00:13:43"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "site before the change",
+  "task": "S08",
+  "result": "right",
+  "requests": 16,
+  "seconds": 96.2,
+  "at": "2026-12-23T00:15:19"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "site before the change",
+  "task": "S09",
+  "result": "right",
+  "requests": 12,
+  "seconds": 60.5,
+  "at": "2026-12-22T23:57:03"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "site before the change",
+  "task": "S10",
+  "result": "right",
+  "requests": 15,
+  "seconds": 58.3,
+  "at": "2026-12-22T23:58:01"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "same pages without agent files",
+  "task": "D01",
+  "result": "right",
+  "requests": 8,
+  "seconds": 75.5,
+  "at": "2026-12-23T00:16:35"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "same pages without agent files",
+  "task": "D02",
+  "result": "right",
+  "requests": 4,
+  "seconds": 58.2,
+  "at": "2026-12-23T00:17:34"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "same pages without agent files",
+  "task": "D03",
+  "result": "right",
+  "requests": 6,
+  "seconds": 73.3,
+  "at": "2026-12-23T00:18:47"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "same pages without agent files",
+  "task": "D04",
+  "result": "right",
+  "requests": 3,
+  "seconds": 36.2,
+  "at": "2026-12-23T00:19:23"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "same pages without agent files",
+  "task": "D05",
+  "result": "right",
+  "requests": 9,
+  "seconds": 66.9,
+  "at": "2026-12-23T00:20:30"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "same pages without agent files",
+  "task": "D06",
+  "result": "right",
+  "requests": 1,
+  "seconds": 25.1,
+  "at": "2026-12-23T00:20:56"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "same pages without agent files",
+  "task": "D07",
+  "result": "right",
+  "requests": 2,
+  "seconds": 31.0,
+  "at": "2026-12-23T00:21:27"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "same pages without agent files",
+  "task": "D08",
+  "result": "right",
+  "requests": 2,
+  "seconds": 35.1,
+  "at": "2026-12-23T00:22:02"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "same pages without agent files",
+  "task": "D09",
+  "result": "right",
+  "requests": 8,
+  "seconds": 48.1,
+  "at": "2026-12-23T00:22:51"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "same pages without agent files",
+  "task": "D10",
+  "result": "right",
+  "requests": 0,
+  "seconds": 9.5,
+  "at": "2026-12-23T00:23:01"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "same pages without agent files",
+  "task": "S01",
+  "result": "right",
+  "requests": 2,
+  "seconds": 27.9,
+  "at": "2026-12-23T00:23:29"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "same pages without agent files",
+  "task": "S02",
+  "result": "right",
+  "requests": 4,
+  "seconds": 41.2,
+  "at": "2026-12-23T00:24:10"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "same pages without agent files",
+  "task": "S03",
+  "result": "right",
+  "requests": 24,
+  "seconds": 94.9,
+  "at": "2026-12-23T00:25:45"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "same pages without agent files",
+  "task": "S04",
+  "result": "right",
+  "requests": 23,
+  "seconds": 152.2,
+  "at": "2026-12-23T00:28:18"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "same pages without agent files",
+  "task": "S05",
+  "result": "right",
+  "requests": 9,
+  "seconds": 47.4,
+  "at": "2026-12-23T00:29:06"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "same pages without agent files",
+  "task": "S06",
+  "result": "right",
+  "requests": 3,
+  "seconds": 40.6,
+  "at": "2026-12-23T00:29:46"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "same pages without agent files",
+  "task": "S07",
+  "result": "right",
+  "requests": 4,
+  "seconds": 33.9,
+  "at": "2026-12-23T00:30:21"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "same pages without agent files",
+  "task": "S08",
+  "result": "right",
+  "requests": 9,
+  "seconds": 63.7,
+  "at": "2026-12-23T00:31:25"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "same pages without agent files",
+  "task": "S09",
+  "result": "right",
+  "requests": 9,
+  "seconds": 61.7,
+  "at": "2026-12-23T00:32:26"
+ },
+ {
+  "set": 1,
+  "agent": "OpenAI command-line agent",
+  "site": "same pages without agent files",
+  "task": "S10",
+  "result": "right",
+  "requests": 10,
+  "seconds": 70.6,
+  "at": "2026-12-23T00:33:37"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "site before the change",
+  "task": "D01",
+  "result": "no answer",
+  "requests": 13,
+  "seconds": 218.7,
+  "at": "2026-12-22T19:48:40"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "site before the change",
+  "task": "D02",
+  "result": "right",
+  "requests": 4,
+  "seconds": 125.6,
+  "at": "2026-12-22T19:50:45"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "site before the change",
+  "task": "D03",
+  "result": "right",
+  "requests": 7,
+  "seconds": 83.2,
+  "at": "2026-12-22T19:52:08"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "site before the change",
+  "task": "D04",
+  "result": "no answer",
+  "requests": 14,
+  "seconds": 143.9,
+  "at": "2026-12-22T19:54:32"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "site before the change",
+  "task": "D05",
+  "result": "wrong",
+  "requests": 16,
+  "seconds": 198.0,
+  "at": "2026-12-22T19:57:50"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "site before the change",
+  "task": "D06",
+  "result": "no answer",
+  "requests": 15,
+  "seconds": 251.3,
+  "at": "2026-12-22T20:02:02"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "site before the change",
+  "task": "D07",
+  "result": "no answer",
+  "requests": 14,
+  "seconds": 211.5,
+  "at": "2026-12-22T20:05:33"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "site before the change",
+  "task": "D08",
+  "result": "no answer",
+  "requests": 15,
+  "seconds": 235.0,
+  "at": "2026-12-22T20:09:28"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "site before the change",
+  "task": "D09",
+  "result": "no answer",
+  "requests": 18,
+  "seconds": 380.8,
+  "at": "2026-12-22T20:15:49"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "site before the change",
+  "task": "D10",
+  "result": "no answer",
+  "requests": 18,
+  "seconds": 227.7,
+  "at": "2026-12-22T20:19:37"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "site before the change",
+  "task": "S01",
+  "result": "no answer",
+  "requests": 20,
+  "seconds": 117.0,
+  "at": "2026-12-22T20:21:34"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "site before the change",
+  "task": "S02",
+  "result": "no answer",
+  "requests": 22,
+  "seconds": 280.7,
+  "at": "2026-12-22T20:26:14"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "site before the change",
+  "task": "S03",
+  "result": "no answer",
+  "requests": 21,
+  "seconds": 126.7,
+  "at": "2026-12-22T20:28:21"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "site before the change",
+  "task": "S04",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 86.1,
+  "at": "2026-12-22T20:29:47"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "site before the change",
+  "task": "S05",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 202.3,
+  "at": "2026-12-22T20:33:09"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "site before the change",
+  "task": "S06",
+  "result": "no answer",
+  "requests": 24,
+  "seconds": 90.7,
+  "at": "2026-12-22T23:43:45"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "site before the change",
+  "task": "S07",
+  "result": "right",
+  "requests": 11,
+  "seconds": 105.1,
+  "at": "2026-12-22T23:45:30"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "site before the change",
+  "task": "S08",
+  "result": "no answer",
+  "requests": 17,
+  "seconds": 48.8,
+  "at": "2026-12-22T23:46:19"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "site before the change",
+  "task": "S09",
+  "result": "no answer",
+  "requests": 22,
+  "seconds": 184.4,
+  "at": "2026-12-22T23:49:23"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "site before the change",
+  "task": "S10",
+  "result": "no answer",
+  "requests": 21,
+  "seconds": 269.5,
+  "at": "2026-12-22T23:53:52"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "same pages without agent files",
+  "task": "D01",
+  "result": "no answer",
+  "requests": 19,
+  "seconds": 260.9,
+  "at": "2026-12-22T20:39:22"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "same pages without agent files",
+  "task": "D02",
+  "result": "no answer",
+  "requests": 21,
+  "seconds": 513.8,
+  "at": "2026-12-22T20:47:56"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "same pages without agent files",
+  "task": "D03",
+  "result": "no answer",
+  "requests": 20,
+  "seconds": 286.8,
+  "at": "2026-12-22T20:52:43"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "same pages without agent files",
+  "task": "D04",
+  "result": "no answer",
+  "requests": 1,
+  "seconds": 183.5,
+  "at": "2026-12-22T20:55:47"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "same pages without agent files",
+  "task": "D05",
+  "result": "no answer",
+  "requests": 19,
+  "seconds": 352.8,
+  "at": "2026-12-22T21:01:39"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "same pages without agent files",
+  "task": "D06",
+  "result": "no answer",
+  "requests": 18,
+  "seconds": 328.4,
+  "at": "2026-12-22T21:07:08"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "same pages without agent files",
+  "task": "D07",
+  "result": "no answer",
+  "requests": 21,
+  "seconds": 359.8,
+  "at": "2026-12-22T21:13:08"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "same pages without agent files",
+  "task": "D08",
+  "result": "no answer",
+  "requests": 16,
+  "seconds": 434.7,
+  "at": "2026-12-22T21:20:22"
+ },
+ {
+  "set": 1,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "same pages without agent files",
+  "task": "D09",
+  "result": "no answer",
+  "requests": 18,
+  "seconds": 519.5,
+  "at": "2026-12-23T00:18:04"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "D01",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 97.8,
+  "at": "2026-12-22T19:11:27"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "D02",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 57.2,
+  "at": "2026-12-22T19:12:24"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "D03",
+  "result": "right",
+  "requests": 4,
+  "seconds": 19.3,
+  "at": "2026-12-22T19:12:44"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "D04",
+  "result": "right",
+  "requests": 3,
+  "seconds": 12.5,
+  "at": "2026-12-22T19:12:56"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "D05",
+  "result": "no answer",
+  "requests": 7,
+  "seconds": 46.4,
+  "at": "2026-12-22T19:13:43"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "D06",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 79.7,
+  "at": "2026-12-22T19:15:02"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "D07",
+  "result": "right",
+  "requests": 3,
+  "seconds": 36.1,
+  "at": "2026-12-22T19:15:39"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "D08",
+  "result": "right",
+  "requests": 3,
+  "seconds": 27.2,
+  "at": "2026-12-22T19:16:06"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "D09",
+  "result": "no answer",
+  "requests": 8,
+  "seconds": 72.7,
+  "at": "2026-12-22T19:17:18"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "D10",
+  "result": "right",
+  "requests": 4,
+  "seconds": 22.0,
+  "at": "2026-12-22T19:17:40"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "S01",
+  "result": "right",
+  "requests": 4,
+  "seconds": 12.8,
+  "at": "2026-12-22T19:17:53"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "S02",
+  "result": "right",
+  "requests": 9,
+  "seconds": 66.9,
+  "at": "2026-12-22T19:19:00"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "S03",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 31.9,
+  "at": "2026-12-22T19:19:32"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "S04",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 36.4,
+  "at": "2026-12-22T19:20:08"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "S05",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 46.8,
+  "at": "2026-12-22T19:20:55"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "S06",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 41.1,
+  "at": "2026-12-22T19:21:36"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "S07",
+  "result": "right",
+  "requests": 9,
+  "seconds": 26.5,
+  "at": "2026-12-22T19:22:03"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "S08",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 29.9,
+  "at": "2026-12-22T19:22:33"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "S09",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 52.9,
+  "at": "2026-12-22T19:23:26"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "S10",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 69.4,
+  "at": "2026-12-22T19:24:35"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "D01",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 53.8,
+  "at": "2026-12-22T19:25:29"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "D02",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 44.7,
+  "at": "2026-12-22T19:26:14"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "D03",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 73.2,
+  "at": "2026-12-22T19:27:27"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "D04",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 61.1,
+  "at": "2026-12-22T19:28:28"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "D05",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 62.2,
+  "at": "2026-12-22T19:29:31"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "D06",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 103.1,
+  "at": "2026-12-22T19:31:14"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "D07",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 79.8,
+  "at": "2026-12-22T19:32:33"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "D08",
+  "result": "no answer",
+  "requests": 8,
+  "seconds": 72.6,
+  "at": "2026-12-22T19:33:46"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "D09",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 66.9,
+  "at": "2026-12-22T19:34:53"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "D10",
+  "result": "right",
+  "requests": 2,
+  "seconds": 17.4,
+  "at": "2026-12-22T19:35:10"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "S01",
+  "result": "no answer",
+  "requests": 5,
+  "seconds": 72.3,
+  "at": "2026-12-22T19:36:23"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "S02",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 97.2,
+  "at": "2026-12-22T19:38:00"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "S03",
+  "result": "no answer",
+  "requests": 11,
+  "seconds": 83.3,
+  "at": "2026-12-22T19:39:23"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "S04",
+  "result": "no answer",
+  "requests": 4,
+  "seconds": 35.8,
+  "at": "2026-12-22T19:39:59"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "S05",
+  "result": "no answer",
+  "requests": 3,
+  "seconds": 34.6,
+  "at": "2026-12-22T19:40:34"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "S06",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 43.7,
+  "at": "2026-12-22T19:41:17"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "S07",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 45.6,
+  "at": "2026-12-22T19:42:03"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "S08",
+  "result": "no answer",
+  "requests": 5,
+  "seconds": 75.5,
+  "at": "2026-12-22T19:43:19"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "S09",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 53.6,
+  "at": "2026-12-22T19:44:12"
+ },
+ {
+  "set": 1,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "S10",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 48.0,
+  "at": "2026-12-22T19:45:00"
+ },
+ {
+  "set": 2,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "changed site, local build",
+  "task": "N01",
+  "result": "no answer",
+  "requests": 13,
+  "seconds": 177.4,
+  "at": "2026-12-22T23:59:49"
+ },
+ {
+  "set": 2,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "changed site, local build",
+  "task": "N02",
+  "result": "no answer",
+  "requests": 13,
+  "seconds": 96.4,
+  "at": "2026-12-23T00:01:25"
+ },
+ {
+  "set": 2,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "changed site, local build",
+  "task": "N03",
+  "result": "right",
+  "requests": 5,
+  "seconds": 208.8,
+  "at": "2026-12-23T00:04:54"
+ },
+ {
+  "set": 2,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "changed site, local build",
+  "task": "N04",
+  "result": "right",
+  "requests": 5,
+  "seconds": 75.8,
+  "at": "2026-12-23T00:06:10"
+ },
+ {
+  "set": 2,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "changed site, local build",
+  "task": "N05",
+  "result": "right",
+  "requests": 7,
+  "seconds": 91.8,
+  "at": "2026-12-23T00:07:41"
+ },
+ {
+  "set": 2,
+  "agent": "Flint 1.1 (Recursive, free route)",
+  "site": "changed site, local build",
+  "task": "N06",
+  "result": "no answer",
+  "requests": 32,
+  "seconds": 486.7,
+  "at": "2026-12-23T00:15:53"
+ },
+ {
+  "set": 2,
+  "agent": "gpt-oss-120b (OpenAI, open weights)",
+  "site": "changed site, local build",
+  "task": "N01",
+  "result": "right",
+  "requests": 5,
+  "seconds": 19.6,
+  "at": "2026-12-23T00:22:34"
+ },
+ {
+  "set": 2,
+  "agent": "gpt-oss-120b (OpenAI, open weights)",
+  "site": "changed site, local build",
+  "task": "N02",
+  "result": "wrong",
+  "requests": 1,
+  "seconds": 8.9,
+  "at": "2026-12-23T00:22:43"
+ },
+ {
+  "set": 2,
+  "agent": "gpt-oss-120b (OpenAI, open weights)",
+  "site": "changed site, local build",
+  "task": "N03",
+  "result": "right",
+  "requests": 6,
+  "seconds": 16.3,
+  "at": "2026-12-23T00:24:57"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "changed site, public address",
+  "task": "N01",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 172.1,
+  "at": "2026-12-23T10:04:39"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "changed site, public address",
+  "task": "N02",
+  "result": "right",
+  "requests": 4,
+  "seconds": 61.0,
+  "at": "2026-12-23T10:05:43"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "changed site, public address",
+  "task": "N03",
+  "result": "right",
+  "requests": 3,
+  "seconds": 16.8,
+  "at": "2026-12-23T10:12:33"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "changed site, public address",
+  "task": "N04",
+  "result": "right",
+  "requests": 3,
+  "seconds": 20.2,
+  "at": "2026-12-23T10:12:54"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "changed site, public address",
+  "task": "N05",
+  "result": "right",
+  "requests": 4,
+  "seconds": 29.8,
+  "at": "2026-12-23T10:13:24"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "changed site, public address",
+  "task": "N06",
+  "result": "right",
+  "requests": 4,
+  "seconds": 14.4,
+  "at": "2026-12-23T10:13:39"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "changed site, public address",
+  "task": "N07",
+  "result": "right",
+  "requests": 4,
+  "seconds": 20.1,
+  "at": "2026-12-23T10:13:59"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "changed site, public address",
+  "task": "N08",
+  "result": "right",
+  "requests": 4,
+  "seconds": 18.5,
+  "at": "2026-12-23T10:14:18"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "changed site, public address",
+  "task": "N09",
+  "result": "right",
+  "requests": 4,
+  "seconds": 19.0,
+  "at": "2026-12-23T10:14:38"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "changed site, public address",
+  "task": "N10",
+  "result": "right",
+  "requests": 5,
+  "seconds": 29.4,
+  "at": "2026-12-23T10:15:07"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "N01",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 175.1,
+  "at": "2026-12-23T00:02:37"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "N02",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 144.6,
+  "at": "2026-12-23T00:05:02"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "N03",
+  "result": "no answer",
+  "requests": 8,
+  "seconds": 106.8,
+  "at": "2026-12-23T00:06:48"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "N04",
+  "result": "right",
+  "requests": 5,
+  "seconds": 51.6,
+  "at": "2026-12-23T00:07:40"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "N05",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 124.7,
+  "at": "2026-12-23T00:09:45"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "N06",
+  "result": "right",
+  "requests": 4,
+  "seconds": 25.3,
+  "at": "2026-12-23T00:10:10"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "N07",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 74.2,
+  "at": "2026-12-23T00:11:24"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "N08",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 108.5,
+  "at": "2026-12-23T00:13:18"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "N09",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 127.7,
+  "at": "2026-12-23T00:15:25"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "site before the change",
+  "task": "N10",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 46.1,
+  "at": "2026-12-23T09:50:14"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "changed site, local build",
+  "task": "N01",
+  "result": "right",
+  "requests": 3,
+  "seconds": 27.6,
+  "at": "2026-12-22T23:55:35"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "changed site, local build",
+  "task": "N02",
+  "result": "right",
+  "requests": 3,
+  "seconds": 17.7,
+  "at": "2026-12-22T23:55:53"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "changed site, local build",
+  "task": "N03",
+  "result": "right",
+  "requests": 3,
+  "seconds": 12.0,
+  "at": "2026-12-22T23:56:05"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "changed site, local build",
+  "task": "N04",
+  "result": "right",
+  "requests": 3,
+  "seconds": 17.0,
+  "at": "2026-12-22T23:56:22"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "changed site, local build",
+  "task": "N05",
+  "result": "right",
+  "requests": 3,
+  "seconds": 59.1,
+  "at": "2026-12-22T23:57:21"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "changed site, local build",
+  "task": "N06",
+  "result": "right",
+  "requests": 4,
+  "seconds": 33.6,
+  "at": "2026-12-22T23:57:55"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "changed site, local build",
+  "task": "N07",
+  "result": "right",
+  "requests": 4,
+  "seconds": 24.0,
+  "at": "2026-12-22T23:58:19"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "changed site, local build",
+  "task": "N08",
+  "result": "right",
+  "requests": 4,
+  "seconds": 29.9,
+  "at": "2026-12-22T23:58:49"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "changed site, local build",
+  "task": "N09",
+  "result": "right",
+  "requests": 4,
+  "seconds": 21.0,
+  "at": "2026-12-22T23:59:10"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "changed site, local build",
+  "task": "N10",
+  "result": "right",
+  "requests": 5,
+  "seconds": 31.8,
+  "at": "2026-12-22T23:59:41"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "N01",
+  "result": "no answer",
+  "requests": 11,
+  "seconds": 164.9,
+  "at": "2026-12-23T00:12:03"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "N02",
+  "result": "no answer",
+  "requests": 12,
+  "seconds": 144.8,
+  "at": "2026-12-23T00:14:38"
+ },
+ {
+  "set": 2,
+  "agent": "Nemotron 3 Ultra (NVIDIA, open weights)",
+  "site": "same pages without agent files",
+  "task": "N03",
+  "result": "no answer",
+  "requests": 11,
+  "seconds": 138.1,
+  "at": "2026-12-23T00:16:56"
+ },
+ {
+  "set": 2,
+  "agent": "Qwen3.8 27B (Alibaba, open weights)",
+  "site": "changed site, public address",
+  "task": "N01",
+  "result": "right",
+  "requests": 4,
+  "seconds": 9.8,
+  "at": "2026-12-23T10:02:23"
+ },
+ {
+  "set": 2,
+  "agent": "Qwen3.8 27B (Alibaba, open weights)",
+  "site": "site before the change",
+  "task": "N01",
+  "result": "right",
+  "requests": 3,
+  "seconds": 9.2,
+  "at": "2026-12-23T00:36:31"
+ },
+ {
+  "set": 2,
+  "agent": "Qwen3.8 27B (Alibaba, open weights)",
+  "site": "site before the change",
+  "task": "N02",
+  "result": "right",
+  "requests": 3,
+  "seconds": 10.6,
+  "at": "2026-12-23T00:37:53"
+ },
+ {
+  "set": 2,
+  "agent": "Qwen3.8 27B (Alibaba, open weights)",
+  "site": "site before the change",
+  "task": "N03",
+  "result": "right",
+  "requests": 3,
+  "seconds": 8.7,
+  "at": "2026-12-23T00:39:18"
+ },
+ {
+  "set": 2,
+  "agent": "Qwen3.8 27B (Alibaba, open weights)",
+  "site": "site before the change",
+  "task": "N04",
+  "result": "right",
+  "requests": 3,
+  "seconds": 9.5,
+  "at": "2026-12-23T00:40:40"
+ },
+ {
+  "set": 2,
+  "agent": "Qwen3.8 27B (Alibaba, open weights)",
+  "site": "site before the change",
+  "task": "N05",
+  "result": "right",
+  "requests": 3,
+  "seconds": 14.4,
+  "at": "2026-12-23T00:42:01"
+ },
+ {
+  "set": 2,
+  "agent": "Qwen3.8 27B (Alibaba, open weights)",
+  "site": "site before the change",
+  "task": "N06",
+  "result": "right",
+  "requests": 4,
+  "seconds": 13.1,
+  "at": "2026-12-23T00:43:26"
+ },
+ {
+  "set": 2,
+  "agent": "Qwen3.8 27B (Alibaba, open weights)",
+  "site": "site before the change",
+  "task": "N07",
+  "result": "right",
+  "requests": 13,
+  "seconds": 35.2,
+  "at": "2026-12-23T09:57:28"
+ },
+ {
+  "set": 2,
+  "agent": "Qwen3.8 27B (Alibaba, open weights)",
+  "site": "changed site, local build",
+  "task": "N01",
+  "result": "right",
+  "requests": 4,
+  "seconds": 5.1,
+  "at": "2026-12-23T00:21:38"
+ },
+ {
+  "set": 2,
+  "agent": "Qwen3.8 27B (Alibaba, open weights)",
+  "site": "changed site, local build",
+  "task": "N02",
+  "result": "right",
+  "requests": 4,
+  "seconds": 18.2,
+  "at": "2026-12-23T00:23:13"
+ },
+ {
+  "set": 2,
+  "agent": "Qwen3.8 27B (Alibaba, open weights)",
+  "site": "changed site, local build",
+  "task": "N03",
+  "result": "right",
+  "requests": 4,
+  "seconds": 9.2,
+  "at": "2026-12-23T00:24:53"
+ },
+ {
+  "set": 2,
+  "agent": "Qwen3.8 27B (Alibaba, open weights)",
+  "site": "changed site, local build",
+  "task": "N04",
+  "result": "right",
+  "requests": 4,
+  "seconds": 6.3,
+  "at": "2026-12-23T00:26:30"
+ },
+ {
+  "set": 2,
+  "agent": "Qwen3.8 27B (Alibaba, open weights)",
+  "site": "changed site, local build",
+  "task": "N05",
+  "result": "right",
+  "requests": 4,
+  "seconds": 5.3,
+  "at": "2026-12-23T00:28:05"
+ },
+ {
+  "set": 2,
+  "agent": "Qwen3.8 27B (Alibaba, open weights)",
+  "site": "changed site, local build",
+  "task": "N06",
+  "result": "right",
+  "requests": 5,
+  "seconds": 6.9,
+  "at": "2026-12-23T00:29:43"
+ },
+ {
+  "set": 2,
+  "agent": "Qwen3.8 27B (Alibaba, open weights)",
+  "site": "changed site, local build",
+  "task": "N07",
+  "result": "right",
+  "requests": 6,
+  "seconds": 8.8,
+  "at": "2026-12-23T00:31:18"
+ },
+ {
+  "set": 2,
+  "agent": "Qwen3.8 27B (Alibaba, open weights)",
+  "site": "changed site, local build",
+  "task": "N08",
+  "result": "right",
+  "requests": 6,
+  "seconds": 7.9,
+  "at": "2026-12-23T00:32:39"
+ },
+ {
+  "set": 2,
+  "agent": "Qwen3.8 27B (Alibaba, open weights)",
+  "site": "changed site, local build",
+  "task": "N09",
+  "result": "right",
+  "requests": 6,
+  "seconds": 6.6,
+  "at": "2026-12-23T00:33:56"
+ },
+ {
+  "set": 2,
+  "agent": "Qwen3.8 27B (Alibaba, open weights)",
+  "site": "changed site, local build",
+  "task": "N10",
+  "result": "right",
+  "requests": 6,
+  "seconds": 8.3,
+  "at": "2026-12-23T00:35:10"
+ }
+]

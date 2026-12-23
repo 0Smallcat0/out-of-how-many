@@ -196,7 +196,7 @@ test("built card and routes agree with discovery, both SDK parsers and the calle
   t.after(() => rm(output, { recursive: true, force: true }));
   await buildSites({ desk: deskOrigin, shelf: shelfOrigin }, output);
   const read = async file => JSON.parse(await readFile(path.join(output, "desk", file), "utf8"));
-  assert.deepEqual(await read("_routes.json"), { version: 1, include: ["/a2a"], exclude: [] });
+  assert.deepEqual(await read("_routes.json"), { version: 1, include: ["/a2a", "/check"], exclude: [] });
   assert.deepEqual(await read(".well-known/agent-card.json"), card);
   assert.deepEqual(discoveryFieldIssues(card), []);
   assert.deepEqual(discoveryFieldIssues({ ...card, supportedInterfaces: [] }), ["supportedInterfaces"]);

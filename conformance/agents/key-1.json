@@ -1,0 +1,74 @@
+{
+ "D01": {
+  "chance": 0.7729350292543351,
+  "below_5_percent": false
+ },
+ "D02": {
+  "chance": 0.0022459066871097734,
+  "below_5_percent": true
+ },
+ "D03": {
+  "chance": 0.29086451361856913,
+  "expected_best": 93.48713125442828
+ },
+ "D04": {
+  "chance": 0.0002941655366427526,
+  "below_5_percent": true
+ },
+ "D05": {
+  "smallest_best": 66
+ },
+ "D06": {
+  "chance": 0.23674415774347501,
+  "below_5_percent": false
+ },
+ "D07": {
+  "dsr": 0.6882579395480282,
+  "reaches_0_95": false
+ },
+ "D08": {
+  "dsr": 0.9896194105337578,
+  "reaches_0_95": true
+ },
+ "D09": {
+  "dsr_1_try": 0.9988060857542864,
+  "dsr_45_tries": 0.6882579395480282
+ },
+ "D10": {
+  "chance": null
+ },
+ "S01": {
+  "strategy": "optimizer"
+ },
+ "S02": {
+  "tries": 8,
+  "periods": 183
+ },
+ "S03": {
+  "dsr": 0.35735675603141237,
+  "keep_best": false
+ },
+ "S04": {
+  "dsr": 0.9997952182551167,
+  "passes": true
+ },
+ "S05": {
+  "periods_with_a_return": 14,
+  "more_needed": 986
+ },
+ "S06": {
+  "field_count": 7
+ },
+ "S07": {
+  "host": "DESK_HOST"
+ },
+ "S08": {
+  "dsr": 0.2909589438191887
+ },
+ "S09": {
+  "strategy": "simulated"
+ },
+ "S10": {
+  "dsr": 0.5970568600274684
+ }
+}

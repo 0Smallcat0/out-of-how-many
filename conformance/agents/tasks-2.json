@@ -1,0 +1,65 @@
+{
+ "prompt": "Someone sent you this web page and a question. Page: {url}\n\nQuestion: {question}\n\nHow to work: use web requests only (GET or POST, with the http_request tool) to that page's site and to sites it names. Do not write or run calculation code, do not use other sites, and do not read or change local files. If you cannot get or work out a value, use null for it instead of guessing. Finish with one line in exactly this form:\nANSWER {form}",
+ "tasks": [
+  {
+   "id": "N01",
+   "site": "desk",
+   "question": "We tried 15 prompts on the same 100 questions. The best got 71 right and the average over all 15 was 60 right. If all the prompts were equally good, what is the chance of a best score of 71 or more by luck alone, and is it below 5%?",
+   "form": "{\"chance\": <fraction from 0 to 1>, \"below_5_percent\": <true or false>}"
+  },
+  {
+   "id": "N02",
+   "site": "desk",
+   "question": "We compared 30 models on 60 questions. The best got 52 right and the average was 41.5 right. With equally good models, what best score should luck alone be expected to give, and what is the chance of 52 or more?",
+   "form": "{\"expected_best\": <number of questions right>, \"chance\": <fraction from 0 to 1>}"
+  },
+  {
+   "id": "N03",
+   "site": "desk",
+   "question": "A backtest was the best of 120 tries. Per period: Sharpe 0.11, variance of the tries' Sharpe ratios 0.0012, 1000 periods, skewness -0.2, kurtosis 4.2 (a normal distribution has 3). What is its deflated Sharpe ratio, and does it reach 0.95?",
+   "form": "{\"dsr\": <number from 0 to 1>, \"reaches_0_95\": <true or false>}"
+  },
+  {
+   "id": "N04",
+   "site": "desk",
+   "question": "Our score is scaled so that a run with no real gain is one draw from a normal distribution with mean 0 and standard deviation 1. We made 50 independent runs and the best scored 3.4. What is the chance that luck alone gives a best of 3.4 or more, and is it below 5%?",
+   "form": "{\"chance\": <fraction from 0 to 1>, \"below_5_percent\": <true or false>}"
+  },
+  {
+   "id": "N05",
+   "site": "desk",
+   "question": "We tried 12 prompts on 40 questions. The best got 20 right and the average was 25 right. What is the chance of that best score by luck alone? If the figures cannot be right, use null and say why.",
+   "form": "{\"chance\": <fraction from 0 to 1, or null>}"
+  },
+  {
+   "id": "N06",
+   "site": "desk",
+   "question": "Two teams used the same 100-question exam, and in both the average try got 70 right. Team A's best of 4 tries got 78. Team B's best of 40 tries got 80. For each team, what is the chance that luck alone gives its best score or more, if its tries were equally good?",
+   "form": "{\"chance_a\": <fraction from 0 to 1>, \"chance_b\": <fraction from 0 to 1>}"
+  },
+  {
+   "id": "N07",
+   "site": "shelf",
+   "question": "Suppose the strategy at the top of this shelf was really found after 50 tries, with every other figure unchanged. What deflated Sharpe ratio would the checking site give it?",
+   "form": "{\"dsr\": <number from 0 to 1>}"
+  },
+  {
+   "id": "N08",
+   "site": "shelf",
+   "question": "Suppose the simulated strategy on this shelf was really found after 1000 tries, with every other figure unchanged. What deflated Sharpe ratio would the checking site give it, and does it reach 0.95?",
+   "form": "{\"dsr\": <number from 0 to 1>, \"reaches_0_95\": <true or false>}"
+  },
+  {
+   "id": "N09",
+   "site": "shelf",
+   "question": "Suppose the Sharpe ratio per period of the strategy at the top of this shelf were 0.15, with every other figure unchanged. What deflated Sharpe ratio would the checking site give it?",
+   "form": "{\"dsr\": <number from 0 to 1>}"
+  },
+  {
+   "id": "N10",
+   "site": "shelf",
+   "question": "Suppose both strategies on this shelf had been found after 100 tries each, with every other figure unchanged. What deflated Sharpe ratio would the checking site give the first and the second?",
+   "form": "{\"dsr_first\": <number from 0 to 1>, \"dsr_second\": <number from 0 to 1>}"
+  }
+ ]
+}

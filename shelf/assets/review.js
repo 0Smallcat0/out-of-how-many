@@ -92,11 +92,16 @@ export function createShelfReview(engine, deskNetwork, showBoundary) {
     }
   };
 
-  return async (args, options) => {
+  const begin = args => {
     if (active) throw new Error("A summary check is already running.");
     const request = summaryRequest(args);
     if (request.length > 140) throw new Error("The request is too long to show on the approval card.");
     active = { args: approvedSummary(args), request };
+    return request;
+  };
+
+  const review = async (args, options) => {
+    const request = begin(args);
     try {
       // New sample checks are independent and carry no previous desk result.
       engine.resetHistory();
@@ -111,4 +116,22 @@ export function createShelfReview(engine, deskNetwork, showBoundary) {
       active = null;
     }
   };
+
+  // Without a model key the page asks the desk itself. The visitor approves
+  // the same card, and the same seven figures go through one bridge read.
+  review.direct = async (args, readDesk) => {
+    const request = begin(args);
+    try {
+      const decision = await engine.onConsent({ kind: "network", peerLabel: "Trial desk", peerOrigin: desk.host, requestText: request });
+      const turn = { text: "" };
+      if (decision === "decline") return { turn, message: "You declined. The desk was not contacted." };
+      const receipt = { status: "succeeded", result: await readDesk(active.args) };
+      const label = summaryLabel(receipt);
+      if (!label) return { turn, message: "No matching summary came back from the desk." };
+      return { turn, label, receipt, message: "The desk returned both summary checks. No model was used." };
+    } finally {
+      active = null;
+    }
+  };
+  return review;
 }

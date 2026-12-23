@@ -4,26 +4,12 @@ import {
   UnauthenticatedUser, defaultServerCallContextBuilder, validateVersion,
 } from "@a2a-js/sdk/server";
 import { LegacyJsonRpcTransportHandler } from "@a2a-js/sdk/compat/v0_3/server";
-import { summaryReads } from "../desk/assets/summary-reads.js";
-import { registerActions } from "../desk/bridge/bridge-actions.js";
-import { agentCard, maxScoreQuestions } from "../tools/a2a-card.mjs";
+import { agentCard } from "../tools/a2a-card.mjs";
+import { checkUrls } from "../tools/agent-pages.mjs";
+import { runRead } from "../tools/run-read.mjs";
 
-const actions = new Map();
-registerActions({ register: action => actions.set(action.name, action) });
 const streaming = new Set(["SendStreamingMessage", "SubscribeToTask", "message/stream", "tasks/resubscribe"]);
 const limit = 16_384;
-
-function run({ skill, args }) {
-  if (typeof skill !== "string" || !Object.hasOwn(summaryReads, skill)) {
-    return { ok: false, field: "skill", reason: "Choose a skill from the agent card." };
-  }
-  // The exact binomial calculation scales with question count.
-  if (skill === "best_score" && Number.isInteger(args?.questions) && args.questions > maxScoreQuestions) {
-    return { ok: false, field: "questions", reason: `A2A accepts up to ${maxScoreQuestions} questions. Use the browser module for larger checks.` };
-  }
-  // The bridge validates inputSchema and preserves the engine's refusal details.
-  return actions.get(skill).execute(args);
-}
 
 function reply(ctx, card) {
   const parts = ctx.userMessage.parts;
@@ -39,7 +25,7 @@ function reply(ctx, card) {
       }
     }
   }
-  const result = input ? run(input) : { ok: false, field: "parts", reason: "Send a data or text part." };
+  const result = input ? runRead(input) : { ok: false, field: "parts", reason: "Send a data or text part." };
   const modes = ctx.request.configuration?.acceptedOutputModes ?? [];
   if (modes.includes("text/plain") && !modes.includes("application/json")) {
     return [{ text: JSON.stringify(result) }];
@@ -66,8 +52,8 @@ function json(value, status = 200, extra = {}) {
   } });
 }
 
-function error(id, code, message) {
-  return json({ jsonrpc: "2.0", id, error: { code, message } });
+function error(id, code, message, data) {
+  return json({ jsonrpc: "2.0", id, error: { code, message, data } });
 }
 
 async function readBody(body) {
@@ -106,7 +92,10 @@ export async function onRequest({ request }) {
     if (body === null) return json({ error: `Request exceeds ${limit} bytes.` }, 413);
     rpc = JSON.parse(body);
   } catch {
-    return error(null, -32700, "Parse error");
+    return error(null, -32700, "Parse error", {
+      reason: "The body is not valid JSON. Count the closing braces, or send the figures as one GET request.",
+      example: checkUrls(origin).best_score,
+    });
   }
   const id = typeof rpc?.id === "string" || Number.isInteger(rpc?.id) ? rpc.id : null;
   if (rpc?.jsonrpc !== "2.0" || typeof rpc.method !== "string" || !rpc.method || id !== (rpc.id ?? null)) {

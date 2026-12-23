@@ -7,9 +7,19 @@ For trading, bring the aligned returns and costs to check whether the pick clear
 ## The two sites
 
 - The [trial desk](desk/index.html) checks scores and trading results directly in the browser.
-- The [strategy shelf](shelf/index.html) asks the desk to check the public numbers behind a Best label. The desk runs two checks from the summary. The full exam needs the returns file.
+- The [strategy shelf](shelf/index.html) asks the desk to check the public numbers behind a Best label. The desk runs two checks from the summary. The full exam needs the returns file. The shelf's check buttons work without a model key, after the visitor allows the request.
 
 The page checks need no model key. The assistant needs a supported model, a browser-accessible router and the visitor's key. It asks for the tries and calls the same calculations. The trading screen does not predict profit.
+
+## Ask with one web address
+
+Each of the four checks is a plain GET request, with no key and no account.
+
+```sh
+curl "https://outofhowmany.pages.dev/check?skill=best_score&best_correct=39&average_correct=32.5&questions=50&tries=12"
+```
+
+The reply gives the chance that luck alone reaches 39 of 50 with 12 equal tries (0.34) and the best score luck should give (37.87). Agents find the addresses in [llms.txt](https://outofhowmany.pages.dev/llms.txt), and the page links to it in plain sight.
 
 ## Use it in your own site
 
@@ -18,6 +28,27 @@ The [caller guide](desk/CALLING.md) has working examples for a partner network, 
 ## A2A
 
 Clients can discover the [desk card](https://outofhowmany.pages.dev/.well-known/agent-card.json) and call the four read-only checks over A2A 1.0 or 0.3 using JSON-RPC. Send public counts or summary figures. The function stores no request data. See [Call over A2A](desk/CALLING.md#call-over-a2a) for requests and limits.
+
+## Outside agents, before and after
+
+Agents from several makers got one tool, a web request, and a question with a checkable answer. The first runs showed a fault of this site: in 11 of its 12 failed runs on the first questions, Nemotron never opened the caller guide that explains the checks. The web addresses and `llms.txt` came from that. The second set of questions was written and frozen after the change, before any run on it.
+
+<!-- agents:start -->
+| Questions | Agent | Site | Right | Requests, median | Seconds, median |
+| --- | --- | --- | ---: | ---: | ---: |
+| Set 1 | OpenAI command-line agent | same pages without agent files | 20 of 20 | 5 | 48 |
+| Set 1 | OpenAI command-line agent | site before the change | 20 of 20 | 5 | 59 |
+| Set 1 | Anthropic command-line agent | site before the change | 20 of 20 | 5 | 19 |
+| Set 1 | Nemotron 3 Ultra (NVIDIA, open weights) | same pages without agent files | 1 of 20 | 12 | 62 |
+| Set 1 | Nemotron 3 Ultra (NVIDIA, open weights) | site before the change | 8 of 20 | 10.5 | 39 |
+| Set 1 | Flint 1.1 (Recursive, free route) | site before the change | 3 of 20 | 15.5 | 191 |
+| Set 2 | Nemotron 3 Ultra (NVIDIA, open weights) | site before the change | 2 of 10 | 12 | 108 |
+| Set 2 | Nemotron 3 Ultra (NVIDIA, open weights) | changed site, local build | 10 of 10 | 3.5 | 26 |
+| Set 2 | Nemotron 3 Ultra (NVIDIA, open weights) | changed site, public address | 9 of 10 | 4 | 20 |
+| Set 2 | Qwen3.8 27B (Alibaba, open weights) | changed site, local build | 10 of 10 | 4.5 | 7 |
+<!-- agents:end -->
+
+The table holds complete rows. Every run, also of unfinished rows, is in [results.json](conformance/agents/results.json), next to the [first questions](conformance/agents/tasks-1.json) and the [second](conformance/agents/tasks-2.json) with their answer keys. OpenAI's command-line agent worked the statistics out itself on the plain pages too, and Qwen3.8 27B answered all seven runs it finished on the old site. The change helps agents that do not search a site before they give up. In its one miss on the public address, Nemotron read the page's source files and never opened `llms.txt`. From the third run there, the test tool sent a request again when the connection dropped.
 
 ## What counting the tries changed
 
@@ -60,7 +91,7 @@ The archive test uses the checkout's `HEAD`. Browser verification needs Chrome, 
 
 The static build writes `dist/desk` and `dist/shelf`, including the runtime in each. Their defaults are `http://127.0.0.1:8080` and `http://localhost:8081`. For a live build, set `DESK_ORIGIN` and `SHELF_ORIGIN` to the public HTTPS origins before running `tools/build-sites.mjs`. It checks both networks and audits origins, including the caller guide. Serve the build roots with the response rules in their `_headers` files.
 
-For Cloudflare Pages, run Wrangler from this project root so it bundles `functions/a2a.js`, and pass the absolute path to `dist/desk`. The desk routes file sends just `/a2a` to the function. The shelf has no function, so deploy `dist/shelf` from a working directory that has no `functions/` folder.
+For Cloudflare Pages, run Wrangler from this project root so it bundles the two files in `functions/`, and pass the absolute path to `dist/desk`. The desk routes file sends just `/a2a` and `/check` to them. The shelf has no function, so deploy `dist/shelf` from a working directory that has no `functions/` folder.
 
 ## Statistics and license
 

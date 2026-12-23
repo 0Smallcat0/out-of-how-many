@@ -92,3 +92,30 @@ test("only one reviewed and matching receipt can reach the shelf renderer", asyn
   await assert.rejects(review(samples.epochs), /approved public figures/);
   assert.equal(calls, 1);
 });
+
+test("without a model key the page sends only the approved figures through one bridge read", async () => {
+  const cards = [];
+  let decision = "decline";
+  const sent = [];
+  const engine = {
+    actions: new ActionRegistry(), top: { base: shelfOrigin }, resetHistory() {},
+    async onConsent(info) { cards.push(info); return decision; },
+    async runTurn() { throw new Error("The model path must not run."); },
+  };
+  let outgoing;
+  const review = createShelfReview(engine, deskNetwork, (request, args) => { outgoing = { request, args }; });
+  const readDesk = async args => { sent.push(args); return summaryReads.check_summary.execute(args); };
+  assert.match((await review.direct(samples.epochs, readDesk)).message, /declined/);
+  assert.equal(sent.length, 0);
+  decision = "allow";
+  const checked = await review.direct(samples.epochs, readDesk);
+  assert.equal(checked.label, "Best label removed");
+  assert.equal(checked.receipt.result.dsr.deflated_sharpe_ratio.toFixed(4), "0.3574");
+  assert.deepEqual(sent, [approvedSummary(samples.epochs)]);
+  assert.deepEqual(outgoing, { request: summaryRequest(samples.epochs), args: approvedSummary(samples.epochs) });
+  assert.ok(cards.every(card => card.requestText === outgoing.request && card.peerOrigin === new URL(deskOrigin).host));
+  assert.ok(!JSON.stringify([sent, cards]).includes(privateExample.notes));
+  assert.equal((await review.direct(samples.planted, readDesk)).label, "Passed the summary check. Full check needs the file.");
+  await assert.rejects(review.direct(samples.epochs, async () => { throw new Error("Action bridge unavailable."); }), /unavailable/);
+  assert.equal((await review.direct(samples.epochs, async () => ({ ok: false }))).label, undefined);
+});

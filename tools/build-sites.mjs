@@ -6,6 +6,7 @@ import { summaryRequest } from "../shelf/assets/review.js";
 import { shelfSamples } from "./shelf-samples.mjs";
 import { configuredOrigins, deskNetwork, deskOrigin, shelfOrigin } from "./site-origins.mjs";
 import { agentCard, maxScoreQuestions } from "./a2a-card.mjs";
+import { deskText, shelfText } from "./agent-pages.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const builder = fileURLToPath(new URL("../../upstream/skills/agentify-website/scripts/build_network.mjs", import.meta.url));
@@ -79,7 +80,10 @@ export async function buildSites(origins, output = path.resolve(root, "dist")) {
       const peer = site === "desk" ? origins.shelf : origins.desk;
       const loopbackPeer = site === "desk" ? shelfOrigin : deskOrigin;
       await edit(path.join(folder, "index.html"), text => text.replace(`'self' ${loopbackPeer}; base-uri`, `'self' ${peer}; base-uri`));
+      await writeFile(path.join(folder, "llms.txt"), site === "desk" ? deskText(origins.desk, origins.shelf)
+        : shelfText(origins.desk, origins.shelf, await shelfSamples()));
       if (site === "shelf") {
+        await edit(path.join(folder, "index.html"), text => text.replace(`href="${deskOrigin}/"`, `href="${peer}/"`));
         await edit(path.join(folder, `${network}.hocon`), text => text.replaceAll(`${deskOrigin}/trial_desk`, `${peer}/trial_desk`));
         await edit(path.join(folder, "agent-manifest.json"), text => {
           const manifest = JSON.parse(text);
@@ -88,7 +92,7 @@ export async function buildSites(origins, output = path.resolve(root, "dist")) {
         });
       } else {
         await writeFile(path.join(folder, ".well-known/agent-card.json"), JSON.stringify(agentCard(origins.desk), null, 2) + "\n");
-        await writeFile(path.join(folder, "_routes.json"), '{"version":1,"include":["/a2a"],"exclude":[]}\n');
+        await writeFile(path.join(folder, "_routes.json"), '{"version":1,"include":["/a2a","/check"],"exclude":[]}\n');
         await writeFile(path.join(folder, "CALLING.md"), await renderCalling(origins.desk));
         // The denied-origin fixture still asks for consent and then fails the
         // closed peer policy. Use the configured shelf as its denied destination.

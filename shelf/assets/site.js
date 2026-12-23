@@ -1,4 +1,5 @@
 import { boot } from "../runtime/index.js";
+import { ActionBridgeClient } from "../runtime/action-transport.js";
 import { createShelfReview, privateExample, summaryNames } from "./review.js";
 
 const get = id => document.getElementById(id);
@@ -40,6 +41,17 @@ async function mount() {
     });
   });
 
+  // The desk's own bridge page answers in a hidden frame. No model or key is involved.
+  const readDesk = async args => {
+    const bridge = new ActionBridgeClient(new URL("/bridge/action-bridge.html", network).href, "Trial desk");
+    try {
+      await bridge.connect();
+      return await bridge.request("execute", { name: "check_summary", requestId: crypto.randomUUID(), args });
+    } finally {
+      bridge.dispose();
+    }
+  };
+
   let selected;
   const run = engine.runTurn.bind(engine);
   engine.runTurn = (text, options) => {
@@ -54,11 +66,14 @@ async function mount() {
     for (const control of buttons) control.disabled = true;
     document.querySelectorAll(".ns-consent").forEach(card => card.remove());
     get("boundary").hidden = true;
+    const keyless = !engine.byokKey && !options;
     status.textContent = "Checking the public figures.";
     const label = get(`label-${button.dataset.sample}`);
     const resultText = get(`result-${button.dataset.sample}`);
     try {
-      const { turn, label: next, receipt, message } = await review(samples[button.dataset.sample], options);
+      const { turn, label: next, receipt, message } = await (keyless
+        ? review.direct(samples[button.dataset.sample], readDesk)
+        : review(samples[button.dataset.sample], options));
       if (next) {
         label.textContent = next;
         label.classList.remove("best");
@@ -76,6 +91,11 @@ async function mount() {
       status.textContent = error.message;
       throw error;
     } finally {
+      if (keyless) {
+        // The consent card leaves a waiting status that only a model turn would clear.
+        document.querySelector("#agent-app .ns-status").classList.remove("busy");
+        get("ns-status-text").textContent = "Ready when you are.";
+      }
       inputBar.hidden = !engine.byokKey;
       for (const control of buttons) control.disabled = false;
     }
@@ -92,7 +112,7 @@ async function mount() {
       button.focus();
     });
   }
-  status.textContent = engine.byokKey ? "" : "Asking the desk requires a model key. Set yours in model settings below.";
+  status.textContent = engine.byokKey ? "" : "The buttons ask the desk without a model key. To talk to the assistant, add a key in model settings below.";
 }
 
 void mount().catch(error => { status.textContent = error.message; });
