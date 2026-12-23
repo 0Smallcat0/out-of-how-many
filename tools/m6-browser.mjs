@@ -14,6 +14,7 @@ import { callingExamples } from "./calling-examples.mjs";
 import { deskOrigin } from "./site-origins.mjs";
 import { staticHeaders } from "./static-headers.mjs";
 import { bestScore, checkSummary } from "../desk/out-of-how-many.js";
+import { summaryReads } from "../desk/assets/summary-reads.js";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const desk = path.join(root, "desk");
@@ -22,6 +23,7 @@ const model = "gpt-4.1-mini";
 const examples = await callingExamples();
 const score = { best_correct: 39, average_correct: 32.5, questions: 50, tries: 12 };
 const expected = bestScore(score);
+const expectedRead = summaryReads.best_score.execute(score);
 let expectedTable;
 if (!process.argv.includes("--examples")) {
   const experiment = JSON.parse(await readFile(new URL("../conformance/experiment/results.json", import.meta.url), "utf8"));
@@ -199,6 +201,7 @@ try {
       assert.ok(numbers.includes(`${formatted.format(expected.expected_best)} right`), numbers);
       assert.ok(numbers.includes(`${formatted.format(expected.chance * 100)} of 100`), numbers);
       assert.equal(await run.evaluate('document.querySelector("#score-outcome").textContent'), "Luck can explain this");
+      assert.equal(await run.evaluate('document.querySelector("#score-assumes").textContent'), expectedRead.assumes);
       await noOverflow(run, width, "#best-score");
       await screenshot(run, "score", width, "#best-score");
       evidence[width].page = numbers;
@@ -222,7 +225,7 @@ try {
       }
       await run.applySetup(routerUrl, model);
       const assistant = JSON.parse(await ask(run, examples.scores));
-      sameNumbers(assistant, expected);
+      sameNumbers(assistant, expectedRead);
       evidence[width].assistant = assistant;
     });
 
@@ -230,7 +233,7 @@ try {
       const callsBefore = router.records.length;
       for (const kind of ["bridge", "module"]) {
         const checked = await run.evaluate(`(await import("./${kind}.js")).result`);
-        sameNumbers(checked, expected);
+        sameNumbers(checked, kind === "bridge" ? expectedRead : expected);
         const refused = await run.evaluate(`(await import("./${kind}-refusal.js")).result`);
         assert.deepEqual(refused, bestScore({ ...score, best_correct: 51 }));
         evidence[width][kind] = checked;
@@ -239,7 +242,7 @@ try {
       assert.ok(run.evidence().requests.some(request => request.url === `${deskOrigin}/out-of-how-many.js` && request.status === 200));
       await run.applySetup(routerUrl, model);
       const scores = JSON.parse(await ask(run, examples.scores));
-      sameNumbers(scores, expected);
+      sameNumbers(scores, expectedRead);
       assert.ok(run.cardTexts.at(-1).includes(examples.scores));
       assert.ok(run.cardTexts.at(-1).includes(new URL(deskOrigin).host));
       const { nonzero_observations, ...summary } = argumentsFor(examples.trading).args;
@@ -252,6 +255,19 @@ try {
       assert.match(await ask(run, examples.scores, "decline"), /declined to contact/);
       const requests = run.evidence().requests.filter(request => new URL(request.url).origin === deskOrigin);
       assert.ok(requests.every(({ authorization, keyIn, cookies }) => !authorization && !keyIn.length && !cookies.includes("nsweb_byok_profiles_v1")));
+    });
+    if (width === 390) await withPage(deskOrigin, width, height, async run => {
+      await run.waitFor('document.querySelector("#assistant-status").hidden', 10000, "failure examples");
+      await run.evaluate('document.querySelector("#failure-drawer").open = true; document.querySelector("[data-failure=denied]").click()');
+      await run.waitFor('document.querySelector(".ns-consent-actions")', 10000, "consent");
+      const lines = await run.evaluate(`Array.from(document.querySelectorAll(".ns-consent-actions button"), button => {
+        const range = document.createRange();
+        range.selectNodeContents(button);
+        return range.getClientRects().length;
+      })`);
+      assert.deepEqual(lines, [1, 1, 1]);
+      await noOverflow(run, width, "#agent-app");
+      await run.evaluate('document.querySelector(".ns-consent-actions .ghost").click()');
     });
   }
   await writeFile(path.join(output, "browser.json"), `${JSON.stringify(evidence, null, 2)}\n`);

@@ -21,6 +21,46 @@ curl "https://outofhowmany.pages.dev/check?skill=best_score&best_correct=39&aver
 
 The reply gives the chance that luck alone reaches 39 of 50 with 12 equal tries (0.34) and the best score luck should give (37.87). Agents find the addresses in [llms.txt](https://outofhowmany.pages.dev/llms.txt), and the page links to it in plain sight.
 
+## Call it as a tool
+
+The desk's Streamable HTTP endpoint is `https://outofhowmany.pages.dev/mcp`. Use `server/discover` and `tools/list` with MCP 2026-07-28. Clients using the 2025 handshake can start with `initialize`. No key or account is needed.
+
+```sh
+curl https://outofhowmany.pages.dev/mcp \
+  -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' \
+  -H 'MCP-Protocol-Version: 2026-07-28' -H 'Mcp-Method: tools/call' -H 'Mcp-Name: best_score' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{},"io.modelcontextprotocol/clientInfo":{"name":"curl","version":"1"}},"name":"best_score","arguments":{"best_correct":39,"average_correct":32.5,"questions":50,"tries":12}}}'
+```
+
+The live site answered on December 23, 2026:
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "resultType": "complete",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"ok\":true,\"evidence\":\"luck check on scores\",\"chance\":0.3416323203773815,\"expected_best\":37.866142035864314,\"verdict\":\"Luck can explain this\",\"assumes\":\"This treats the tries as independent. Tries on the same questions can move together, so the check can make a lucky high score look more likely.\"}"
+      }
+    ],
+    "structuredContent": {
+      "ok": true,
+      "evidence": "luck check on scores",
+      "chance": 0.3416323203773815,
+      "expected_best": 37.866142035864314,
+      "verdict": "Luck can explain this",
+      "assumes": "This treats the tries as independent. Tries on the same questions can move together, so the check can make a lucky high score look more likely."
+    },
+    "isError": false
+  }
+}
+```
+
+With the desk open in a WebMCP browser, the same four tools run locally. Call `best_score`, `best_of_n`, `check_summary` or `explain_gate` with the figures directly. Score checks label a chance below 5% as “Luck rarely does this”. Read `assumes` before interpreting a verdict.
+
 ## Use it in your own site
 
 The [caller guide](desk/CALLING.md) has working examples for a partner network, a direct bridge read and a dependency-free browser module.
@@ -31,7 +71,7 @@ Clients can discover the [desk card](https://outofhowmany.pages.dev/.well-known/
 
 ## Outside agents, before and after
 
-Agents from several makers got one tool, a web request, and a question with a checkable answer. The first runs showed a fault of this site: in 11 of its 12 failed runs on the first questions, Nemotron never opened the caller guide that explains the checks. The web addresses and `llms.txt` came from that. The second set of questions was written and frozen after the change, before any run on it.
+The [first question set](conformance/agents/tasks-1.json) and [second question set](conformance/agents/tasks-2.json) asked agents to use a web request tool. The change under study added GET addresses and `llms.txt`. These runs predate MCP and WebMCP. The [run records](conformance/agents/results.json) give outcomes, request counts and elapsed time. [requests.json](conformance/agents/requests.json) lists what each run asked for, in order. Addresses on 127.0.0.1 are local copies of the two sites. Retries are not recorded. The request tool is outside this repository.
 
 <!-- agents:start -->
 | Questions | Agent | Site | Right | Requests, median | Seconds, median |
@@ -48,7 +88,11 @@ Agents from several makers got one tool, a web request, and a question with a ch
 | Set 2 | Qwen3.8 27B (Alibaba, open weights) | changed site, local build | 10 of 10 | 4.5 | 7 |
 <!-- agents:end -->
 
-The table holds complete rows. Every run, also of unfinished rows, is in [results.json](conformance/agents/results.json), next to the [first questions](conformance/agents/tasks-1.json) and the [second](conformance/agents/tasks-2.json) with their answer keys. OpenAI's command-line agent worked the statistics out itself on the plain pages too, and Qwen3.8 27B answered all seven runs it finished on the old site. The change helps agents that do not search a site before they give up. In its one miss on the public address, Nemotron read the page's source files and never opened `llms.txt`. From the third run there, the test tool sent a request again when the connection dropped.
+In 11 of the 12 runs that Nemotron failed on Set 1 before the change, it never requested the caller guide, `CALLING.md`. The GET addresses and `llms.txt` answer that.
+
+The table covers complete groups. Only Nemotron completed Set 2 both before and after the change. Its score rose from 2 of 10 to 10 of 10 locally and 9 of 10 at the public address. Qwen already got 7 of 7 right in its partial run before the change.
+
+The incomplete groups in [results.json](conformance/agents/results.json) include weaker results. On the changed local site Flint got 3 of 6 right and gpt-oss-120b got 2 of 3 right with one wrong answer. Qwen got 1 of 1 right at the public address. On pages without agent files Flint got 0 of 9 on Set 1 and Nemotron got 0 of 3 on Set 2. These small samples cannot establish a general gain across models.
 
 ## What counting the tries changed
 
@@ -69,7 +113,7 @@ See the [design, seeds, per-search records, counts and Wilson intervals](conform
 
 ## Build and test
 
-Use Node.js, Git and `tar`. The experiment and checks ran on Node.js 26.15.0. Network builds and the browser driver use the public upstream toolchain at revision `c664b0f2a7b8bb9a7d2a82468dfe474c4725001a`, in an adjacent `upstream` checkout. Run these setup commands from the project root.
+Use Node.js 26.15.0, Git and `tar` for the commands below. The test command passes a directory to Node's test runner. Network builds and the browser driver use the public upstream toolchain in an adjacent `upstream` checkout. Run these setup commands from the project root.
 
 ```sh
 git clone https://github.com/cognizant-ai-labs/agentic-web.git ../upstream
@@ -91,7 +135,7 @@ The archive test uses the checkout's `HEAD`. Browser verification needs Chrome, 
 
 The static build writes `dist/desk` and `dist/shelf`, including the runtime in each. Their defaults are `http://127.0.0.1:8080` and `http://localhost:8081`. For a live build, set `DESK_ORIGIN` and `SHELF_ORIGIN` to the public HTTPS origins before running `tools/build-sites.mjs`. It checks both networks and audits origins, including the caller guide. Serve the build roots with the response rules in their `_headers` files.
 
-For Cloudflare Pages, run Wrangler from this project root so it bundles the two files in `functions/`, and pass the absolute path to `dist/desk`. The desk routes file sends just `/a2a` and `/check` to them. The shelf has no function, so deploy `dist/shelf` from a working directory that has no `functions/` folder.
+For Cloudflare Pages, run Wrangler from this project root so it bundles the three files in `functions/`, and pass the absolute path to `dist/desk`. The desk routes file sends `/a2a`, `/check` and `/mcp` to them. Serve `dist/shelf` from a working directory without a `functions/` folder. Both sites use a top-level `404.html` for unknown paths.
 
 ## Statistics and license
 

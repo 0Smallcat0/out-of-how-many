@@ -28,6 +28,14 @@ test("both static pages publish their name and local preview assets and ship the
     assert.equal(html.match(/<h1>([^<]+)<\/h1>/)[1], title);
     assert.equal(html.match(/property="og:title" content="([^"]+)"/)[1], title);
     assert.match(html, /name="description" content="[^"]+"/);
+    if (site === "desk") {
+      for (const text of [html.match(/name="description" content="([^"]+)"/)[1], html.match(/class="lede">([^<]+)/)[1]]) {
+        assert.match(text, /prompt score.*model score.*trading/i);
+      }
+      const css = (await read("desk/assets/app.css")).toString();
+      assert.match(css, /\.ns-consent-actions\s*\{[^}]*flex-wrap:\s*wrap/);
+      assert.match(css, /\.ns-consent-actions button\s*\{[^}]*white-space:\s*nowrap/);
+    }
     assert.match(html, /property="og:image:alt" content="[^"]+"/);
     const [, policy] = html.match(/http-equiv="Content-Security-Policy" content="([^"]+)"/);
     assert.match(policy, /default-src 'none'; script-src 'self';/);

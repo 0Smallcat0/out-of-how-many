@@ -4,6 +4,7 @@ import { drawReturns } from "./returns-picture.js";
 import { renderVerdict } from "./verdict.js";
 import { strategyKey } from "./registry.js";
 import { summaryReads } from "./summary-reads.js";
+import { registerReadTools } from "./webmcp.js";
 import { clearSelection, readFile, saveFile, tabFields } from "./tab-selection.js";
 
 const get = id => document.getElementById(id);
@@ -381,7 +382,8 @@ function mountBestScore() {
     const { tries, questions, best_correct } = input;
     const perHundred = result.chance * 100;
     const frequency = perHundred > 0 && perHundred < 0.005 ? "less than 0.01" : `about ${format.format(perHundred)}`;
-    get("score-outcome").textContent = result.chance >= 0.05 ? "Luck can explain this" : "Luck rarely does this";
+    get("score-outcome").textContent = result.verdict;
+    get("score-assumes").textContent = result.assumes;
     get("score-numbers").textContent = `With ${format.format(tries)} ${tries === 1 ? "try" : "equal tries"} on `
       + `${format.format(questions)} ${questions === 1 ? "question" : "questions"}, luck alone puts the best near `
       + `${format.format(result.expected_best)} right. ${format.format(best_correct)} or more turns up in ${frequency} of 100 such searches.`;
@@ -428,4 +430,7 @@ if (typeof document !== "undefined" && get("trial-form")) {
   void mountDesk().then(mountAssistant);
   mountBestScore();
   void mountPicture();
+  void registerReadTools(window).catch(() => {
+    // A browser policy may deny tool registration. The page checks remain available.
+  });
 }

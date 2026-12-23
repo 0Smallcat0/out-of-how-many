@@ -37,8 +37,11 @@ test("bridge calculates both summary checks from caller numbers and reads no out
   assert.equal(passed.dsr.deflated_sharpe_ratio.toFixed(4), "0.9998");
   assert.deepEqual(passed.checks.map(({ passed }) => passed), [true, true]);
   assert.equal(passed.checks[0].observed, 2000);
+  assert.equal(passed.verdict, "Passed the summary check. Full check needs the file.");
+  assert.equal(failed.verdict, "Best label removed");
   for (const result of [passed, failed]) {
-    for (const key of ["qualification", "verdict", "passed", "committed_trials"]) assert.equal(key in result, false);
+    assert.match(result.assumes, /aligned returns and costs/);
+    for (const key of ["qualification", "passed", "committed_trials"]) assert.equal(key in result, false);
   }
   assert.equal(check({ ...epochs, strategy: "any" }).ok, false);
   assert.equal(check({ ...epochs, nonzero_observations: 184 }).ok, false);

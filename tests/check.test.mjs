@@ -16,12 +16,15 @@ async function get(query, status = 200, method = "GET") {
   return method === "GET" ? response.json() : response.text();
 }
 
-test("one web address runs each shared read and returns the engine's own result", async () => {
+test("one web address runs each read and adds the page verdict without changing the engine numbers", async () => {
   const urls = checkUrls(deskOrigin);
   assert.deepEqual(Object.keys(urls), Object.keys(summaryReads));
   for (const url of Object.values(urls)) assert.equal((await get(new URL(url).search)).ok, true, url);
   const args = { best_correct: 39, average_correct: 32.5, questions: 50, tries: 12 };
-  assert.deepEqual(await get(new URL(urls.best_score).search), bestScore(args));
+  assert.deepEqual(await get(new URL(urls.best_score).search), {
+    ...bestScore(args), verdict: "Luck can explain this",
+    assumes: "This treats the tries as independent. Tries on the same questions can move together, so the check can make a lucky high score look more likely.",
+  });
   assert.equal((await get("?skill=best_of_n&observed=-1e-1&trials=3")).ok, true);
 });
 

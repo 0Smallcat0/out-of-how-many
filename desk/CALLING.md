@@ -74,7 +74,7 @@ export const result = await bridge.request("execute", {
 }).finally(() => bridge.dispose());
 ```
 
-Success gives `{ok:true, evidence, chance, expected_best}`. Chance is a fraction and expected best is a count. A best count above the question count gives `{ok:false, field, reason}`.
+Success gives `{ok:true, evidence, chance, expected_best, verdict, assumes}`. Chance is a fraction and expected best is a count. Read the warning in `assumes` with the verdict. A best count above the question count gives `{ok:false, field, reason}`.
 Schema or connection errors reject the request. The bridge also exposes `check_summary`, `best_of_n` and `explain_gate`.
 
 ## 3. Import the module
@@ -87,7 +87,7 @@ import { bestScore } from "http://127.0.0.1:8080/out-of-how-many.js";
 export const result = bestScore({ best_correct: 39, average_correct: 32.5, questions: 50, tries: 12 });
 ```
 
-It returns the same score result, or `{ok:false, field, reason}`. It also exports `checkTrials`,
+It returns the same numbers without the verdict and warning, or `{ok:false, field, reason}`. It also exports `checkTrials`,
 `checkSummary`, `bestOfN`, `parseTrialCsv`, `parseOptimizerEpochs` and `version`.
 Matrix rows, return fractions and cost fractions are per period. Input Sharpe and variance for a
 summary are per period. The matrix exam reports annualized Sharpe using the supplied periods per year.
@@ -96,7 +96,7 @@ summary are per period. The matrix exam reports annualized Sharpe using the supp
 
 Read the [agent card](http://127.0.0.1:8080/.well-known/agent-card.json). Send one JSON data part with `{skill,args}`.
 The two examples use A2A 1.0 and 0.3. The reply carries the result or `{ok:false, field, reason}` in a data part, unless your accepted output modes list text/plain without application/json.
-For `best_score`, A2A accepts up to 10000 questions. Use the browser module for larger checks.
+For `best_score`, this service accepts up to 10000 questions. Use the browser module for larger checks.
 
 ```sh
 curl -sS http://127.0.0.1:8080/a2a -H 'Content-Type: application/json' -H 'A2A-Version: 1.0' -d '{"jsonrpc":"2.0","id":1,"method":"SendMessage","params":{"message":{"messageId":"score-1","role":"ROLE_USER","parts":[{"data":{"skill":"best_score","args":{"best_correct":39,"average_correct":32.5,"questions":50,"tries":12}},"mediaType":"application/json"}]}}}'

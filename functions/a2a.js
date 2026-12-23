@@ -1,3 +1,4 @@
+import { limit, readBody } from "../tools/read-body.mjs";
 import { AgentCard, Message, Role } from "@a2a-js/sdk";
 import {
   AgentEvent, DefaultRequestHandler, InMemoryTaskStore, JsonRpcTransportHandler,
@@ -6,10 +7,9 @@ import {
 import { LegacyJsonRpcTransportHandler } from "@a2a-js/sdk/compat/v0_3/server";
 import { agentCard } from "../tools/a2a-card.mjs";
 import { checkUrls } from "../tools/agent-pages.mjs";
-import { runRead } from "../tools/run-read.mjs";
+import { runRead } from "../desk/assets/run-read.js";
 
 const streaming = new Set(["SendStreamingMessage", "SubscribeToTask", "message/stream", "tasks/resubscribe"]);
-const limit = 16_384;
 
 function reply(ctx, card) {
   const parts = ctx.userMessage.parts;
@@ -54,23 +54,6 @@ function json(value, status = 200, extra = {}) {
 
 function error(id, code, message, data) {
   return json({ jsonrpc: "2.0", id, error: { code, message, data } });
-}
-
-async function readBody(body) {
-  if (!body) return "";
-  const reader = body.getReader();
-  const bytes = new Uint8Array(limit);
-  let size = 0;
-  for (;;) {
-    const { done, value } = await reader.read();
-    if (done) return new TextDecoder("utf-8", { fatal: true }).decode(bytes.subarray(0, size));
-    if (size + value.byteLength > limit) {
-      await reader.cancel();
-      return null;
-    }
-    bytes.set(value, size);
-    size += value.byteLength;
-  }
 }
 
 export async function onRequest({ request }) {

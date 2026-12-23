@@ -2,6 +2,8 @@
   "protocol": "nsdeploy-agent-mcp/v1",
   "network": "trial_desk",
   "front_man": "intake_clerk",
-  "available": false,
-  "reason": "Static site without a public MCP facade."
+  "available": true,
+  "url": "/mcp",
+  "transport": "streamable-http",
+  "description": "Read-only checks on supplied numbers. No chat, files or account access."
 }

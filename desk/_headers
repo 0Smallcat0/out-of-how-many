@@ -16,6 +16,9 @@
   Access-Control-Allow-Origin: *
 /.well-known/nsdeploy-agent.json
   Access-Control-Allow-Origin: *
+/.well-known/mcp.json
+  Access-Control-Allow-Origin: *
+  Content-Type: application/json; charset=utf-8
 /.well-known/agent-card.json
   Access-Control-Allow-Origin: *
   Content-Type: application/json; charset=utf-8

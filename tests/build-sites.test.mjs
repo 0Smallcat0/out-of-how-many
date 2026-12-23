@@ -27,11 +27,24 @@ test("live build validates the two origins and rewires both sites", async t => {
   assert.ok((await read("shelf/index.html")).includes(`frame-src 'self' ${origins.desk};`));
   assert.ok((await read("desk/index.html")).includes(`frame-src 'self' ${origins.shelf};`));
   for (const site of ["desk", "shelf"]) {
+    assert.match(await read(`${site}/404.html`), /Not found.*href="\/llms.txt"/);
     const { actions } = JSON.parse(await read(`${site}/agent-manifest.json`));
     assert.equal(actions.bridge, "./bridge/action-bridge");
     assert.match(await read(`${site}/bridge/action-bridge.html`), /runtime\/action-bridge\.js/);
   }
   const guide = await read("desk/CALLING.md");
+  const mcp = JSON.parse(await read("desk/agent-mcp.json"));
+  assert.equal(mcp.available, true);
+  assert.equal(mcp.url, origins.desk + "/mcp");
+  assert.deepEqual(JSON.parse(await read("desk/.well-known/nsdeploy-agent.json")), mcp);
+  assert.equal(JSON.parse(await read("shelf/agent-mcp.json")).available, false);
+  const server = JSON.parse(await read("desk/.well-known/mcp.json"));
+  assert.deepEqual(server.remotes, [{ type: "streamable-http", url: mcp.url }]);
+  const card = JSON.parse(await read("desk/.well-known/agent-card.json"));
+  assert.deepEqual(server.tools.map(t => t.name), card.skills.map(s => s.id));
+  assert.ok(card.description.includes(mcp.url));
+  assert.ok((await read("desk/llms.txt")).includes(mcp.url));
+  assert.match(await read("desk/_headers"), /\/\.well-known\/mcp\.json\s+Access-Control-Allow-Origin: \*/);
   assert.ok(guide.includes(`"${origins.desk}/bridge/action-bridge"`));
   assert.ok(guide.includes(`${origins.desk}/trial_desk`) && guide.includes(`${origins.desk}/out-of-how-many.js`));
   assert.ok(!guide.includes(deskOrigin));

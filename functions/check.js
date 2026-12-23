@@ -1,5 +1,5 @@
 import { checkUrls } from "../tools/agent-pages.mjs";
-import { runRead } from "../tools/run-read.mjs";
+import { runRead } from "../desk/assets/run-read.js";
 
 const headers = {
   "Access-Control-Allow-Origin": "*", "Cache-Control": "no-store", "Content-Type": "application/json",

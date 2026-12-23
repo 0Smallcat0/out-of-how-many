@@ -1,7 +1,6 @@
-import { summaryReads } from "../desk/assets/summary-reads.js";
+import { MAX_TRIALS, summaryReads } from "../desk/assets/summary-reads.js";
 import { version } from "../desk/out-of-how-many.js";
-
-export const maxScoreQuestions = 10_000;
+import { maxScoreQuestions } from "../desk/assets/run-read.js";
 
 const examples = {
   check_summary: {
@@ -30,7 +29,7 @@ export function agentCard(origin) {
   const url = `${origin}/a2a`;
   return {
     name,
-    description: `Run read-only luck checks on a best result by sending one JSON data part {skill,args}. A2A accepts up to ${maxScoreQuestions} questions per score check, offers no chat or uploads and stores no request data.`,
+    description: `Send one JSON data part {skill,args} for a read-only check. The same tools accept MCP Streamable HTTP at ${origin}/mcp. Supply 1 to ${MAX_TRIALS} tries and up to ${maxScoreQuestions} questions. No chat or uploads.`,
     version,
     provider: { organization: name, url: `${origin}/` },
     documentationUrl: `${origin}/CALLING.md`,

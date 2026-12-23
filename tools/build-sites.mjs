@@ -5,8 +5,10 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { summaryRequest } from "../shelf/assets/review.js";
 import { shelfSamples } from "./shelf-samples.mjs";
 import { configuredOrigins, deskNetwork, deskOrigin, shelfOrigin } from "./site-origins.mjs";
-import { agentCard, maxScoreQuestions } from "./a2a-card.mjs";
+import { agentCard } from "./a2a-card.mjs";
+import { maxScoreQuestions } from "../desk/assets/run-read.js";
 import { deskText, shelfText } from "./agent-pages.mjs";
+import { mcpCard } from "./mcp-card.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const builder = fileURLToPath(new URL("../../upstream/skills/agentify-website/scripts/build_network.mjs", import.meta.url));
@@ -80,6 +82,8 @@ export async function buildSites(origins, output = path.resolve(root, "dist")) {
       const peer = site === "desk" ? origins.shelf : origins.desk;
       const loopbackPeer = site === "desk" ? shelfOrigin : deskOrigin;
       await edit(path.join(folder, "index.html"), text => text.replace(`'self' ${loopbackPeer}; base-uri`, `'self' ${peer}; base-uri`));
+      await writeFile(path.join(folder, "404.html"),
+        '<!doctype html><html lang="en"><meta charset="utf-8"><title>Not found</title><h1>Not found</h1><a href="/llms.txt">Guide for agents</a></html>\n');
       await writeFile(path.join(folder, "llms.txt"), site === "desk" ? deskText(origins.desk, origins.shelf)
         : shelfText(origins.desk, origins.shelf, await shelfSamples()));
       if (site === "shelf") {
@@ -92,7 +96,13 @@ export async function buildSites(origins, output = path.resolve(root, "dist")) {
         });
       } else {
         await writeFile(path.join(folder, ".well-known/agent-card.json"), JSON.stringify(agentCard(origins.desk), null, 2) + "\n");
-        await writeFile(path.join(folder, "_routes.json"), '{"version":1,"include":["/a2a","/check"],"exclude":[]}\n');
+        await edit(path.join(folder, "agent-manifest.json"), text => {
+          const manifest = JSON.parse(text);
+          manifest.agent_mcp.url = new URL(manifest.agent_mcp.url, origins.desk).href;
+          return JSON.stringify(manifest, null, 2) + "\n";
+        });
+        await writeFile(path.join(folder, ".well-known/mcp.json"), JSON.stringify(mcpCard(origins.desk), null, 2) + "\n");
+        await writeFile(path.join(folder, "_routes.json"), '{"version":1,"include":["/a2a","/check","/mcp"],"exclude":[]}\n');
         await writeFile(path.join(folder, "CALLING.md"), await renderCalling(origins.desk));
         // The denied-origin fixture still asks for consent and then fails the
         // closed peer policy. Use the configured shelf as its denied destination.

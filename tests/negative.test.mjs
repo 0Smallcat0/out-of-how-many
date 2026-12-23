@@ -1,8 +1,26 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { test } from "node:test";
-import { runFailure } from "../desk/assets/failure-drawer.js";
+import { mountFailureDrawer, runFailure } from "../desk/assets/failure-drawer.js";
 import { deskOrigin } from "../tools/site-origins.mjs";
+
+test("all seven failure examples are disabled until their click handlers are installed", async t => {
+  const html = await readFile(new URL("../desk/index.html", import.meta.url), "utf8");
+  const buttons = [...html.matchAll(/<button [^>]*data-failure="[^"]+"[^>]*>/g)].map(([tag]) => ({
+    disabled: /\bdisabled\b/.test(tag),
+    addEventListener(name, listener) {
+      assert.equal(this.disabled, true);
+      assert.equal(name, "click");
+      this.listener = listener;
+    },
+  }));
+  assert.equal(buttons.length, 7);
+  const drawer = { querySelectorAll: () => buttons, querySelector: () => ({}) };
+  globalThis.document = { getElementById: () => drawer };
+  t.after(() => { delete globalThis.document; });
+  mountFailureDrawer();
+  assert.ok(buttons.every(b => !b.disabled && typeof b.listener === "function"));
+});
 
 function fixtures(t) {
   const requests = [];

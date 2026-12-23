@@ -5,7 +5,7 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https: http:; worker-src 'self'; frame-src 'self' http://localhost:8081; base-uri 'none'; object-src 'none'; form-action 'self'">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Out of How Many?</title>
-    <meta name="description" content="See what a winning trading result looks like beside all the tries that produced it.">
+    <meta name="description" content="Check your best prompt score, model score or trading backtest against what luck alone could produce in the same number of tries.">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Out of How Many?">
     <meta property="og:description" content="See what a winning trading result looks like beside all the tries that produced it.">
@@ -22,7 +22,7 @@
     <main>
       <header class="hero">
         <h1>Out of How Many?</h1>
-        <p class="lede">One result looks like a win until you see the tries it came from.</p>
+        <p class="lede">Check whether luck could explain your best prompt score, model score or trading result across all your tries.</p>
         <figure id="opening-picture" class="picture" aria-labelledby="opening-caption">
           <div class="plot-label" aria-hidden="true">Final result of each try</div>
           <div class="plot" aria-hidden="true"></div>
@@ -128,7 +128,7 @@
         <div id="score-result" role="status" hidden>
           <h3 id="score-outcome"></h3>
           <p id="score-numbers"></p>
-          <p class="muted">This treats the tries as independent. Tries on the same questions can move together, so the check can make a lucky high score look more likely.</p>
+          <p class="muted" id="score-assumes"></p>
         </div>
       </section>
 
@@ -179,13 +179,13 @@
           <summary>Open failure examples</summary>
           <p>These examples use scripted input. The write example uses a temporary marker.</p>
           <div class="failure-buttons">
-            <button type="button" data-failure="invalid">Invalid network</button>
-            <button type="button" data-failure="cycle">Composition cycle</button>
-            <button type="button" data-failure="budget">Over-budget request</button>
-            <button type="button" data-failure="denied">Denied origin</button>
-            <button type="button" data-failure="missing-key">Missing key</button>
-            <button type="button" data-failure="unknown">Unknown write outcome</button>
-            <button type="button" data-failure="steps">Step limit</button>
+            <button type="button" disabled data-failure="invalid">Invalid network</button>
+            <button type="button" disabled data-failure="cycle">Composition cycle</button>
+            <button type="button" disabled data-failure="budget">Over-budget request</button>
+            <button type="button" disabled data-failure="denied">Denied origin</button>
+            <button type="button" disabled data-failure="missing-key">Missing key</button>
+            <button type="button" disabled data-failure="unknown">Unknown write outcome</button>
+            <button type="button" disabled data-failure="steps">Step limit</button>
           </div>
           <p>For the blocked-site example, <a href="#assistant">review the consent card in the assistant</a>.</p>
           <p role="status"></p>

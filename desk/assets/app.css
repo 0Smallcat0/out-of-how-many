@@ -89,6 +89,8 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .check-ledger .failed { color: var(--warn); }
 .assistant-panels { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: var(--s3); margin-block: var(--s3); }
 #agent-app { margin-top: var(--s4); }
+#agent-app .ns-consent-actions { flex-wrap: wrap; }
+#agent-app .ns-consent-actions button { white-space: nowrap; }
 #agent-app [data-ns-slot="chat"], #agent-app [data-ns-slot="agents"] { height: 32rem; }
 .failure-buttons { display: flex; flex-wrap: wrap; gap: var(--s2); margin-block: var(--s3); }
 

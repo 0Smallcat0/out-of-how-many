@@ -21,6 +21,10 @@ export const STEPS = [
   { gate: 6, status: "outside this page", next: "Lock the live deviation bands before monitoring live returns." },
 ];
 
+function scoreVerdict(chance) {
+  return chance >= 0.05 ? "Luck can explain this" : "Luck rarely does this";
+}
+
 const GATES = [
   "Trial registry: commit each attempt to the tries saved in this browser.",
   "Data floor: too few periods with a change in value leave the luck estimate too noisy. Daily data needs about four years.",
@@ -47,7 +51,14 @@ export const summaryReads = {
     }, SUMMARY_FIELDS.slice(0, 6)),
     execute({ nonzero_observations, ...summary }) {
       const result = checkSummary(summary, { nonzero_observations });
-      return result.ok ? { ...result, dsr_definition: DSR_DEFINITION } : result;
+      if (!result.ok) return result;
+      return {
+        ...result, dsr_definition: DSR_DEFINITION,
+        verdict: result.checks.every(check => check.passed)
+          ? "Passed the summary check. Full check needs the file." : "Best label removed",
+        assumes: "Only the data floor and DSR are checked. The figures and try count are supplied. A full check needs aligned returns and costs."
+          + (nonzero_observations === undefined ? " All periods are counted as active." : ""),
+      };
     },
   },
   best_of_n: {
@@ -63,7 +74,10 @@ export const summaryReads = {
       if (result.ok && !Number.isFinite(result.expected_maximum)) {
         return { ok: false, field: "null_standard_deviation", reason: "The expected maximum exceeds numeric range." };
       }
-      return result;
+      return result.ok ? {
+        ...result, verdict: scoreVerdict(result.probability_at_least_as_large),
+        assumes: "Independent normal draws with the stated mean and standard deviation. Larger scores are better.",
+      } : result;
     },
   },
   best_score: {
@@ -74,14 +88,23 @@ export const summaryReads = {
       questions: integer("Questions per try.", 1, MAX_QUESTIONS),
       tries: integer("Number of tries.", 1, MAX_TRIALS),
     }),
-    execute: bestScore,
+    execute(input) {
+      const result = bestScore(input);
+      return result.ok ? {
+        ...result, verdict: scoreVerdict(result.chance),
+        assumes: "This treats the tries as independent. Tries on the same questions can move together, so the check can make a lucky high score look more likely.",
+      } : result;
+    },
   },
   explain_gate: {
     description: "Explain the numbered gate and where it is examined.",
     inputSchema: object({ gate: integer("Gate number.", 1, 9) }),
     execute({ gate }) {
       const outside_page = STEPS.filter(step => step.gate === gate).map(step => ({ ...step }));
-      return { ok: true, gate, explanation: GATES[gate - 1], outside_page };
+      return {
+        ok: true, gate, explanation: GATES[gate - 1], outside_page,
+        verdict: "Explanation only", assumes: "No strategy was tested. This call cannot establish qualification.",
+      };
     },
   },
 };

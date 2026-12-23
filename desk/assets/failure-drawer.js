@@ -95,4 +95,5 @@ export function mountFailureDrawer(consent) {
       button.focus();
     }
   });
+  for (const button of buttons) button.disabled = false;
 }
